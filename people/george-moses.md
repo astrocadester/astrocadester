@@ -2,7 +2,7 @@
 
 George Moses specialized in music and BASIC programming for the Bally Arcade. He collaborated with [Brett Bilbrey](./brett-bilbrey.md) on several projects, including Treasure Cove, for which he composed a three-tune nautical musical score. He also published Astrocade music tapes and a music-development system, described in Danny Goodman's 1983 Joystik profile.
 
-Through [George Moses Co.](../companies/george-moses-co.md), he published [Jamie Fenton](./jamie-fenton.md)’s Life and Nuke the Bastards on a single cassette in 1982.
+Through [George Moses Co.](../companies/george-moses-co.md), he published [Jamie Fenton](./jamie-fenton.md)’s Life and Nuke the Bastards on a single audio cassette in 1982.
 
 **Related:** [Spectre Systems](../companies/spectre-systems.md).
 

@@ -1,6 +1,6 @@
 # George Moses Co.
 
-[George Moses](../people/george-moses.md) published Astrocade software from Brighton, Michigan, including music tapes, utilities and [Jamie Fenton](../people/jamie-fenton.md)’s Life and Nuke the Bastards. The two programs were sold together on cassette in 1982 for both the original Bally BASIC and AstroBASIC tape formats.
+[George Moses](../people/george-moses.md) published Astrocade software from Brighton, Michigan, including music tapes, utilities and [Jamie Fenton](../people/jamie-fenton.md)’s Life and Nuke the Bastards. The two programs were sold together on audio cassette in 1982 for both the original Bally BASIC and AstroBASIC tape formats.
 
 ## Games and Programs
 

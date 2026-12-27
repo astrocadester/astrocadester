@@ -6,7 +6,7 @@ Jamie Fenton, credited as Jay Fenton during her Bally and [Dave Nutting Associat
 
 Her BASIC work included Extended BASIC, an experimental 32-color version of Color BASIC and a utility for converting 300-baud tapes to 2000 baud.
 
-In 1982 [George Moses Co.](../companies/george-moses-co.md) published Fenton’s Life on cassette, with Nuke the Bastards on the other side. Life used fast machine-language routines to advance Conway’s cellular automaton at about one generation per second.
+In 1982 [George Moses Co.](../companies/george-moses-co.md) published Fenton’s Life on audio cassette, with Nuke the Bastards on the other side. Life used fast machine-language routines to advance Conway’s cellular automaton at about one generation per second.
 
 ## University of Wisconsin–Milwaukee and early arcade games
 
