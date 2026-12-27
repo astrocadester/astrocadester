@@ -1,23 +1,15 @@
 # Elaine Hodgson
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Programmer and later co-founder of Incredible Technologies**
-
-## Biography
-
 Hodgson programmed the ADAM adaptation of Family Feud according to the Game Developer Research Institute. She and [Richard Ditton](./richard-ditton.md) contracted on the C64 Winter Games project for [Action Graphics](../companies/action-graphics.md); after the company closed, they completed the work independently. In 1985 they founded the company that became [Incredible Technologies](../companies/incredible-technologies.md).
 
-## Game Development Credits
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Family Feud — ADAM | 1985 | Programming |
 | Winter Games — original | 1985 | Completion after studio closure |
 
-## Related Pages
-
-[David Thiel](david-thiel.md).
+**Related:** [David Thiel](david-thiel.md).
 
 ## Sources
 

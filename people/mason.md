@@ -1,22 +1,14 @@
 # Mason
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Cartridge programmer (credited as Mason)**
-
-## Biography
-
 The surviving cartridge credit identifies Mason as the original programmer of Black Jack / Poker / Acey-Deucey; [Rickey Spiece](./rick-spiece.md) finished the cartridge.
 
-## Game Development Credits
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Black Jack / Poker / Acey-Deucey | 1978–79 | Initial programming |
 
-## Related Pages
-
-[Dave Nutting Associates](../companies/dave-nutting-associates.md).
+**Related:** [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 

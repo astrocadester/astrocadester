@@ -1,22 +1,16 @@
 # Esoterica
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Independent Astrocade publisher**
-
-## Company History
-
 Esoterica published Treasure Cove, developed by [Spectre Systems](./spectre-systems.md) and associated with the [Spectrecade](./spectre-systems.md) label.
 
-## Related People
+## People
 
 - [Brett Bilbrey](../people/brett-bilbrey.md)
 - [Marion Nalepa](../people/marion-nalepa.md)
 - [Michael Toth](../people/michael-toth.md)
 
-## Related Games and Products
+## Games and Products
 
-| Game / Program | Year | Credited Personnel |
+| Game / Program | Year | People |
 | --- | --- | --- |
 | [Treasure Cove](https://github.com/astrocadester/treasure) | 1983 | [Brett Bilbrey](../people/brett-bilbrey.md), [Marion Nalepa](../people/marion-nalepa.md), [Michael Toth](../people/michael-toth.md) |
 

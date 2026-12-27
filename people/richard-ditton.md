@@ -1,22 +1,14 @@
 # Richard Ditton
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Game programmer and later co-founder of Incredible Technologies**
-
-## Biography
-
 Ditton worked with [Elaine Hodgson](./elaine-hodgson.md) on the C64 Winter Games project as an [Action Graphics](../companies/action-graphics.md) contractor. Following the studio’s closure, they finished the work independently and founded Free-Radical Software, later [Incredible Technologies](../companies/incredible-technologies.md), in 1985.
 
-## Game Development Credits
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Winter Games — original | 1985 | Programming; completion after studio closure |
 
-## Related Pages
-
-[David Thiel](david-thiel.md).
+**Related:** [David Thiel](david-thiel.md).
 
 ## Sources
 

@@ -1,44 +1,15 @@
 # Spectre Systems
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
+In the late 1970s and early 1980s, [Brett Bilbrey](../people/brett-bilbrey.md), [Michael Toth](../people/michael-toth.md) and [Marion Nalepa](../people/marion-nalepa.md) founded Spectre Systems to develop Astrocade software and hardware. Their custom development system supported Z80 cartridge programming, and Bilbrey designed ICBM Attack and Treasure Cove along with an analog controller for ICBM Attack. Nalepa contributed sound to ICBM Attack and [George Moses](../people/george-moses.md) composed Treasure Cove's nautical musical score.
 
-**Independent Astrocade software and hardware development**
+Spectrecade was the label associated with the group's releases. Toth handled business arrangements and negotiated distribution through [Esoterica](./esoterica.md), which published Treasure Cove. Bilbrey later contracted with [Action Graphics](./action-graphics.md) for early work on Cosmic Raiders, which Bob Ogdon programmed for release.
 
-## Company History
+## Games and Products
 
-[Brett Bilbrey](../people/brett-bilbrey.md), [Michael Toth](../people/michael-toth.md) and [Marion Nalepa](../people/marion-nalepa.md) founded Spectre Systems. Its custom development setup enabled Z80 cartridge programming. The team created ICBM Attack and Treasure Cove and designed an analog controller for ICBM Attack.
-
-## Relationships
-
-Spectrecade was the label associated with its releases. Treasure Cove was published by [Esoterica](./esoterica.md). Bilbrey later contracted with [Action Graphics](./action-graphics.md) on the early Cosmic Raiders project; Bob Ogdon programmed the released cartridge.
-
-## Related People
-
-- [Brett Bilbrey](../people/brett-bilbrey.md)
-- [George Moses](../people/george-moses.md)
-- [Marion Nalepa](../people/marion-nalepa.md)
-- [Michael Toth](../people/michael-toth.md)
-
-## Related Games and Products
-
-| Game / Program | Year | Credited Personnel |
+| Game / Program | Year | People |
 | --- | --- | --- |
 | ICBM Attack / Missile Attack | 1982 / 1985 | [Brett Bilbrey](../people/brett-bilbrey.md), [Marion Nalepa](../people/marion-nalepa.md) |
 | [Treasure Cove](https://github.com/astrocadester/treasure) | 1983 | [Brett Bilbrey](../people/brett-bilbrey.md), [Marion Nalepa](../people/marion-nalepa.md), [Michael Toth](../people/michael-toth.md) |
-
-## Development History
-
-### Spectre Systems
-
-*late 1970s–early 1980s*
-
-[Brett Bilbrey](../people/brett-bilbrey.md) co-founded Spectre Systems with [Michael Toth](../people/michael-toth.md) and [Marion Nalepa](../people/marion-nalepa.md). Bilbrey designed and programmed the games, Toth handled business arrangements and negotiated distribution through [Esoterica](./esoterica.md), and Nalepa contributed sound to ICBM Attack.
-
-### Treasure Cove music
-
-*early 1980s*
-
-[Brett Bilbrey](../people/brett-bilbrey.md) programmed Treasure Cove while [George Moses](../people/george-moses.md) created its nautical musical score.
 
 ## Sources
 

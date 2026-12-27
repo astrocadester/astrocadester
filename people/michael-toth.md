@@ -1,37 +1,16 @@
 # Michael Toth
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
+*Also credited as: Mike Toth.*
 
-**Spectre Systems co-founder and business manager for ICBM Attack and Treasure Cove.**
+Michael Toth co-founded [Spectre Systems](../companies/spectre-systems.md) with [Brett Bilbrey](./brett-bilbrey.md) and [Marion Nalepa](./marion-nalepa.md). Toth managed the business and arranged distribution through [Esoterica](../companies/esoterica.md), Bilbrey designed and programmed its games, and Nalepa contributed sound to ICBM Attack. Toth also preserved an original ICBM Attack controller and supplied photographs for the Astrocade community.
 
-Also credited as: Mike Toth.
-
-## Biography
-
-Michael Toth co-founded [Spectre Systems](../companies/spectre-systems.md) with [Brett Bilbrey](./brett-bilbrey.md) and [Marion Nalepa](./marion-nalepa.md). Bilbrey identified Toth as the business manager who arranged distribution with [Esoterica](../companies/esoterica.md) while Bilbrey concentrated on engineering and programming. Toth also preserved an original ICBM Attack controller and supplied photographs for the archive.
-
-## Contributions
-
-- Co-founded [Spectre Systems](../companies/spectre-systems.md) and managed its business and distribution arrangements.
-- Helped preserve documentation and photographs of the ICBM Attack controller.
-
-## Game Development Credits
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | [Treasure Cove](https://github.com/astrocadester/treasure) | 1983 | Development |
 
-## Career and Projects
-
-### Spectre Systems
-
-*late 1970s–early 1980s*
-
-[Brett Bilbrey](./brett-bilbrey.md) co-founded [Spectre Systems](../companies/spectre-systems.md) with Michael Toth and [Marion Nalepa](./marion-nalepa.md). Bilbrey designed and programmed the games, Toth handled business arrangements and negotiated distribution through [Esoterica](../companies/esoterica.md), and Nalepa contributed sound to ICBM Attack.
-
-## Related Pages
-
-[Action Graphics](../companies/action-graphics.md).
+**Related:** [Action Graphics](../companies/action-graphics.md).
 
 ## Sources
 

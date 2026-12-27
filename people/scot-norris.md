@@ -1,14 +1,8 @@
 # Scot Norris
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Game designer, developer and audio specialist**
-
-## Biography
-
 Norris contributed to the Astrocade cartridge catalog and the [Action Graphics](../companies/action-graphics.md) team. The Cosmic Raiders manual credits his audio work, and the Solar Conqueror manual credits his design and audio contributions. Grand Prix / Demolition Derby and Bally Pin also carry development attributions. The Incredible Wizard manual credits him among its creators.
 
-## Game Development Credits
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -18,9 +12,7 @@ Norris contributed to the Astrocade cartridge catalog and the [Action Graphics](
 | [Solar Conqueror](https://github.com/astrocadester/solarcnq/) | 1982–83 | Design / audio |
 | The Incredible Wizard / Wizard of Wor | 1982 | Developers |
 
-## Related Pages
-
-[Bob Ogdon](bob-ogdon.md), [Julie Malan](julie-malan.md), [Lisa Natting](lisa-natting.md), [Rick Spiece](rick-spiece.md), [Tom McHugh](tom-mchugh.md), [Dave Nutting Associates](../companies/dave-nutting-associates.md).
+**Related:** [Bob Ogdon](bob-ogdon.md), [Julie Malan](julie-malan.md), [Lisa Natting](lisa-natting.md), [Rick Spiece](rick-spiece.md), [Tom McHugh](tom-mchugh.md), [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 

@@ -1,25 +1,34 @@
 # Rick Spiece
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Dave Nutting Associates cartridge programmer and prototype developer whose work ranged from the first Bally Professional Arcade cartridges to TERSE experiments and the Voltan video-pinball prototype.**
-
-Also credited as: Ricky Spiece; Rickey Spiece; Richard Spiece.
-
-## Biography
+*Also credited as: Ricky Spiece; Rickey Spiece; Richard Spiece.*
 
 Rick Spiece joined [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. He identified Seawolf/Missile as his first cartridge and remembered developing it on large wire-wrapped emulator boards before the Astrocade chipset returned from fabrication. Spiece also developed Panzer Attack/Red Baron and Grand Prix/Demolition Derby, completed Mason's unfinished Blackjack/Poker/Acey-Deucey with a Knuth-based card shuffle, and co-authored Football with [Bob Ogdon](./bob-ogdon.md). He recalled using TERSE for prototypes while completing the released cartridges in Z80 assembly. His office mate [Alan McNeil](./alan-mcneil.md) had created the original TERSE engine inside DNA.
 
-## Contributions
+## Early Bally Professional Arcade cartridges
 
-- Programmed Seawolf/Missile, beginning development on wire-wrapped hardware before the custom chipset was available.
-- Developed Panzer Attack/Red Baron and Grand Prix/Demolition Derby.
-- Finished Blackjack/Poker/Acey-Deucey after Mason's initial work and replaced its faulty shuffle with Donald Knuth's algorithm.
-- Co-authored Football with [Bob Ogdon](./bob-ogdon.md), combining Ogdon's football knowledge with Spiece's cartridge-programming experience.
-- Used [Alan McNeil](./alan-mcneil.md)'s TERSE language for prototype work before implementing released cartridges in Z80 assembly.
-- Created the Voltan prototype, which placed Astrocade graphics behind a traditional pinball backglass; only one experimental machine was built.
+*from 1977*
 
-## Game Development Credits
+Rick Spiece began at DNA in 1977 with Seawolf/Missile, developed on wire-wrapped emulator boards before the custom chipset returned from fabrication. He went on to create Panzer Attack/Red Baron and Grand Prix/Demolition Derby, then finished Mason's Blackjack/Poker/Acey-Deucey code and replaced its shuffle with Donald Knuth's algorithm.
+
+## TERSE development at DNA
+
+*late 1970s*
+
+Rick Spiece shared an office with [Alan McNeil](./alan-mcneil.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md). Spiece remembered McNeil creating the original TERSE engine and later used the language to prototype cartridge work before completing released games in Z80 assembly.
+
+## Voltan video-pinball prototype
+
+*late 1970s*
+
+Spiece's most ambitious unreleased experiment was Voltan, a hybrid built from a conventional pinball machine with Astrocade-generated graphics placed behind the backglass. DNA constructed a single prototype, which Spiece believed was later dismantled for other work.
+
+## Bally Professional Arcade games
+
+*late 1970s*
+
+[Bob Ogdon](./bob-ogdon.md)'s first DNA assignment became Brickyard/Clowns, with Scot L. Norris contributing audio. Ogdon and Rick Spiece co-developed Football, and Ogdon later designed and programmed Bally Pin with Norris again handling its sound.
+
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -29,35 +38,7 @@ Rick Spiece joined [Dave Nutting Associates](../companies/dave-nutting-associate
 | [Sea Wolf / Missile](https://github.com/astrocadester/SeaWolf-Missile) | 1978 | Programming |
 | Grand Prix / Demolition Derby | 1981 | Developers |
 
-## Career and Projects
-
-### Early Bally Professional Arcade cartridges
-
-*from 1977*
-
-Rick Spiece began at DNA in 1977 with Seawolf/Missile, developed on wire-wrapped emulator boards before the custom chipset returned from fabrication. He went on to create Panzer Attack/Red Baron and Grand Prix/Demolition Derby, then finished Mason's Blackjack/Poker/Acey-Deucey code and replaced its shuffle with Donald Knuth's algorithm.
-
-### TERSE development at DNA
-
-*late 1970s*
-
-Rick Spiece shared an office with [Alan McNeil](./alan-mcneil.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md). Spiece remembered McNeil creating the original TERSE engine and later used the language to prototype cartridge work before completing released games in Z80 assembly.
-
-### Voltan video-pinball prototype
-
-*late 1970s*
-
-Spiece's most ambitious unreleased experiment was Voltan, a hybrid built from a conventional pinball machine with Astrocade-generated graphics placed behind the backglass. DNA constructed a single prototype, which Spiece believed was later dismantled for other work.
-
-### Bally Professional Arcade games
-
-*late 1970s*
-
-[Bob Ogdon](./bob-ogdon.md)'s first DNA assignment became Brickyard/Clowns, with Scot L. Norris contributing audio. Ogdon and Rick Spiece co-developed Football, and Ogdon later designed and programmed Bally Pin with Norris again handling its sound.
-
-## Related Pages
-
-[Mason](mason.md), [Scot Norris](scot-norris.md).
+**Related:** [Mason](mason.md), [Scot Norris](scot-norris.md).
 
 ## Sources
 

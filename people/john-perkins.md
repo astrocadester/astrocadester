@@ -1,23 +1,15 @@
 # John Perkins
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Independent Astrocade software and hardware developer**
-
-## Biography
-
 Perkins designed Blue Ram expansion products and wrote Artillery Duel as a BASIC program, published by The Arcadian in May 1980 and reproduced in the AstroBASIC manual. He subsequently revised it for commercial cartridge release. [Bob Fabris](./bob-fabris.md) recalled his advisory role at DNA. His independent work also reached the Atari 2600 through [Xonox](../companies/xonox.md).
 
-## Game Development Credits
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Artillery Duel | 1982 | Programming |
 | Artillery Duel — conversions | 1983 | Associated with subsequent conversions |
 
-## Related Pages
-
-[Dave Nutting Associates](../companies/dave-nutting-associates.md), [Perkins Engineering](../companies/perkins-engineering.md).
+**Related:** [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Perkins Engineering](../companies/perkins-engineering.md).
 
 ## Sources
 

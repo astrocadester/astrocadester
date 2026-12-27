@@ -1,24 +1,22 @@
 # Alan McNeil
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
+*Also credited as: Al McNeil.*
 
-**Dave Nutting Associates programmer, creator of TERSE, and contributor to the Bally Professional Arcade system ROM and early software.**
+Alan McNeil worked at [Dave Nutting Associates](../companies/dave-nutting-associates.md) from March 1977 through April 1979. He developed the original TERSE engine and worked on the Bally Professional Arcade system ROM with [Jay Fenton](./jamie-fenton.md) and [Lou Harp](./lou-harp.md), writing its interrupt and sound routines as well as DEMO, Speed Math and Gunfight. Consultant Jeff McKenna completed Bingo Math near the console's ship date. [Jamie Fenton](./jamie-fenton.md) remembered Checkmate as probably Harp's work, with possible contributions from McNeil.
 
-Also credited as: Al McNeil.
+## TERSE and DNA's Z80 Development System
 
-## Biography
+McNeil wrote much of Sea Wolf II in TERSE, the compact FORTH-derived Z80 language he created for DNA. He recalled removing a layer of indirection from FORTH's inner loop and using 1 KB disk blocks rather than a conventional file system. His office mate [Rick Spiece](./rick-spiece.md) later used TERSE for cartridge prototypes before completing the released games in Z80 assembly.
 
-Alan McNeil worked at [Dave Nutting Associates](../companies/dave-nutting-associates.md) from March 1977 through April 1979. He helped build the Bally Professional Arcade system ROM with [Jay Fenton](./jamie-fenton.md) and [Lou Harp](./lou-harp.md), while consultant Jeff McKenna joined near ship time to finish Bingo Math. McNeil's credited console work also includes DEMO, Speed Math, Gunfight, and the system ROM's interrupt and sound routines. For coin-operated hardware he wrote Sea Wolf II largely in TERSE, the compact, FORTH-derived Z80 language he created for DNA. McNeil recalled that TERSE removed a layer of indirection from FORTH's inner loop and used 1 KB disk blocks rather than a conventional file system.
+McNeil helped replace DNA's shared ModComp computer and Mostek assembler with a dedicated Z80 development system using 8-inch disks and later CP/M experiments. [Terry Coleman](./terry-coleman.md) and [Tony Miller](./tony-miller.md) designed much of the probe, [Jim Hemmer](./jim-hemmer.md) handled schematics, layout and wire-wrap, [Dave Nutting](./dave-nutting.md) built the cabinet and [Dave Otto](./dave-otto.md) assisted with wire-wrap and facility work. [Brett Bilbrey](./brett-bilbrey.md), who recalled working briefly with McNeil, remembered Otto managing software releases.
 
-## Contributions
+TERSE was also demonstrated on the proposed Bally Professional Arcade computer add-on, whose original hardware design was begun by [Larry Leske](./larry-leske.md) and brought toward production by Miller. Fenton demonstrated its software.
 
-- Created TERSE, the Z80 stack language used for Sea Wolf II and later DNA games.
-- Worked with [Jay Fenton](./jamie-fenton.md) and [Lou Harp](./lou-harp.md) on the Bally Professional Arcade system ROM and wrote its interrupt and sound routines.
-- Programmed DEMO, Speed Math, Gunfight, and much of Sea Wolf II; consultant Jeff McKenna completed Bingo Math near the console's ship date.
-- Helped replace DNA's shared ModComp-based workflow with a dedicated Z80 development system built around 8-inch disks and later CP/M experiments.
-- Designed and programmed Stern's Berzerk and Frenzy after leaving DNA.
+## Berzerk and Frenzy
 
-## Game Development Credits
+After leaving DNA, McNeil joined Universal Research Laboratories, where Miller assembled the Stern team that developed Berzerk. McNeil designed and programmed the game; Coleman and Hemmer worked on hardware and printed circuits, and former DNA colleague [Bill Jahnke](./bill-jahnke.md) also joined the group. Miller recalled that the team named Evil Otto after Dave Otto. McNeil went on to create Frenzy and briefly joined Miller at Xtar to work on a 3D game.
+
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -27,69 +25,7 @@ Alan McNeil worked at [Dave Nutting Associates](../companies/dave-nutting-associ
 | [Sea Wolf II](https://github.com/astrocadester/SeaWolfII) | 1978 | Programming |
 | Speed Math / Bingo Math | 1978 | Speed Math programming |
 
-## Career and Projects
-
-### Bally Professional Arcade ROM and early software
-
-*March 1977–April 1979*
-
-Alan McNeil worked with [Jay Fenton](./jamie-fenton.md) and [Lou Harp](./lou-harp.md) on the Bally Professional Arcade system ROM. McNeil also credited consultant Jeff McKenna with completing Bingo Math near ship time, while his own work included DEMO, Speed Math, Gunfight, the ROM's interrupt and sound routines, Sea Wolf II, and the original TERSE engine. [Jamie Fenton](./jamie-fenton.md) later remembered Checkmate as probably [Lou Harp](./lou-harp.md)'s work, while allowing that McNeil may have contributed.
-
-### Building the Bally Professional Arcade team
-
-*late 1970s–early 1980s*
-
-Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of about twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers.
-
-### DNA's Z80 development system
-
-*late 1970s*
-
-Alan McNeil recalled replacing DNA's crowded ModComp and Mostek-assembler workflow with a dedicated Z80 system. [Terry Coleman](./terry-coleman.md) and [Tony Miller](./tony-miller.md) designed much of the probe, [Jim Hemmer](./jim-hemmer.md) handled schematics, layout, and wire-wrap, [Dave Nutting](./dave-nutting.md) built the cabinet, and [Dave Otto](./dave-otto.md) assisted with wire-wrap and day-to-day facility work.
-
-### TERSE development at DNA
-
-*late 1970s*
-
-[Rick Spiece](./rick-spiece.md) shared an office with Alan McNeil at [Dave Nutting Associates](../companies/dave-nutting-associates.md). Spiece remembered McNeil creating the original TERSE engine and later used the language to prototype cartridge work before completing released games in Z80 assembly.
-
-### From DNA to Stern and Xtar
-
-*late 1970s–early 1980s*
-
-After leaving DNA, [Tony Miller](./tony-miller.md) helped staff Universal Research Laboratories for Stern and recruited Alan McNeil first, followed by former DNA colleagues [Terry Coleman](./terry-coleman.md), [Jim Hemmer](./jim-hemmer.md), and [Bill Jahnke](./bill-jahnke.md). Miller managed Berzerk while McNeil designed and programmed the game; McNeil later created Frenzy and briefly joined Miller at Xtar to work on a 3D project.
-
-### Bally Professional Arcade computer add-on
-
-*late 1970s*
-
-[Larry Leske](./larry-leske.md) began DNA's Bally Professional Arcade computer add-on before leaving for Zilog. [Tony Miller](./tony-miller.md) then took over its hardware, brought the prototype toward a manufacturable design, and helped connect it to a dual Micropolis floppy drive. Miller handled setup and support during public demonstrations while [Jay Fenton](./jamie-fenton.md) presented the software, which included Alan McNeil's TERSE language.
-
-### DNA facilities and release management
-
-*late 1970s–early 1980s*
-
-[Dave Otto](./dave-otto.md) handled facilities and security at [Dave Nutting Associates](../companies/dave-nutting-associates.md) while also helping with practical technical work. Alan McNeil remembered him doing wire wrap on the Z80 development system and handling phones and office duties; [Brett Bilbrey](./brett-bilbrey.md) recalled that Otto tightly controlled version releases.
-
-### Namesake of Berzerk's Evil Otto
-
-*c. 1980*
-
-[Tony Miller](./tony-miller.md) stated that the Berzerk team named Evil Otto after [Dave Otto](./dave-otto.md), the facility and security employee from their earlier workplace at [Dave Nutting Associates](../companies/dave-nutting-associates.md). Alan McNeil's archive recollections independently document Otto's DNA role and the workplace friction surrounding it.
-
-### Working with DNA colleagues
-
-*early 1980s*
-
-[Brett Bilbrey](./brett-bilbrey.md) recalled working briefly with Alan McNeil near the end of McNeil's time at [Dave Nutting Associates](../companies/dave-nutting-associates.md). Bilbrey identified [Dave Otto](./dave-otto.md) as the facility manager during the same period.
-
-## Later Career
-
-[Tony Miller](./tony-miller.md) recruited McNeil from DNA as Universal Research Laboratories staffed the Stern group that created Berzerk. McNeil designed and programmed Berzerk and later Frenzy; former DNA coworkers [Terry Coleman](./terry-coleman.md) and [Jim Hemmer](./jim-hemmer.md) handled hardware and printed-circuit work. McNeil later joined Miller at Xtar for a time to work on a 3D game.
-
-## Related Pages
-
-[Bob Ogdon](bob-ogdon.md), [Jeff Frederiksen](jeff-frederiksen.md), [Bally/Midway](../companies/bally-midway.md).
+**Related:** [Bob Ogdon](bob-ogdon.md), [Jeff Frederiksen](jeff-frederiksen.md), [Bally/Midway](../companies/bally-midway.md).
 
 ## Sources
 

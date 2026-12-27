@@ -1,28 +1,10 @@
 # Brian Taylor
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
+Brian Taylor was the AMI silicon designer who worked with [Jeff Frederiksen](./jeff-frederiksen.md) on the Bally Arcade custom chipset. Frederiksen developed the original TTL architecture to replace much of the discrete circuitry in DNA's processor-based arcade platform, and Taylor converted it into five-micrometer silicon.
 
-**AMI silicon designer who translated Jeff Frederiksen's Bally Arcade logic design into the production custom-chip set.**
+The chipset became the foundation of the Bally Professional Arcade, including its home-computer expansion connector.
 
-## Biography
-
-In his archive interview, [Jeff Frederiksen](./jeff-frederiksen.md) identified Brian Taylor as the principal AMI designer who converted DNA's TTL design into five-micrometer silicon for the Bally Arcade custom-chip family.
-
-## Contributions
-
-- Converted the Bally Arcade TTL architecture into AMI's production custom silicon.
-
-## Career and Projects
-
-### The Bally Arcade custom chipset
-
-*mid-to-late 1970s*
-
-[Jeff Frederiksen](./jeff-frederiksen.md) designed a custom chip set to replace much of the remaining TTL circuitry in DNA's processor-based arcade platform. AMI engineer Brian Taylor translated the design into 5-micron silicon. Frederiksen then shaped the same architecture into the Bally Professional Arcade, including a home-computer expansion connector. His later clock-driver letter and Bally-assigned bitmap patents document his continuing responsibility for the hardware.
-
-## Related Pages
-
-[Bally/Midway](../companies/bally-midway.md), [Dave Nutting Associates](../companies/dave-nutting-associates.md).
+**Related:** [Bally/Midway](../companies/bally-midway.md), [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 

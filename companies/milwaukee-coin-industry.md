@@ -1,44 +1,34 @@
 # Milwaukee Coin Industry
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Coin-operated game engineering before DNA**
-
-## Company History
-
 [Dave Nutting](../people/dave-nutting.md) operated Milwaukee Coin Industry, where [Jeff Frederiksen](../people/jeff-frederiksen.md) investigated electronically controlled pinball. Their early microprocessor work and the Bally Brain helped establish the technical and business relationships that led to DNA in 1974.
-
-## Relationships
 
 [Dave Nutting](../people/dave-nutting.md) operated Milwaukee Coin Industry before founding DNA.
 
-## Related People
+## People
 
 - [Bill Nutting](../people/bill-nutting.md)
 - [Dave Nutting](../people/dave-nutting.md)
 - [Jeff Frederiksen](../people/jeff-frederiksen.md)
 
-## Development History
-
-### The Nutting brothers' coin-operated businesses
+## The Nutting brothers' coin-operated businesses
 
 *1960s–early 1970s*
 
 Brothers Bill and [Dave Nutting](../people/dave-nutting.md) first overlapped in the coin-operated quiz-machine business, but their later companies were distinct. Bill's [Nutting Associates](./nutting-associates.md) operated in California and manufactured Computer Space; Dave returned to Milwaukee and developed his own line through [Nutting Industries](./nutting-industries.md) and Milwaukee Coin Industry before forming DNA.
 
-### Milwaukee Coin and the Bally Brain
+## Milwaukee Coin and the Bally Brain
 
 *early 1970s*
 
 At Milwaukee Coin Industry, [Dave Nutting](../people/dave-nutting.md) asked [Jeff Frederiksen](../people/jeff-frederiksen.md) to attempt an electronic pinball machine. Frederiksen designed a multiplexed switch-and-lamp system around Intel's 4004 and later 4040 processors. A side-by-side demonstration using two Bally Flicker machines convinced Bally management that the electronic controller worked and helped open the way for solid-state pinball.
 
-### Milwaukee Coin Industry and Red Baron
+## Milwaukee Coin Industry and Red Baron
 
 *1971*
 
 A contemporary Cash Box photograph identifies [Dave Nutting](../people/dave-nutting.md) with Milwaukee Coin Industry colleagues JoAn Mason and David Winter around the company's Red Baron electromechanical game.
 
-### Founding Dave Nutting Associates
+## Founding Dave Nutting Associates
 
 *1974*
 

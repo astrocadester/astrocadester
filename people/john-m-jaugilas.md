@@ -1,14 +1,8 @@
 # John M. Jaugilas
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Commodore 64 programmer**
-
-## Biography
-
 Jaugilas programmed the C64 edition of [Action Graphics](../companies/action-graphics.md)’ Rock ’n Bolt, published by [Activision](../companies/activision.md) in 1985. The game credits also identify [Carl Norgren](./carl-norgren.md) for the ColecoVision version and [David Thiel](./david-thiel.md) for music.
 
-## Game Development Credits
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |

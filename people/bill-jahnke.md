@@ -1,22 +1,14 @@
 # Bill Jahnke
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Astrocade cartridge programmer**
-
-## Biography
-
 Jahnke is credited for the 1979 home-console Amazing Maze / Tic-Tac-Toe cartridge. The cartridge brought the arcade maze game to the Z80-based home console alongside Tic-Tac-Toe.
 
-## Game Development Credits
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Amazing Maze / Tic-Tac-Toe | 1979 | Programming |
 
-## Related Pages
-
-[Dave Nutting Associates](../companies/dave-nutting-associates.md).
+**Related:** [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 

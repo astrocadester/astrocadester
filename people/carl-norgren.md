@@ -1,22 +1,14 @@
 # Carl Norgren
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Game designer and programmer**
-
-## Biography
-
 Norgren is credited with the ColecoVision version of Rock ’n Bolt. The C64 version was programmed separately by [John M. Jaugilas](./john-m-jaugilas.md). Available development credits associate Norgren with [Action Graphics](../companies/action-graphics.md).
 
-## Game Development Credits
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Rock ’n Bolt | 1985 | ColecoVision programming |
 
-## Related Pages
-
-[David Thiel](david-thiel.md).
+**Related:** [David Thiel](david-thiel.md).
 
 ## Sources
 

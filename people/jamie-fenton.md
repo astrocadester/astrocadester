@@ -1,27 +1,76 @@
 # Jamie Fenton
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Dave Nutting Associates system and game programmer who helped create the Bally Professional Arcade ROM, wrote Bally BASIC and AstroBASIC, contributed to ZGRASS, and developed Gorf, Robby Roto, and Ms. Gorf.**
-
-Also credited as: Jay Fenton; Jamie Faye Fenton.
-
-## Biography
+*Also credited as: Jay Fenton; Jamie Faye Fenton.*
 
 Jamie Fenton, credited as Jay Fenton during her Bally and [Dave Nutting Associates](../companies/dave-nutting-associates.md) work, was one of the central programmers behind the Bally Professional Arcade. She worked with [Alan McNeil](./alan-mcneil.md) and [Lou Harp](./lou-harp.md) on the system ROM, wrote Bally BASIC and its later AstroBASIC revision, and created experimental versions including Color BASIC. Fenton also helped Tom DeFanti and [Nola Donato](./nola-donato.md) develop ZGRASS and demonstrated software for the Bally computer add-on. In DNA's coin-operated work she programmed 280 Zzzap and Gorf, then developed The Adventures of Robby Roto and the unreleased Ms. Gorf. Surviving Gorf and AstroBASIC source recovered from her disks documents both her game work and DNA's TERSE-based development practice.
 
-## Contributions
+Her BASIC work included Extended BASIC, an experimental 32-color version of Color BASIC and a utility for converting 300-baud tapes to 2000 baud.
 
-- Helped [Alan McNeil](./alan-mcneil.md) and [Lou Harp](./lou-harp.md) create the Bally Professional Arcade system ROM and its early software environment.
-- Wrote Bally BASIC and the later AstroBASIC revision; source dated December 1980 was recovered from her original disks.
-- Developed Extended BASIC and demonstrated the unreleased 32-color Color BASIC experiment.
-- Collaborated with Tom DeFanti and [Nola Donato](./nola-donato.md) on ZGRASS and demonstrated software on the Bally Professional Arcade computer add-on.
-- Programmed 280 Zzzap and Gorf; recovered Gorf source confirms that the arcade game was developed in TERSE.
-- Developed The Adventures of Robby Roto and moved on to the unreleased Ms. Gorf after Robby Roto's disappointing commercial reception.
-- Created Astrocade programs including Life, Nuke the @&#%$*, and a 300-baud-to-2000-baud tape conversion utility.
-- Preserved and donated source disks, documentation, and an ICEbox development system used to reconstruct DNA's programming environment.
+## University of Wisconsin–Milwaukee and early arcade games
 
-## Game Development Credits
+*early-to-mid 1970s*
+
+Jamie Fenton and [Tom McHugh](./tom-mchugh.md) knew each other through the University of Wisconsin–Milwaukee computer community and entered DNA's early video-game work together. Fenton's account places both programmers in the transition from experimental university graphics to the 8080 platform behind Gun Fight and Amazing Maze.
+
+## Bally Professional Arcade ROM and early software
+
+*March 1977–April 1979*
+
+[Alan McNeil](./alan-mcneil.md) worked with Jay Fenton and [Lou Harp](./lou-harp.md) on the Bally Professional Arcade system ROM. McNeil also credited consultant Jeff McKenna with completing Bingo Math near ship time, while his own work included DEMO, Speed Math, Gunfight, the ROM's interrupt and sound routines, Sea Wolf II, and the original TERSE engine. Jamie Fenton later remembered Checkmate as probably [Lou Harp](./lou-harp.md)'s work, with possible contributions from McNeil.
+
+## Bally BASIC and AstroBASIC
+
+*1977–1980*
+
+Fenton created Bally BASIC as a compact programming environment for the Professional Arcade and later revised it as AstroBASIC. She also developed expanded and experimental variants, including Color BASIC, and used the language for programs such as Life and Nuke the @&#%$*. A December 1980 AstroBASIC assembly listing recovered from her original disks preserves the implementation.
+
+## Bally add-on and ZGRASS
+
+*1977–1982*
+
+[Nola Donato](./nola-donato.md), Jay Fenton, and Tom DeFanti developed ZGRASS for the Bally computer add-on after DeFanti connected with [Jeff Frederiksen](./jeff-frederiksen.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](./tony-miller.md) supported its hardware and demonstrations.
+
+## Building the Bally Professional Arcade team
+
+*late 1970s–early 1980s*
+
+Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of about twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers.
+
+## Bally Professional Arcade computer add-on
+
+*late 1970s*
+
+[Larry Leske](./larry-leske.md) began DNA's Bally Professional Arcade computer add-on before leaving for Zilog. [Tony Miller](./tony-miller.md) then took over its hardware, brought the prototype toward a manufacturable design, and helped connect it to a dual Micropolis floppy drive. Miller handled setup and support during public demonstrations while Jay Fenton presented the software, which included [Alan McNeil](./alan-mcneil.md)'s TERSE language.
+
+## Extra Bases, Gorf, and Wizard of Wor
+
+*late 1970s–1981*
+
+After his home-cartridge work, [Bob Ogdon](./bob-ogdon.md) moved to DNA's coin-operated Extra Bases, Gorf, and Wizard of Wor teams. Ogdon credited [Dave Nutting](./dave-nutting.md) with the central ideas behind Gorf and Wizard of Wor. Fenton programmed Gorf in TERSE and worked within Ogdon's broader design group.
+
+## DNA game development team
+
+*late 1970s–early 1980s*
+
+Jamie Fenton and [Bob Ogdon](./bob-ogdon.md) worked in DNA's game-development group, with Fenton programming Gorf in TERSE within the broader design organization Ogdon described. In a later interview Ogdon remembered Fenton as an exceptionally capable engineer and colleague.
+
+## Robby Roto and Ms. Gorf
+
+*1981–1982*
+
+Fenton developed The Adventures of Robby Roto with [Dave Nutting](./dave-nutting.md), then moved to Ms. Gorf after Robby Roto failed to find a large market. Contemporary 1982 footage records Fenton discussing Robby Roto and demonstrating the fast, still-silent Ms. Gorf prototype. The sequel was left unreleased when the arcade market contracted.
+
+## Preserving the DNA development archive
+
+*2010–2018*
+
+Fenton retained DNA disks, source listings, manuals, and an ICEbox development system for decades. Al Kossow began recovering the unusual disk formats, exposing Gorf, AstroBASIC, TERSE, and partial Ms. Gorf material. Fenton later donated the hardware and documents to the Computer History Museum, where the collection supports continued reconstruction of DNA's tools and software.
+
+## Later Career
+
+Fenton later co-founded MacroMind and created VideoWorks, the animation program that evolved into MacroMind Director and then Macromedia Director. She subsequently worked in software and research, including at SRI International. Her preserved disks, documents, and ICEbox development hardware eventually entered the Computer History Museum collection, making original Bally, TERSE, Gorf, Ms. Gorf, and AstroBASIC material available for study.
+
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -38,75 +87,7 @@ Jamie Fenton, credited as Jay Fenton during her Bally and [Dave Nutting Associat
 | Pitstop | 1983 | C64 conversion |
 | Beamrider — AG conversions | 1983–84 | C64 conversion |
 
-## Career and Projects
-
-### University of Wisconsin–Milwaukee and early arcade games
-
-*early-to-mid 1970s*
-
-Jamie Fenton and [Tom McHugh](./tom-mchugh.md) knew each other through the University of Wisconsin–Milwaukee computer community and entered DNA's early video-game work together. Fenton's account places both programmers in the transition from experimental university graphics to the 8080 platform behind Gun Fight and Amazing Maze.
-
-### Bally Professional Arcade ROM and early software
-
-*March 1977–April 1979*
-
-[Alan McNeil](./alan-mcneil.md) worked with Jay Fenton and [Lou Harp](./lou-harp.md) on the Bally Professional Arcade system ROM. McNeil also credited consultant Jeff McKenna with completing Bingo Math near ship time, while his own work included DEMO, Speed Math, Gunfight, the ROM's interrupt and sound routines, Sea Wolf II, and the original TERSE engine. Jamie Fenton later remembered Checkmate as probably [Lou Harp](./lou-harp.md)'s work, while allowing that McNeil may have contributed.
-
-### Bally BASIC and AstroBASIC
-
-*1977–1980*
-
-Fenton created Bally BASIC as a compact programming environment for the Professional Arcade and later revised it as AstroBASIC. She also developed expanded and experimental variants, including Color BASIC, and used the language for programs such as Life and Nuke the @&#%$*. A December 1980 AstroBASIC assembly listing recovered from her original disks preserves the implementation.
-
-### Bally add-on and ZGRASS
-
-*1977–1982*
-
-[Nola Donato](./nola-donato.md), Jay Fenton, and Tom DeFanti developed ZGRASS for the Bally computer add-on after DeFanti connected with [Jeff Frederiksen](./jeff-frederiksen.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](./tony-miller.md) supported its hardware and demonstrations.
-
-### Building the Bally Professional Arcade team
-
-*late 1970s–early 1980s*
-
-Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of about twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers.
-
-### Bally Professional Arcade computer add-on
-
-*late 1970s*
-
-[Larry Leske](./larry-leske.md) began DNA's Bally Professional Arcade computer add-on before leaving for Zilog. [Tony Miller](./tony-miller.md) then took over its hardware, brought the prototype toward a manufacturable design, and helped connect it to a dual Micropolis floppy drive. Miller handled setup and support during public demonstrations while Jay Fenton presented the software, which included [Alan McNeil](./alan-mcneil.md)'s TERSE language.
-
-### Extra Bases, Gorf, and Wizard of Wor
-
-*late 1970s–1981*
-
-After his home-cartridge work, [Bob Ogdon](./bob-ogdon.md) moved to DNA's coin-operated Extra Bases, Gorf, and Wizard of Wor teams. Ogdon credited [Dave Nutting](./dave-nutting.md) with the central ideas behind Gorf and Wizard of Wor. Fenton programmed Gorf in TERSE and worked within Ogdon's broader design group.
-
-### DNA game development team
-
-*late 1970s–early 1980s*
-
-Jamie Fenton and [Bob Ogdon](./bob-ogdon.md) worked in DNA's game-development group, with Fenton programming Gorf in TERSE within the broader design organization Ogdon described. In a later interview Ogdon remembered Fenton as an exceptionally capable engineer and colleague.
-
-### Robby Roto and Ms. Gorf
-
-*1981–1982*
-
-Fenton developed The Adventures of Robby Roto with [Dave Nutting](./dave-nutting.md), then moved to Ms. Gorf after Robby Roto failed to find a large market. Contemporary 1982 footage records Fenton discussing Robby Roto and demonstrating the fast, still-silent Ms. Gorf prototype. The sequel was left unreleased when the arcade market contracted.
-
-### Preserving the DNA development archive
-
-*2010–2018*
-
-Fenton retained DNA disks, source listings, manuals, and an ICEbox development system for decades. Al Kossow began recovering the unusual disk formats, exposing Gorf, AstroBASIC, TERSE, and partial Ms. Gorf material. Fenton later donated the hardware and documents to the Computer History Museum, where the collection supports continued reconstruction of DNA's tools and software.
-
-## Later Career
-
-Fenton later co-founded MacroMind and created VideoWorks, the animation program that evolved into MacroMind Director and then Macromedia Director. She subsequently worked in software and research, including at SRI International. Her preserved disks, documents, and ICEbox development hardware eventually entered the Computer History Museum collection, making original Bally, TERSE, Gorf, Ms. Gorf, and AstroBASIC material available for study.
-
-## Related Pages
-
-[Dave Rolfe](dave-rolfe.md), [Action Graphics](../companies/action-graphics.md), [Bally/Midway](../companies/bally-midway.md), [Epyx](../companies/epyx.md).
+**Related:** [Dave Rolfe](dave-rolfe.md), [Action Graphics](../companies/action-graphics.md), [Bally/Midway](../companies/bally-midway.md), [Epyx](../companies/epyx.md).
 
 ## Sources
 

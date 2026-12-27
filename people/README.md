@@ -1,8 +1,6 @@
 # People
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-Developers, engineers, designers, artists, audio specialists and contributors associated with DNA, the Astrocade and related studios. Profiles feature biographies, game credits, original works, platform conversions and professional relationships.
+Developers, engineers, designers, artists, audio specialists and contributors associated with DNA, the Astrocade and related studios.
 
 | Person | Role |
 | --- | --- |

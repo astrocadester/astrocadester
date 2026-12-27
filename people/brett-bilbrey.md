@@ -1,82 +1,29 @@
 # Brett Bilbrey
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
+While studying electrical engineering at the University of Michigan, Brett Bilbrey bought a Bally Arcade and reverse-engineered its Z80 hardware and ROM. He and his friends [Michael Toth](./michael-toth.md) and [Marion Nalepa](./marion-nalepa.md) founded [Spectre Systems](../companies/spectre-systems.md) in the late 1970s and early 1980s. They built a TRS-80 development system that mapped expansion RAM into the console's cartridge space, allowing them to write and test cartridge software.
 
-**Spectre Systems co-founder, Bally Arcade programmer and hardware designer, and later Action Graphics contract developer.**
+## ICBM Attack and Treasure Cove
 
-## Biography
+Bilbrey designed and programmed both games using Spectre's development system. For ICBM Attack he also designed and built a controller with an analog joystick, keypad and side buttons. Nalepa contributed the game's sound, while [George Moses](./george-moses.md) composed Treasure Cove's nautical musical score. Toth handled business arrangements and negotiated distribution through [Esoterica](../companies/esoterica.md).
 
-While studying electrical engineering at the University of Michigan, Bilbrey bought a Bally Arcade, reverse-engineered its Z80-based hardware and ROM, and helped [Spectre Systems](../companies/spectre-systems.md) build a TRS-80 development system that mapped expansion RAM into the console's cartridge space. His investigation of the intercept register and experiments with a light pen brought him into contact with [Jeff Frederiksen](./jeff-frederiksen.md), who invited him to [Dave Nutting Associates](../companies/dave-nutting-associates.md). Bilbrey remained in school and used Spectre's tools to create ICBM Attack and Treasure Cove. He also designed and built the [Spectre Systems](../companies/spectre-systems.md) controller used by ICBM Attack and intended for other games.
+Bilbrey's investigation of the intercept register uncovered a hardware problem, and his experiments with a light pen caught the attention of [Jeff Frederiksen](./jeff-frederiksen.md), who invited him to Chicago to visit [Dave Nutting Associates](../companies/dave-nutting-associates.md). He stayed at the university and continued developing Spectre cartridges. He later recalled working briefly with [Alan McNeil](./alan-mcneil.md) and credited facility manager [Dave Otto](./dave-otto.md) with managing DNA's software releases. McNeil also remembered Otto helping with wire-wrap on the Z80 development system.
 
-## Contributions
+Bilbrey shared assembly routines, sprite and sound techniques and other discoveries through The Arcadian, Cursor and the Michigan Bally Users Group. [Fred Cornett](./fred-cornett.md) drew on those discussions for the Cursor Group's Peek 'n Poke manual. Bilbrey also shared original source code, development notes, prototypes and tapes with the Astrocade community.
 
-- Co-founded [Spectre Systems](../companies/spectre-systems.md) with friends [Michael Toth](./michael-toth.md) and [Marion Nalepa](./marion-nalepa.md); Toth handled business arrangements and Nalepa contributed sound to ICBM Attack.
-- Designed and programmed ICBM Attack and Treasure Cove using Spectre's custom Z80 development system.
-- Designed and built the [Spectre Systems](../companies/spectre-systems.md) controller, combining an analog joystick, keypad, and side buttons for ICBM Attack and possible future games.
-- Published Bally Arcade assembly techniques and programs through The Arcadian and Cursor and shared discoveries with the Michigan Bally Users Group.
-- Preserved and shared source code, development notes, prototypes, tapes, and other early Bally Arcade material with the modern archive community.
-- Accepted an [Action Graphics](../companies/action-graphics.md) assignment for the early Cosmic Raiders project. He returned the UV-1 development system, and Bob Ogdon programmed the released cartridge.
+## Cosmic Raiders
 
-## Game Development Credits
+[Action Graphics](../companies/action-graphics.md), founded by [Dave Nutting](./dave-nutting.md), Frederiksen and [Bob Ogdon](./bob-ogdon.md), contracted Bilbrey for early work on Cosmic Raiders and supplied a DataMax UV-1 development system running TERSE. Bilbrey returned the system, and Ogdon programmed the released cartridge with [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md) and [Lisa Natting](./lisa-natting.md).
+
+## Digital Video and Apple
+
+After graduating and following the closure of DNA's game development operation, Bilbrey joined Frederiksen, David Shu and Otto at Frederiksen and Shu Laboratories. Their digital-video frame-buffer work became Video Explorer and led to the Intelligent Resources–Integrated Systems spin-off. Bilbrey subsequently worked at Intelligent Paradigm and spent twelve years at Apple, where he led the Technology Advancement Group and worked on the Mac mini, Apple TV and built-in iSight cameras.
+
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | ICBM Attack / Missile Attack | 1982 / 1985 | Programming |
 | [Treasure Cove](https://github.com/astrocadester/treasure) | 1983 | Development |
-
-## Career and Projects
-
-### Spectre Systems
-
-*late 1970s–early 1980s*
-
-Brett Bilbrey co-founded [Spectre Systems](../companies/spectre-systems.md) with [Michael Toth](./michael-toth.md) and [Marion Nalepa](./marion-nalepa.md). Bilbrey designed and programmed the games, Toth handled business arrangements and negotiated distribution through [Esoterica](../companies/esoterica.md), and Nalepa contributed sound to ICBM Attack.
-
-### Technical publishing and user groups
-
-*late 1970s–early 1980s*
-
-Brett Bilbrey shared reverse-engineering results, assembly routines, sprite techniques, and sound techniques through user groups and newsletters. He recalled teaching [Fred Cornett](./fred-cornett.md) material used in Cursor's Peek & Poke Manual and working with [George Moses](./george-moses.md) on several Bally Arcade projects.
-
-### DNA facilities and release management
-
-*late 1970s–early 1980s*
-
-[Dave Otto](./dave-otto.md) handled facilities and security at [Dave Nutting Associates](../companies/dave-nutting-associates.md) while also helping with practical technical work. [Alan McNeil](./alan-mcneil.md) remembered him doing wire wrap on the Z80 development system and handling phones and office duties; Brett Bilbrey recalled that Otto tightly controlled version releases.
-
-### Spectre Systems and DNA
-
-*c. 1980–early 1980s*
-
-After Brett Bilbrey's reverse engineering exposed an intercept-register hardware problem, [Jeff Frederiksen](./jeff-frederiksen.md) invited him to Chicago. Bilbrey remained at the University of Michigan and demonstrated his remote cartridge-development system by creating ICBM Attack and then Treasure Cove.
-
-### Working with DNA colleagues
-
-*early 1980s*
-
-Brett Bilbrey recalled working briefly with [Alan McNeil](./alan-mcneil.md) near the end of McNeil's time at [Dave Nutting Associates](../companies/dave-nutting-associates.md). Bilbrey identified [Dave Otto](./dave-otto.md) as the facility manager during the same period.
-
-### Action Graphics and Cosmic Raiders
-
-*early 1980s*
-
-[Dave Nutting](./dave-nutting.md) and [Jeff Frederiksen](./jeff-frederiksen.md) formed [Action Graphics](../companies/action-graphics.md) with [Bob Ogdon](./bob-ogdon.md), who served as president. The company contracted Brett Bilbrey after his two Spectre cartridges and supplied a DataMax UV-1 running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md), and [Lisa Natting](./lisa-natting.md).
-
-### Treasure Cove music
-
-*early 1980s*
-
-Brett Bilbrey programmed Treasure Cove while [George Moses](./george-moses.md) created its nautical musical score.
-
-### From DNA to digital video
-
-*after the early-1980s video-game contraction*
-
-After DNA's game-development operation closed, Brett Bilbrey joined [Jeff Frederiksen](./jeff-frederiksen.md), David Shu, and former DNA colleague [Dave Otto](./dave-otto.md) at Frederiksen and Shu Laboratories. Their digital-video frame-buffer work became Video Explorer and led to the Intelligent Resources–Integrated Systems spin-off.
-
-## Later Career
-
-After graduating, Bilbrey joined Frederiksen and Shu Laboratories after Bally's game-development operation at [Dave Nutting Associates](../companies/dave-nutting-associates.md) had closed. He later worked at Intelligent Resources–Integrated Systems and Intelligent Paradigm on computer and broadcast-video technology, including the Video Explorer frame buffer. He subsequently spent twelve years at Apple, where he led the Technology Advancement Group and worked on products and technologies including the Mac mini, Apple TV, and built-in iSight cameras.
 
 ## Sources
 

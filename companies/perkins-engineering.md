@@ -1,24 +1,16 @@
 # Perkins Engineering
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Independent Astrocade hardware and software**
-
-## Company History
-
 [John Perkins](../people/john-perkins.md) developed Blue Ram memory and expansion hardware and software for the Bally Arcade. Artillery Duel evolved from his BASIC program to a commercial cartridge.
-
-## Relationships
 
 Perkins advised DNA during development of the cartridge but operated independently. [Xonox](./xonox.md) later published conversions on other platforms.
 
-## Related People
+## People
 
 - [John Perkins](../people/john-perkins.md)
 
-## Related Games and Products
+## Games and Products
 
-| Game / Program | Year | Credited Personnel |
+| Game / Program | Year | People |
 | --- | --- | --- |
 | Artillery Duel | 1982 | [John Perkins](../people/john-perkins.md) |
 

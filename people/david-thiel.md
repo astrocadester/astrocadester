@@ -1,14 +1,8 @@
 # David Thiel
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Interactive audio designer and musician**
-
-## Biography
-
 Thiel worked on arcade sound at Gottlieb before joining [Action Graphics](../companies/action-graphics.md). His professional biography identifies Artillery Duel (Atari 2600), Beamrider and Pitstop (Atari computers); the development credits also list Family Feud, Rock ’n Bolt and Winter Games. He subsequently worked at Free-Radical Software/[Incredible Technologies](../companies/incredible-technologies.md), including audio for the Amiga and Atari ST versions of Winter Games, and produced audio for pinball machines.
 
-## Game Development Credits
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -16,9 +10,7 @@ Thiel worked on arcade sound at Gottlieb before joining [Action Graphics](../com
 | Rock ’n Bolt | 1985 | Audio |
 | Winter Games — original | 1985 | Audio |
 
-## Related Pages
-
-[Carl Norgren](carl-norgren.md), [Elaine Hodgson](elaine-hodgson.md), [John M. Jaugilas](john-m-jaugilas.md), [Richard Ditton](richard-ditton.md).
+**Related:** [Carl Norgren](carl-norgren.md), [Elaine Hodgson](elaine-hodgson.md), [John M. Jaugilas](john-m-jaugilas.md), [Richard Ditton](richard-ditton.md).
 
 ## Sources
 

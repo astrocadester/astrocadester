@@ -1,41 +1,28 @@
 # Dave Armstrong
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Action Graphics designer whose first project was Quest for the Orb under Bob Ogdon's supervision.**
-
-## Biography
-
 [Bob Ogdon](./bob-ogdon.md) told Electronic Games that he was supervising new designer Dave Armstrong's first project, Quest for the Orb, with [Action Graphics](../companies/action-graphics.md)' FORTH-like graphics environment. Armstrong also received a documentation credit in The Incredible Wizard manual.
 
-## Contributions
+He and [Scot Norris](./scot-norris.md) wrote the documentation for The Incredible Wizard.
 
-- Designed Quest for the Orb as his first [Action Graphics](../companies/action-graphics.md) project.
-- Co-wrote documentation for The Incredible Wizard with [Scot Norris](./scot-norris.md).
-
-## Game Development Credits
-
-| Game / Program | Year | Contribution |
-| --- | --- | --- |
-| Conan the Barbarian / Quest for the Orb | 1982–85 | Development |
-
-## Career and Projects
-
-### Arcade games adapted for the home
+## Arcade games adapted for the home
 
 *1981–1982*
 
 [Bob Ogdon](./bob-ogdon.md) adapted DNA's arcade work for the revived Astrocade as Space Fortress and The Incredible Wizard. As president of [Action Graphics](../companies/action-graphics.md), he also supervised Dave Armstrong's first cartridge project, Quest for the Orb, using the studio's graphics-oriented development language.
 
-### The Incredible Wizard at Action Graphics
+## The Incredible Wizard at Action Graphics
 
 *1981–1982*
 
-[Action Graphics](../companies/action-graphics.md) adapted DNA's Wizard of Wor design for the Astrocade as The Incredible Wizard. The surviving manual and [Bob Ogdon](./bob-ogdon.md)'s interview identify a multi-person team: Ogdon and [Tom McHugh](./tom-mchugh.md) on programming, [Scot Norris](./scot-norris.md) on sound, [Julie Malan](./julie-malan.md) on graphics, and Norris and Dave Armstrong on documentation.
+[Action Graphics](../companies/action-graphics.md) adapted DNA's Wizard of Wor design for the Astrocade as The Incredible Wizard. The game manual and [Bob Ogdon](./bob-ogdon.md)'s interview identify a multi-person team: Ogdon and [Tom McHugh](./tom-mchugh.md) on programming, [Scot Norris](./scot-norris.md) on sound, [Julie Malan](./julie-malan.md) on graphics, and Norris and Dave Armstrong on documentation.
 
-## Related Pages
+## Games
 
-[Dave Nutting Associates](../companies/dave-nutting-associates.md).
+| Game / Program | Year | Contribution |
+| --- | --- | --- |
+| Conan the Barbarian / Quest for the Orb | 1982–85 | Development |
+
+**Related:** [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 

@@ -1,24 +1,16 @@
 # Xonox
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Third-party cartridge publisher**
-
-## Company History
-
 Xonox is associated with the multi-platform releases of Artillery Duel following its Astrocade origins. The ports have platform-specific credits.
-
-## Relationships
 
 [John Perkins](../people/john-perkins.md) also worked on other Atari 2600 titles for Xonox.
 
-## Related People
+## People
 
 - [John Perkins](../people/john-perkins.md)
 
-## Related Games and Products
+## Games and Products
 
-| Game / Program | Year | Credited Personnel |
+| Game / Program | Year | People |
 | --- | --- | --- |
 | Artillery Duel — conversions | 1983 | [John Perkins](../people/john-perkins.md) |
 

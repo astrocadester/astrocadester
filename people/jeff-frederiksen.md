@@ -1,88 +1,66 @@
 # Jeff Frederiksen
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Electronics engineer and chief hardware architect whose processor-based arcade work led from the Bally Brain and Gun Fight to the custom chipset at the heart of the Bally Professional Arcade.**
-
-Also credited as: Jeffrey Frederiksen; Jeffrey E. Frederiksen; Jeff Fredericksen.
-
-## Biography
+*Also credited as: Jeffrey Frederiksen; Jeffrey E. Frederiksen; Jeff Fredericksen.*
 
 Jeff Frederiksen learned electronics in the U.S. Air Force and later joined [Dave Nutting](./dave-nutting.md) at [Milwaukee Coin Industry](../companies/milwaukee-coin-industry.md). In a 2011 archive interview, Frederiksen described replacing an electromechanical Bally Flicker pinball machine with an Intel 4004/4040 controller housed in the “Bally Brain.” He then built an Intel 8080 bitmap-video prototype that Frederiksen and Nutting carried to Midway; it became the hardware basis for Gun Fight. Seeking to reduce the remaining TTL circuitry, Frederiksen designed the Bally Arcade custom chipset with AMI engineer [Brian Taylor](./brian-taylor.md). Although conceived for coin-operated games, he deliberately shaped the Bally Professional Arcade for home use and included an expansion connector for a keyboard and computer peripherals.
 
-## Contributions
+His Bally-assigned patents 4,296,930 and 4,301,503 cover bitmap graphics techniques later licensed to Astrocade. He continued supporting the console through hardware fixes and public demonstrations.
 
-- Developed the Intel 4004/4040 Bally Brain controller and demonstrated solid-state pinball control to Bally management.
-- Built the 8080 bitmap-video prototype that became the platform for Gun Fight and DNA's later processor-based arcade games.
-- Designed the Bally Arcade custom chipset with AMI engineer [Brian Taylor](./brian-taylor.md) and adapted the architecture for the home market.
-- Held Bally-assigned patents 4,296,930 and 4,301,503 covering bitmap graphics techniques later licensed to Astrocade.
-- Supported the system after release through hardware fixes, public demonstrations, and the proposed ZGRASS computer add-on.
-
-## Game Development Credits
-
-| Game / Program | Year | Contribution |
-| --- | --- | --- |
-| Flicker (prototype) | 1974 | Development |
-| [Amazing Maze](https://github.com/astrocadester/amazing-maze) | 1976 | Development |
-| Calculator — built-in | 1978 | Programming |
-
-## Career and Projects
-
-### Milwaukee Coin and the Bally Brain
+## Milwaukee Coin and the Bally Brain
 
 *early 1970s*
 
 At [Milwaukee Coin Industry](../companies/milwaukee-coin-industry.md), [Dave Nutting](./dave-nutting.md) asked Jeff Frederiksen to attempt an electronic pinball machine. Frederiksen designed a multiplexed switch-and-lamp system around Intel's 4004 and later 4040 processors. A side-by-side demonstration using two Bally Flicker machines convinced Bally management that the electronic controller worked and helped open the way for solid-state pinball.
 
-### Founding Dave Nutting Associates
+## Founding Dave Nutting Associates
 
 *1974*
 
 [Dave Nutting](./dave-nutting.md) and Jeff Frederiksen established [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1974 after their processor-based game work at [Milwaukee Coin Industry](../companies/milwaukee-coin-industry.md). [Jamie Fenton](./jamie-fenton.md)'s firsthand biography and the Art Institute of Chicago's oral-history publication describe the partnership and its role as [Bally Midway](../companies/bally-midway.md)'s research-and-development group.
 
-### The 8080 prototype and Gun Fight
+## The 8080 prototype and Gun Fight
 
 *mid-1970s*
 
 Frederiksen replaced the dense TTL logic of contemporary video games with an Intel 8080 and a bitmap display. Nutting accompanied him to Midway with the experimental prototype and pitched Gun Fight to Hank Ross and Iggy Wolverton, who approved the project. A later historical account identifies [Tom McHugh](./tom-mchugh.md) and Nutting with the game's software and describes Amazing Maze as a test program that became a commercial release.
 
-### The Bally Arcade custom chipset
+## The Bally Arcade custom chipset
 
 *mid-to-late 1970s*
 
 Jeff Frederiksen designed a custom chip set to replace much of the remaining TTL circuitry in DNA's processor-based arcade platform. AMI engineer [Brian Taylor](./brian-taylor.md) translated the design into 5-micron silicon. Frederiksen then shaped the same architecture into the Bally Professional Arcade, including a home-computer expansion connector. His later clock-driver letter and Bally-assigned bitmap patents document his continuing responsibility for the hardware.
 
-### Bally add-on and ZGRASS
+## Bally add-on and ZGRASS
 
 *1977–1982*
 
 [Nola Donato](./nola-donato.md), [Jay Fenton](./jamie-fenton.md), and Tom DeFanti developed ZGRASS for the Bally computer add-on after DeFanti connected with Jeff Frederiksen at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](./tony-miller.md) supported its hardware and demonstrations.
 
-### Building the Bally Professional Arcade team
+## Building the Bally Professional Arcade team
 
 *late 1970s–early 1980s*
 
 Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of about twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers.
 
-### Bally Professional Arcade hardware
+## Bally Professional Arcade hardware
 
 *late 1970s*
 
 [Tony Miller](./tony-miller.md) worked at DNA while the Arcade's Address, Data, and I/O chips were being developed. He requested the BUZOFF signal so expansion hardware could isolate the custom-chip bus and return data to the Z80. Miller later described how [Terry Coleman](./terry-coleman.md) and Jeff Frederiksen verified the chip logic and how [Jim Hemmer](./jim-hemmer.md)'s printed-circuit work supported the console and later Stern team.
 
-### Spectre Systems and DNA
+## Spectre Systems and DNA
 
 *c. 1980–early 1980s*
 
 After [Brett Bilbrey](./brett-bilbrey.md)'s reverse engineering exposed an intercept-register hardware problem, Jeff Frederiksen invited him to Chicago. Bilbrey remained at the University of Michigan and demonstrated his remote cartridge-development system by creating ICBM Attack and then Treasure Cove.
 
-### Action Graphics and Cosmic Raiders
+## Action Graphics and Cosmic Raiders
 
 *early 1980s*
 
 [Dave Nutting](./dave-nutting.md) and Jeff Frederiksen formed [Action Graphics](../companies/action-graphics.md) with [Bob Ogdon](./bob-ogdon.md), who served as president. The company contracted [Brett Bilbrey](./brett-bilbrey.md) after his two Spectre cartridges and supplied a DataMax UV-1 running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md), and [Lisa Natting](./lisa-natting.md).
 
-### From DNA to digital video
+## From DNA to digital video
 
 *after the early-1980s video-game contraction*
 
@@ -92,9 +70,15 @@ After DNA's game-development operation closed, [Brett Bilbrey](./brett-bilbrey.m
 
 Frederiksen remained involved as the home system expanded toward a computer. At Astrovision's March 1981 sales meeting he demonstrated the revised BASIC interface, discussed the planned add-under, and presented ZGRASS with Tom DeFanti. His 1979 letter to [Bob Fabris](./bob-fabris.md) also documents a clock-driver repair for early Arcade hardware. After the video-game contraction, Frederiksen and David Shu formed Frederiksen and Shu Laboratories, where [Brett Bilbrey](./brett-bilbrey.md) worked on digital-video systems that led to Video Explorer. Frederiksen later worked in Apple's VLSI group.
 
-## Related Pages
+## Games
 
-[Alan McNeil](alan-mcneil.md).
+| Game / Program | Year | Contribution |
+| --- | --- | --- |
+| Flicker (prototype) | 1974 | Development |
+| [Amazing Maze](https://github.com/astrocadester/amazing-maze) | 1976 | Development |
+| Calculator — built-in | 1978 | Programming |
+
+**Related:** [Alan McNeil](alan-mcneil.md).
 
 ## Sources
 

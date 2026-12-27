@@ -1,18 +1,10 @@
 # Action Graphics
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Astrocade cartridges and multi-platform game development**
-
-## Company History
-
 Established in 1981 with [Bob Ogdon](../people/bob-ogdon.md) as president, Action Graphics grew out of the DNA/Bally home-console development environment. Its team produced Astrocade cartridges and then developed or converted titles for platforms including ColecoVision, ADAM and Commodore 64. The company closed in 1985 during Winter Games development.
-
-## Relationships
 
 The organization retained a connection to DNA personnel and development technology, including the UV-1 and TERSE. After closure, [Elaine Hodgson](../people/elaine-hodgson.md) and [Richard Ditton](../people/richard-ditton.md) continued their work independently and formed [Incredible Technologies](./incredible-technologies.md).
 
-## Related People
+## People
 
 - [Bob Ogdon](../people/bob-ogdon.md)
 - [Brett Bilbrey](../people/brett-bilbrey.md)
@@ -34,9 +26,27 @@ The organization retained a connection to DNA personnel and development technolo
 - [Scot Norris](../people/scot-norris.md)
 - [Tom McHugh](../people/tom-mchugh.md)
 
-## Related Games and Products
+## Action Graphics and Cosmic Raiders
 
-| Game / Program | Year | Credited Personnel |
+*early 1980s*
+
+[Dave Nutting](../people/dave-nutting.md) and [Jeff Frederiksen](../people/jeff-frederiksen.md) formed Action Graphics with [Bob Ogdon](../people/bob-ogdon.md), who served as president. The company contracted [Brett Bilbrey](../people/brett-bilbrey.md) after his two Spectre cartridges and supplied a DataMax UV-1 running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](../people/scot-norris.md), [Julie Malan](../people/julie-malan.md), and [Lisa Natting](../people/lisa-natting.md).
+
+## Arcade games adapted for the home
+
+*1981–1982*
+
+[Bob Ogdon](../people/bob-ogdon.md) adapted DNA's arcade work for the revived Astrocade as Space Fortress and The Incredible Wizard. As president of Action Graphics, he also supervised [Dave Armstrong](../people/dave-armstrong.md)'s first cartridge project, Quest for the Orb, using the studio's graphics-oriented development language.
+
+## The Incredible Wizard at Action Graphics
+
+*1981–1982*
+
+Action Graphics adapted DNA's Wizard of Wor design for the Astrocade as The Incredible Wizard. The game manual and [Bob Ogdon](../people/bob-ogdon.md)'s interview identify a multi-person team: Ogdon and [Tom McHugh](../people/tom-mchugh.md) on programming, [Scot Norris](../people/scot-norris.md) on sound, [Julie Malan](../people/julie-malan.md) on graphics, and Norris and [Dave Armstrong](../people/dave-armstrong.md) on documentation.
+
+## Games and Products
+
+| Game / Program | Year | People |
 | --- | --- | --- |
 | Cosmic Raiders | 1982–83 | [Bob Ogdon](../people/bob-ogdon.md), [Scot Norris](../people/scot-norris.md), [Julie Malan](../people/julie-malan.md), [Lisa Natting](../people/lisa-natting.md) |
 | [Solar Conqueror](https://github.com/astrocadester/solarcnq/) | 1982–83 | [Tom McHugh](../people/tom-mchugh.md), [Scot Norris](../people/scot-norris.md), [Julie Malan](../people/julie-malan.md) |
@@ -52,26 +62,6 @@ The organization retained a connection to DNA personnel and development technolo
 | Jeopardy! — ADAM | 1985 | — |
 | Rock ’n Bolt | 1985 | [Carl Norgren](../people/carl-norgren.md), [John M. Jaugilas](../people/john-m-jaugilas.md), [David Thiel](../people/david-thiel.md) |
 | Winter Games — original | 1985 | [Richard Ditton](../people/richard-ditton.md), [Elaine Hodgson](../people/elaine-hodgson.md), [David Thiel](../people/david-thiel.md) |
-
-## Development History
-
-### Action Graphics and Cosmic Raiders
-
-*early 1980s*
-
-[Dave Nutting](../people/dave-nutting.md) and [Jeff Frederiksen](../people/jeff-frederiksen.md) formed Action Graphics with [Bob Ogdon](../people/bob-ogdon.md), who served as president. The company contracted [Brett Bilbrey](../people/brett-bilbrey.md) after his two Spectre cartridges and supplied a DataMax UV-1 running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](../people/scot-norris.md), [Julie Malan](../people/julie-malan.md), and [Lisa Natting](../people/lisa-natting.md).
-
-### Arcade games adapted for the home
-
-*1981–1982*
-
-[Bob Ogdon](../people/bob-ogdon.md) adapted DNA's arcade work for the revived Astrocade as Space Fortress and The Incredible Wizard. As president of Action Graphics, he also supervised [Dave Armstrong](../people/dave-armstrong.md)'s first cartridge project, Quest for the Orb, using the studio's graphics-oriented development language.
-
-### The Incredible Wizard at Action Graphics
-
-*1981–1982*
-
-Action Graphics adapted DNA's Wizard of Wor design for the Astrocade as The Incredible Wizard. The surviving manual and [Bob Ogdon](../people/bob-ogdon.md)'s interview identify a multi-person team: Ogdon and [Tom McHugh](../people/tom-mchugh.md) on programming, [Scot Norris](../people/scot-norris.md) on sound, [Julie Malan](../people/julie-malan.md) on graphics, and Norris and [Dave Armstrong](../people/dave-armstrong.md) on documentation.
 
 ## Sources
 

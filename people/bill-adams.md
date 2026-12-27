@@ -1,14 +1,8 @@
 # Bill Adams
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Astrocade cartridge programmer**
-
-## Biography
-
 Adams programmed the released Galactic Invasion and Pirate’s Chase cartridges and the Muncher and Soccer projects, which survive in prototype form.
 
-## Game Development Credits
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -17,9 +11,7 @@ Adams programmed the released Galactic Invasion and Pirate’s Chase cartridges 
 | Pac-Man / Muncher | 1983 | Programming |
 | Soccer / Dribbling / Shoot Out | 1985 | Programming |
 
-## Related Pages
-
-[Dave Nutting Associates](../companies/dave-nutting-associates.md).
+**Related:** [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 

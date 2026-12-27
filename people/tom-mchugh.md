@@ -1,19 +1,26 @@
 # Tom McHugh
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Early DNA game programmer associated with Gun Fight and later credited on Action Graphics' home adaptation The Incredible Wizard.**
-
-## Biography
-
 Tom McHugh worked in the early processor-based game group around [Dave Nutting](./dave-nutting.md) and [Jeff Frederiksen](./jeff-frederiksen.md). Archive histories identify him with the software for Gun Fight, built on Frederiksen's 8080 bitmap platform. The Incredible Wizard manual later credited McHugh, [Scot Norris](./scot-norris.md), and [Julie Malan](./julie-malan.md) as its creators in conjunction with [Action Graphics](../companies/action-graphics.md).
 
-## Contributions
+## The 8080 prototype and Gun Fight
 
-- Programmed early 8080 game software associated with Gun Fight.
-- Received an explicit creator credit for The Incredible Wizard with [Scot Norris](./scot-norris.md) and [Julie Malan](./julie-malan.md).
+*mid-1970s*
 
-## Game Development Credits
+Frederiksen replaced the dense TTL logic of contemporary video games with an Intel 8080 and a bitmap display. Nutting accompanied him to Midway with the experimental prototype and pitched Gun Fight to Hank Ross and Iggy Wolverton, who approved the project. A later historical account identifies Tom McHugh and Nutting with the game's software and describes Amazing Maze as a test program that became a commercial release.
+
+## University of Wisconsin–Milwaukee and early arcade games
+
+*early-to-mid 1970s*
+
+[Jamie Fenton](./jamie-fenton.md) and Tom McHugh knew each other through the University of Wisconsin–Milwaukee computer community and entered DNA's early video-game work together. Fenton's account places both programmers in the transition from experimental university graphics to the 8080 platform behind Gun Fight and Amazing Maze.
+
+## The Incredible Wizard at Action Graphics
+
+*1981–1982*
+
+[Action Graphics](../companies/action-graphics.md) adapted DNA's Wizard of Wor design for the Astrocade as The Incredible Wizard. The game manual and [Bob Ogdon](./bob-ogdon.md)'s interview identify a multi-person team: Ogdon and Tom McHugh on programming, [Scot Norris](./scot-norris.md) on sound, [Julie Malan](./julie-malan.md) on graphics, and Norris and [Dave Armstrong](./dave-armstrong.md) on documentation.
+
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -25,29 +32,7 @@ Tom McHugh worked in the early processor-based game group around [Dave Nutting](
 | [Solar Conqueror](https://github.com/astrocadester/solarcnq/) | 1982–83 | Programming |
 | The Incredible Wizard / Wizard of Wor | 1982 | Developers |
 
-## Career and Projects
-
-### The 8080 prototype and Gun Fight
-
-*mid-1970s*
-
-Frederiksen replaced the dense TTL logic of contemporary video games with an Intel 8080 and a bitmap display. Nutting accompanied him to Midway with the experimental prototype and pitched Gun Fight to Hank Ross and Iggy Wolverton, who approved the project. A later historical account identifies Tom McHugh and Nutting with the game's software and describes Amazing Maze as a test program that became a commercial release.
-
-### University of Wisconsin–Milwaukee and early arcade games
-
-*early-to-mid 1970s*
-
-[Jamie Fenton](./jamie-fenton.md) and Tom McHugh knew each other through the University of Wisconsin–Milwaukee computer community and entered DNA's early video-game work together. Fenton's account places both programmers in the transition from experimental university graphics to the 8080 platform behind Gun Fight and Amazing Maze.
-
-### The Incredible Wizard at Action Graphics
-
-*1981–1982*
-
-[Action Graphics](../companies/action-graphics.md) adapted DNA's Wizard of Wor design for the Astrocade as The Incredible Wizard. The surviving manual and [Bob Ogdon](./bob-ogdon.md)'s interview identify a multi-person team: Ogdon and Tom McHugh on programming, [Scot Norris](./scot-norris.md) on sound, [Julie Malan](./julie-malan.md) on graphics, and Norris and [Dave Armstrong](./dave-armstrong.md) on documentation.
-
-## Related Pages
-
-[Bally/Midway](../companies/bally-midway.md), [Dave Nutting Associates](../companies/dave-nutting-associates.md).
+**Related:** [Bally/Midway](../companies/bally-midway.md), [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 

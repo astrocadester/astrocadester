@@ -1,14 +1,8 @@
 # Julie Malan
 
-[Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
-
-**Action Graphics cartridge artist**
-
-## Biography
-
 Malan created graphics for Cosmic Raiders and Solar Conqueror and is among the creators credited in The Incredible Wizard manual. Her work documents the distinct graphics role in [Action Graphics](../companies/action-graphics.md)’ multidisciplinary cartridge teams.
 
-## Game Development Credits
+## Games
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -16,9 +10,7 @@ Malan created graphics for Cosmic Raiders and Solar Conqueror and is among the c
 | [Solar Conqueror](https://github.com/astrocadester/solarcnq/) | 1982–83 | Graphics |
 | The Incredible Wizard / Wizard of Wor | 1982 | Developers |
 
-## Related Pages
-
-[Bob Ogdon](bob-ogdon.md), [Lisa Natting](lisa-natting.md), [Scot Norris](scot-norris.md), [Tom McHugh](tom-mchugh.md).
+**Related:** [Bob Ogdon](bob-ogdon.md), [Lisa Natting](lisa-natting.md), [Scot Norris](scot-norris.md), [Tom McHugh](tom-mchugh.md).
 
 ## Sources
 
