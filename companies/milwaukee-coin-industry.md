@@ -18,7 +18,13 @@
 - [Dave Nutting](../people/dave-nutting.md)
 - [Jeff Frederiksen](../people/jeff-frederiksen.md)
 
-## Documented Work
+## Development History
+
+### The Nutting brothers' coin-operated businesses
+
+*1960s–early 1970s*
+
+Brothers Bill and [Dave Nutting](../people/dave-nutting.md) first overlapped in the coin-operated quiz-machine business, but their later companies were distinct. Bill's [Nutting Associates](./nutting-associates.md) operated in California and manufactured Computer Space; Dave returned to Milwaukee and developed his own line through [Nutting Industries](./nutting-industries.md) and Milwaukee Coin Industry before forming DNA.
 
 ### Milwaukee Coin and the Bally Brain
 
@@ -26,23 +32,17 @@
 
 At Milwaukee Coin Industry, [Dave Nutting](../people/dave-nutting.md) asked [Jeff Frederiksen](../people/jeff-frederiksen.md) to attempt an electronic pinball machine. Frederiksen designed a multiplexed switch-and-lamp system around Intel's 4004 and later 4040 processors. A side-by-side demonstration using two Bally Flicker machines convinced Bally management that the electronic controller worked and helped open the way for solid-state pinball.
 
-### Founding Dave Nutting Associates
-
-*1974*
-
-[Dave Nutting](../people/dave-nutting.md) and [Jeff Frederiksen](../people/jeff-frederiksen.md) established [Dave Nutting Associates](./dave-nutting-associates.md) in 1974 after their processor-based game work at Milwaukee Coin Industry. [Jamie Fenton](../people/jamie-fenton.md)'s firsthand biography and the Art Institute of Chicago's oral-history publication independently describe the partnership and its role as [Bally Midway](./bally-midway.md)'s research-and-development group.
-
-### The Nutting brothers' separate coin-op companies
-
-*1960s–early 1970s*
-
-Brothers Bill and [Dave Nutting](../people/dave-nutting.md) first overlapped in the coin-operated quiz-machine business, but their later companies were distinct. Bill's [Nutting Associates](./nutting-associates.md) operated in California and manufactured Computer Space; Dave returned to Milwaukee and developed his own line through [Nutting Industries](./nutting-industries.md) and Milwaukee Coin Industry before forming DNA.
-
 ### Milwaukee Coin Industry and Red Baron
 
 *1971*
 
-A contemporary Cash Box photograph identifies [Dave Nutting](../people/dave-nutting.md) with Milwaukee Coin Industry colleagues JoAn Mason and David Winter around the company's Red Baron electromechanical game. The source establishes this early team before DNA's better-known processor and video-game work.
+A contemporary Cash Box photograph identifies [Dave Nutting](../people/dave-nutting.md) with Milwaukee Coin Industry colleagues JoAn Mason and David Winter around the company's Red Baron electromechanical game.
+
+### Founding Dave Nutting Associates
+
+*1974*
+
+[Dave Nutting](../people/dave-nutting.md) and [Jeff Frederiksen](../people/jeff-frederiksen.md) established [Dave Nutting Associates](./dave-nutting-associates.md) in 1974 after their processor-based game work at Milwaukee Coin Industry. [Jamie Fenton](../people/jamie-fenton.md)'s firsthand biography and the Art Institute of Chicago's oral-history publication describe the partnership and its role as [Bally Midway](./bally-midway.md)'s research-and-development group.
 
 ## Sources
 

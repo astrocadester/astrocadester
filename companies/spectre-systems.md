@@ -26,7 +26,7 @@ Spectrecade was the label associated with its releases. Treasure Cove was publis
 | ICBM Attack / Missile Attack | 1982 / 1985 | [Brett Bilbrey](../people/brett-bilbrey.md), [Marion Nalepa](../people/marion-nalepa.md) |
 | [Treasure Cove](https://github.com/astrocadester/treasure) | 1983 | [Brett Bilbrey](../people/brett-bilbrey.md), [Marion Nalepa](../people/marion-nalepa.md), [Michael Toth](../people/michael-toth.md) |
 
-## Documented Work
+## Development History
 
 ### Spectre Systems
 
@@ -46,7 +46,7 @@ Spectrecade was the label associated with its releases. Treasure Cove was publis
 - [Brett Bilbrey — history](https://groups.io/g/ballyalley/message/7330)
 - [Brett Bilbrey — controller design](https://groups.io/g/ballyalley/message/15660)
 - [Cosmic Raiders correction](https://groups.io/g/ballyalley/message/16985)
-- [Msg #7334](https://groups.io/g/ballyalley/message/7334)
-- [Msg #15579](https://groups.io/g/ballyalley/message/15579)
-- [Msg #10316](https://groups.io/g/ballyalley/message/10316)
-- [Msg #10808](https://groups.io/g/ballyalley/message/10808)
+- [Brett Bilbrey — Spectre and Esoterica roles (message #7334)](https://groups.io/g/ballyalley/message/7334)
+- [Spectre partners and surviving controllers (message #15579)](https://groups.io/g/ballyalley/message/15579)
+- [Brett Bilbrey — work with George Moses (message #10316)](https://groups.io/g/ballyalley/message/10316)
+- [Joystik — Astrocade's Underground (message #10808)](https://groups.io/g/ballyalley/message/10808)

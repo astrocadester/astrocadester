@@ -14,12 +14,6 @@ Jaugilas programmed the C64 edition of [Action Graphics](../companies/action-gra
 | --- | --- | --- |
 | Rock ’n Bolt | 1985 | C64 programming |
 
-## Game and Project Connections
-
-Related personnel: [Carl Norgren](./carl-norgren.md), [David Thiel](./david-thiel.md).
-
-Related companies: [Action Graphics](../companies/action-graphics.md).
-
 ## Sources
 
 - [Lemon64 — Rock ’n Bolt C64 credits](https://www.lemon64.com/game/rock-n-bolt)

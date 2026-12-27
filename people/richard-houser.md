@@ -12,18 +12,15 @@ Richard Houser compiled the Astrocade Sourcebook, a 114-page catalog of known pr
 
 - Compiled and published the 114-page semiannual Astrocade Sourcebook.
 
-## Work and Collaborators
+## Career and Projects
 
-### The independent Astrocade ecosystem
+### The independent Astrocade community
 
-1983 · Wavemakers, Tiny Arcade, The Bit Fiddlers, RMH Enterprises, ABC Hobbycraft · Wavemakers software library, Omega Valley, Machine Language Manager, Astrocade Sourcebook, The Arcadian newsletter
+*1983*
 
 Danny Goodman's 1983 Joystik feature documented an interdependent Astrocade economy after Bally's withdrawal: independent programmers and publishers supplied software and tools, [Bob Fabris](./bob-fabris.md) connected users through the Arcadian, Richard Houser cataloged the field, and ABC Hobbycraft distributed hardware and third-party products.
 
-Collaborators: [Mike Peace](./mike-peace.md) (Wavemakers software publisher); [Tom McConnell](./tom-mcconnell.md) (Tiny Arcade founder and programmer); [George Moses](./george-moses.md) (music software developer); [Andy Guevara](./andy-guevara.md) (Bit Fiddlers machine-language tool developer); [Bob Fabris](./bob-fabris.md) (Arcadian editor and community organizer); [Guy McLimore, Jr.](./guy-mclimore.md) (ABC Hobbycraft dealer); Danny Goodman (contemporary reporter).
-
-Evidence:
-- [Msg #10808 — Astrocade's Underground](https://groups.io/g/ballyalley/message/10808)
+[Mike Peace](./mike-peace.md) published software through Wavemakers; [Tom McConnell](./tom-mcconnell.md) founded Tiny Arcade and wrote its software. [George Moses](./george-moses.md) developed music software; [Andy Guevara](./andy-guevara.md) developed machine-language tools through The Bit Fiddlers; [Guy McLimore, Jr.](./guy-mclimore.md) distributed Astrocade products through ABC Hobbycraft.
 
 ## Sources
 

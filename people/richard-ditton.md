@@ -14,11 +14,9 @@ Ditton worked with [Elaine Hodgson](./elaine-hodgson.md) on the C64 Winter Games
 | --- | --- | --- |
 | Winter Games — original | 1985 | Programming; completion after studio closure |
 
-## Game and Project Connections
+## Related Pages
 
-Related personnel: [Elaine Hodgson](./elaine-hodgson.md), [David Thiel](./david-thiel.md).
-
-Related companies: [Action Graphics](../companies/action-graphics.md).
+[David Thiel](david-thiel.md).
 
 ## Sources
 

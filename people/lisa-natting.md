@@ -14,11 +14,9 @@ Natting is credited alongside [Julie Malan](./julie-malan.md) for the graphics i
 | --- | --- | --- |
 | Cosmic Raiders | 1982–83 | Graphics |
 
-## Game and Project Connections
+## Related Pages
 
-Related personnel: [Bob Ogdon](./bob-ogdon.md), [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md).
-
-Related companies: [Action Graphics](../companies/action-graphics.md).
+[Action Graphics](../companies/action-graphics.md).
 
 ## Sources
 

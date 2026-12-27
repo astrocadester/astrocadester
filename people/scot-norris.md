@@ -18,11 +18,9 @@ Norris contributed to the Astrocade cartridge catalog and the [Action Graphics](
 | [Solar Conqueror](https://github.com/astrocadester/solarcnq/) | 1982–83 | Design / audio |
 | The Incredible Wizard / Wizard of Wor | 1982 | Developers |
 
-## Game and Project Connections
+## Related Pages
 
-Related personnel: [Bob Ogdon](./bob-ogdon.md), [Rick Spiece](./rick-spiece.md), [Julie Malan](./julie-malan.md), [Lisa Natting](./lisa-natting.md), [Tom McHugh](./tom-mchugh.md).
-
-Related companies: [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Action Graphics](../companies/action-graphics.md).
+[Bob Ogdon](bob-ogdon.md), [Julie Malan](julie-malan.md), [Lisa Natting](lisa-natting.md), [Rick Spiece](rick-spiece.md), [Tom McHugh](tom-mchugh.md), [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 

@@ -14,11 +14,9 @@ Norgren is credited with the ColecoVision version of Rock ’n Bolt. The C64 ver
 | --- | --- | --- |
 | Rock ’n Bolt | 1985 | ColecoVision programming |
 
-## Game and Project Connections
+## Related Pages
 
-Related personnel: [John M. Jaugilas](./john-m-jaugilas.md), [David Thiel](./david-thiel.md).
-
-Related companies: [Action Graphics](../companies/action-graphics.md).
+[David Thiel](david-thiel.md).
 
 ## Sources
 

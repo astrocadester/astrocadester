@@ -14,11 +14,9 @@ Rolfe created the original Beamrider; [Action Graphics](../companies/action-grap
 | --- | --- | --- |
 | Beamrider — AG conversions | 1983–84 | Original game creator |
 
-## Game and Project Connections
+## Related Pages
 
-Related personnel: [Jamie Fenton](./jamie-fenton.md).
-
-Related companies: [Action Graphics](../companies/action-graphics.md).
+[Jamie Fenton](jamie-fenton.md).
 
 ## Sources
 

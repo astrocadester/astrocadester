@@ -4,7 +4,7 @@
 
 **Spectre Systems co-founder and business manager for ICBM Attack and Treasure Cove.**
 
-Also credited or referenced as: Mike Toth.
+Also credited as: Mike Toth.
 
 ## Biography
 
@@ -21,31 +21,22 @@ Michael Toth co-founded [Spectre Systems](../companies/spectre-systems.md) with 
 | --- | --- | --- |
 | [Treasure Cove](https://github.com/astrocadester/treasure) | 1983 | Development |
 
-## Work and Collaborators
+## Career and Projects
 
 ### Spectre Systems
 
-late 1970s–early 1980s · [Spectre Systems](../companies/spectre-systems.md) · Spectre Bally Arcade development system, ICBM Attack, Spectre Systems controller, Treasure Cove
+*late 1970s–early 1980s*
 
 [Brett Bilbrey](./brett-bilbrey.md) co-founded [Spectre Systems](../companies/spectre-systems.md) with Michael Toth and [Marion Nalepa](./marion-nalepa.md). Bilbrey designed and programmed the games, Toth handled business arrangements and negotiated distribution through [Esoterica](../companies/esoterica.md), and Nalepa contributed sound to ICBM Attack.
 
-Collaborators: [Brett Bilbrey](./brett-bilbrey.md) (co-founder, programmer, and hardware designer); [Marion Nalepa](./marion-nalepa.md) (partner and sound contributor).
+## Related Pages
 
-Evidence:
-- [Msg #7330](https://groups.io/g/ballyalley/message/7330)
-- [Msg #7334](https://groups.io/g/ballyalley/message/7334)
-- [Msg #15579](https://groups.io/g/ballyalley/message/15579)
-
-## Game and Project Connections
-
-Related personnel: [Brett Bilbrey](./brett-bilbrey.md), [Marion Nalepa](./marion-nalepa.md).
-
-Related companies: [Spectre Systems](../companies/spectre-systems.md), [Esoterica](../companies/esoterica.md), [Action Graphics](../companies/action-graphics.md).
+[Action Graphics](../companies/action-graphics.md).
 
 ## Sources
 
 - [Brett Bilbrey — Spectre and Esoterica roles (message #7334)](https://groups.io/g/ballyalley/message/7334)
 - [Spectre Systems membership and releases (message #6262)](https://groups.io/g/ballyalley/message/6262)
 - [ICBM Attack controller photographs (message #7929)](https://groups.io/g/ballyalley/message/7929)
-- [Msg #7330](https://groups.io/g/ballyalley/message/7330)
-- [Msg #15579](https://groups.io/g/ballyalley/message/15579)
+- [Brett Bilbrey — History of Brett and Bally (message #7330)](https://groups.io/g/ballyalley/message/7330)
+- [Spectre partners and surviving controllers (message #15579)](https://groups.io/g/ballyalley/message/15579)

@@ -53,15 +53,15 @@ The organization retained a connection to DNA personnel and development technolo
 | Rock ’n Bolt | 1985 | [Carl Norgren](../people/carl-norgren.md), [John M. Jaugilas](../people/john-m-jaugilas.md), [David Thiel](../people/david-thiel.md) |
 | Winter Games — original | 1985 | [Richard Ditton](../people/richard-ditton.md), [Elaine Hodgson](../people/elaine-hodgson.md), [David Thiel](../people/david-thiel.md) |
 
-## Documented Work
+## Development History
 
 ### Action Graphics and Cosmic Raiders
 
 *early 1980s*
 
-[Dave Nutting](../people/dave-nutting.md) and [Jeff Frederiksen](../people/jeff-frederiksen.md) formed Action Graphics with [Bob Ogdon](../people/bob-ogdon.md), who served as president. The company contracted [Brett Bilbrey](../people/brett-bilbrey.md) after his two Spectre cartridges and supplied a DataMax UV-1 running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, Scot L. Norris, [Julie Malan](../people/julie-malan.md), and [Lisa Natting](../people/lisa-natting.md).
+[Dave Nutting](../people/dave-nutting.md) and [Jeff Frederiksen](../people/jeff-frederiksen.md) formed Action Graphics with [Bob Ogdon](../people/bob-ogdon.md), who served as president. The company contracted [Brett Bilbrey](../people/brett-bilbrey.md) after his two Spectre cartridges and supplied a DataMax UV-1 running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](../people/scot-norris.md), [Julie Malan](../people/julie-malan.md), and [Lisa Natting](../people/lisa-natting.md).
 
-### Coin-op designs brought home
+### Arcade games adapted for the home
 
 *1981–1982*
 
@@ -80,9 +80,9 @@ Action Graphics adapted DNA's Wizard of Wor design for the Astrocade as The Incr
 - [Cosmic Raiders manual](https://ballyalley.com/cart_manuals/text_manuals/Cosmic_Raiders.txt)
 - [Richard Ditton interview](https://ggbmagazine.com/articles/just-incredible/)
 - [Cosmic Raiders — credit reference](https://www.mobygames.com/company/1149/action-graphics-inc/)
-- [Msg #7330](https://groups.io/g/ballyalley/message/7330)
-- [Msg #11790](https://groups.io/g/ballyalley/message/11790)
-- [Msg #10791](https://groups.io/g/ballyalley/message/10791)
-- [Msg #11121](https://groups.io/g/ballyalley/message/11121)
-- [Msg #11131](https://groups.io/g/ballyalley/message/11131)
-- [Msg #690](https://groups.io/g/ballyalley/message/690)
+- [Brett Bilbrey — History of Brett and Bally (message #7330)](https://groups.io/g/ballyalley/message/7330)
+- [Brett Bilbrey — Action Graphics formation (message #11790)](https://groups.io/g/ballyalley/message/11790)
+- [Electronic Games — Meet Bob Ogdon, archived in message #10791](https://groups.io/g/ballyalley/message/10791)
+- [Bally Alley — Arcade games adapted for the home (message #11121)](https://groups.io/g/ballyalley/message/11121)
+- [Bally Alley — Arcade games adapted for the home (message #11131)](https://groups.io/g/ballyalley/message/11131)
+- [The Incredible Wizard manual credits (message #690)](https://groups.io/g/ballyalley/message/690)

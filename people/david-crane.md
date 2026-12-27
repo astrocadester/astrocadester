@@ -15,9 +15,9 @@ Crane created the original Pitfall! and The [Activision](../companies/activision
 | Pitfall! — ColecoVision conversion | 1983 | Original game creator |
 | The Activision Decathlon — AG conversions | 1983–84 | Original game creator |
 
-## Game and Project Connections
+## Related Pages
 
-Related companies: [The Game Weavers](../companies/game-weavers.md), [Action Graphics](../companies/action-graphics.md).
+[The Game Weavers](../companies/game-weavers.md).
 
 ## Sources
 

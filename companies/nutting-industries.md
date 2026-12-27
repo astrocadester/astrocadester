@@ -17,9 +17,9 @@ Nutting Industries belongs to [Dave Nutting](../people/dave-nutting.md)’s pre-
 - [Bill Nutting](../people/bill-nutting.md)
 - [Dave Nutting](../people/dave-nutting.md)
 
-## Documented Work
+## Development History
 
-### The Nutting brothers' separate coin-op companies
+### The Nutting brothers' coin-operated businesses
 
 *1960s–early 1970s*
 

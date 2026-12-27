@@ -12,23 +12,20 @@ In his archive interview, [Jeff Frederiksen](./jeff-frederiksen.md) identified B
 
 - Converted the Bally Arcade TTL architecture into AMI's production custom silicon.
 
-## Work and Collaborators
+## Career and Projects
 
 ### The Bally Arcade custom chipset
 
-mid-to-late 1970s · [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Bally/Midway](../companies/bally-midway.md), American Microsystems, Inc. · Bally Professional Arcade hardware
+*mid-to-late 1970s*
 
 [Jeff Frederiksen](./jeff-frederiksen.md) designed a custom chip set to replace much of the remaining TTL circuitry in DNA's processor-based arcade platform. AMI engineer Brian Taylor translated the design into 5-micron silicon. Frederiksen then shaped the same architecture into the Bally Professional Arcade, including a home-computer expansion connector. His later clock-driver letter and Bally-assigned bitmap patents document his continuing responsibility for the hardware.
 
-Collaborators: [Jeff Frederiksen](./jeff-frederiksen.md) (system and custom-chip architect).
+## Related Pages
 
-Evidence:
-- [Msg #11180](https://groups.io/g/ballyalley/message/11180)
-- [Msg #11607](https://groups.io/g/ballyalley/message/11607)
-- [Msg #13976](https://groups.io/g/ballyalley/message/13976)
+[Bally/Midway](../companies/bally-midway.md), [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 
 - [Jeff Frederiksen interview — AMI chip development (message #11180)](https://groups.io/g/ballyalley/message/11180)
-- [Msg #11607](https://groups.io/g/ballyalley/message/11607)
-- [Msg #13976](https://groups.io/g/ballyalley/message/13976)
+- [Frederiksen's 1979 clock-driver repair letter (message #11607)](https://groups.io/g/ballyalley/message/11607)
+- [Frederiksen bitmap-patent report (message #13976)](https://groups.io/g/ballyalley/message/13976)

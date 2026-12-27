@@ -19,41 +19,28 @@
 | --- | --- | --- |
 | Conan the Barbarian / Quest for the Orb | 1982–85 | Development |
 
-## Work and Collaborators
+## Career and Projects
 
-### Coin-op designs brought home
+### Arcade games adapted for the home
 
-1981–1982 · [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Action Graphics](../companies/action-graphics.md) · Space Fortress, The Incredible Wizard, Quest for the Orb
+*1981–1982*
 
 [Bob Ogdon](./bob-ogdon.md) adapted DNA's arcade work for the revived Astrocade as Space Fortress and The Incredible Wizard. As president of [Action Graphics](../companies/action-graphics.md), he also supervised Dave Armstrong's first cartridge project, Quest for the Orb, using the studio's graphics-oriented development language.
 
-Collaborators: [Bob Ogdon](./bob-ogdon.md) (designer, programmer, and supervisor).
-
-Evidence:
-- [Msg #10791](https://groups.io/g/ballyalley/message/10791)
-- [Msg #11121](https://groups.io/g/ballyalley/message/11121)
-- [Msg #11131](https://groups.io/g/ballyalley/message/11131)
-
 ### The Incredible Wizard at Action Graphics
 
-1981–1982 · [Action Graphics](../companies/action-graphics.md) · The Incredible Wizard
+*1981–1982*
 
 [Action Graphics](../companies/action-graphics.md) adapted DNA's Wizard of Wor design for the Astrocade as The Incredible Wizard. The surviving manual and [Bob Ogdon](./bob-ogdon.md)'s interview identify a multi-person team: Ogdon and [Tom McHugh](./tom-mchugh.md) on programming, [Scot Norris](./scot-norris.md) on sound, [Julie Malan](./julie-malan.md) on graphics, and Norris and Dave Armstrong on documentation.
 
-Collaborators: [Bob Ogdon](./bob-ogdon.md) (designer and programmer); [Tom McHugh](./tom-mchugh.md) (programmer); Scot L. Norris (sound and documentation contributor); Julie Malan (graphics contributor).
+## Related Pages
 
-Evidence:
-- [Msg #690](https://groups.io/g/ballyalley/message/690)
-- [Msg #10791](https://groups.io/g/ballyalley/message/10791)
-
-## Game and Project Connections
-
-Related companies: [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Action Graphics](../companies/action-graphics.md).
+[Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 
 - [Bob Ogdon interview — Quest for the Orb supervision (message #10791)](https://groups.io/g/ballyalley/message/10791)
 - [The Incredible Wizard manual credits (message #690)](https://groups.io/g/ballyalley/message/690)
 - [Conan the Barbarian / Quest for the Orb — credit reference](https://vtda.org/pubs/Electronic_Fun_Computer_Games/Electronic_Fun_Computer_and_Games_Vol_01_01_1982_Nov.pdf)
-- [Msg #11121](https://groups.io/g/ballyalley/message/11121)
-- [Msg #11131](https://groups.io/g/ballyalley/message/11131)
+- [Bally Alley — Arcade games adapted for the home (message #11121)](https://groups.io/g/ballyalley/message/11121)
+- [Bally Alley — Arcade games adapted for the home (message #11131)](https://groups.io/g/ballyalley/message/11131)

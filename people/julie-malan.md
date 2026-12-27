@@ -16,11 +16,9 @@ Malan created graphics for Cosmic Raiders and Solar Conqueror and is among the c
 | [Solar Conqueror](https://github.com/astrocadester/solarcnq/) | 1982–83 | Graphics |
 | The Incredible Wizard / Wizard of Wor | 1982 | Developers |
 
-## Game and Project Connections
+## Related Pages
 
-Related personnel: [Bob Ogdon](./bob-ogdon.md), [Scot Norris](./scot-norris.md), [Lisa Natting](./lisa-natting.md), [Tom McHugh](./tom-mchugh.md).
-
-Related companies: [Action Graphics](../companies/action-graphics.md).
+[Bob Ogdon](bob-ogdon.md), [Lisa Natting](lisa-natting.md), [Scot Norris](scot-norris.md), [Tom McHugh](tom-mchugh.md).
 
 ## Sources
 

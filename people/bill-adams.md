@@ -17,9 +17,9 @@ Adams programmed the released Galactic Invasion and Pirate’s Chase cartridges 
 | Pac-Man / Muncher | 1983 | Programming |
 | Soccer / Dribbling / Shoot Out | 1985 | Programming |
 
-## Game and Project Connections
+## Related Pages
 
-Related companies: [Dave Nutting Associates](../companies/dave-nutting-associates.md).
+[Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 

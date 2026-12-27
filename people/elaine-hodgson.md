@@ -15,11 +15,9 @@ Hodgson programmed the ADAM adaptation of Family Feud according to the Game Deve
 | Family Feud — ADAM | 1985 | Programming |
 | Winter Games — original | 1985 | Completion after studio closure |
 
-## Game and Project Connections
+## Related Pages
 
-Related personnel: [David Thiel](./david-thiel.md), [Richard Ditton](./richard-ditton.md).
-
-Related companies: [Action Graphics](../companies/action-graphics.md).
+[David Thiel](david-thiel.md).
 
 ## Sources
 

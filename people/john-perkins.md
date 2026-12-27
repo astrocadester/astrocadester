@@ -15,9 +15,9 @@ Perkins designed Blue Ram expansion products and wrote Artillery Duel as a BASIC
 | Artillery Duel | 1982 | Programming |
 | Artillery Duel — conversions | 1983 | Associated with subsequent conversions |
 
-## Game and Project Connections
+## Related Pages
 
-Related companies: [Perkins Engineering](../companies/perkins-engineering.md), [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Xonox](../companies/xonox.md).
+[Dave Nutting Associates](../companies/dave-nutting-associates.md), [Perkins Engineering](../companies/perkins-engineering.md).
 
 ## Sources
 

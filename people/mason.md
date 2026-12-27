@@ -14,11 +14,9 @@ The surviving cartridge credit identifies Mason as the original programmer of Bl
 | --- | --- | --- |
 | Black Jack / Poker / Acey-Deucey | 1978–79 | Initial programming |
 
-## Game and Project Connections
+## Related Pages
 
-Related personnel: [Rick Spiece](./rick-spiece.md).
-
-Related companies: [Dave Nutting Associates](../companies/dave-nutting-associates.md).
+[Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 

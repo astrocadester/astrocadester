@@ -4,7 +4,7 @@
 
 **Dave Nutting Associates cartridge programmer and prototype developer whose work ranged from the first Bally Professional Arcade cartridges to TERSE experiments and the Voltan video-pinball prototype.**
 
-Also credited or referenced as: Ricky Spiece; Rickey Spiece; Richard Spiece.
+Also credited as: Ricky Spiece; Rickey Spiece; Richard Spiece.
 
 ## Biography
 
@@ -29,63 +29,35 @@ Rick Spiece joined [Dave Nutting Associates](../companies/dave-nutting-associate
 | [Sea Wolf / Missile](https://github.com/astrocadester/SeaWolf-Missile) | 1978 | Programming |
 | Grand Prix / Demolition Derby | 1981 | Developers |
 
-## Work and Collaborators
-
-### Office mates and TERSE
-
-late 1970s · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · TERSE
-
-Rick Spiece shared an office with [Alan McNeil](./alan-mcneil.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md). Spiece remembered McNeil creating the original TERSE engine and later used the language to prototype cartridge work before completing released games in Z80 assembly.
-
-Collaborators: [Alan McNeil](./alan-mcneil.md) (TERSE creator).
-
-Evidence:
-- [Msg #2047](https://groups.io/g/ballyalley/message/2047)
-- [Msg #2061](https://groups.io/g/ballyalley/message/2061)
+## Career and Projects
 
 ### Early Bally Professional Arcade cartridges
 
-from 1977 · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · Seawolf/Missile, Panzer Attack/Red Baron, Grand Prix/Demolition Derby, Blackjack/Poker/Acey-Deucey
+*from 1977*
 
 Rick Spiece began at DNA in 1977 with Seawolf/Missile, developed on wire-wrapped emulator boards before the custom chipset returned from fabrication. He went on to create Panzer Attack/Red Baron and Grand Prix/Demolition Derby, then finished Mason's Blackjack/Poker/Acey-Deucey code and replaced its shuffle with Donald Knuth's algorithm.
 
-Collaborators: Mason (initial Blackjack/Poker/Acey-Deucey programmer).
+### TERSE development at DNA
 
-Evidence:
-- [Msg #2047](https://groups.io/g/ballyalley/message/2047)
-- [Msg #9793](https://groups.io/g/ballyalley/message/9793)
-- [Msg #11494](https://groups.io/g/ballyalley/message/11494)
+*late 1970s*
+
+Rick Spiece shared an office with [Alan McNeil](./alan-mcneil.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md). Spiece remembered McNeil creating the original TERSE engine and later used the language to prototype cartridge work before completing released games in Z80 assembly.
 
 ### Voltan video-pinball prototype
 
-late 1970s · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · Voltan video-pinball prototype
+*late 1970s*
 
 Spiece's most ambitious unreleased experiment was Voltan, a hybrid built from a conventional pinball machine with Astrocade-generated graphics placed behind the backglass. DNA constructed a single prototype, which Spiece believed was later dismantled for other work.
 
-Evidence:
-- [Msg #2049](https://groups.io/g/ballyalley/message/2049)
-- [Msg #2050](https://groups.io/g/ballyalley/message/2050)
-- [Msg #17132](https://groups.io/g/ballyalley/message/17132)
-
 ### Bally Professional Arcade games
 
-late 1970s · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · Brickyard/Clowns, Football, Bally Pin
+*late 1970s*
 
 [Bob Ogdon](./bob-ogdon.md)'s first DNA assignment became Brickyard/Clowns, with Scot L. Norris contributing audio. Ogdon and Rick Spiece co-developed Football, and Ogdon later designed and programmed Bally Pin with Norris again handling its sound.
 
-Collaborators: [Bob Ogdon](./bob-ogdon.md) (game designer and programmer); Scot L. Norris (audio programmer).
+## Related Pages
 
-Evidence:
-- [Msg #10791](https://groups.io/g/ballyalley/message/10791)
-- [Msg #2047](https://groups.io/g/ballyalley/message/2047)
-- [Msg #11522](https://groups.io/g/ballyalley/message/11522)
-- [Msg #15564](https://groups.io/g/ballyalley/message/15564)
-
-## Game and Project Connections
-
-Related personnel: [Mason](./mason.md), [Bob Ogdon](./bob-ogdon.md), [Scot Norris](./scot-norris.md).
-
-Related companies: [Dave Nutting Associates](../companies/dave-nutting-associates.md).
+[Mason](mason.md), [Scot Norris](scot-norris.md).
 
 ## Sources
 
@@ -96,8 +68,8 @@ Related companies: [Dave Nutting Associates](../companies/dave-nutting-associate
 - [Karen Nelson letter summary — Spiece's 1979 graphics demonstration (message #17132)](https://groups.io/g/ballyalley/message/17132)
 - [Black Jack / Poker / Acey-Deucey — credit reference](https://www.ballyalley.com/faqs/astrocade_cart_and_hardware_faq.txt)
 - [Grand Prix / Demolition Derby — credit reference](https://www.ballyalley.com/astrocade_videos/Astrocade_Video_Art/Astrocade_Video_Art.html)
-- [Msg #2061](https://groups.io/g/ballyalley/message/2061)
-- [Msg #9793](https://groups.io/g/ballyalley/message/9793)
-- [Msg #10791](https://groups.io/g/ballyalley/message/10791)
-- [Msg #11522](https://groups.io/g/ballyalley/message/11522)
-- [Msg #15564](https://groups.io/g/ballyalley/message/15564)
+- [Bally Alley — TERSE development at DNA (message #2061)](https://groups.io/g/ballyalley/message/2061)
+- [Bally Alley — Early Bally Professional Arcade cartridges (message #9793)](https://groups.io/g/ballyalley/message/9793)
+- [Electronic Games — Meet Bob Ogdon, archived in message #10791](https://groups.io/g/ballyalley/message/10791)
+- [Bally Alley — Brickyard/Clowns source attribution (message #11522)](https://groups.io/g/ballyalley/message/11522)
+- [Bally Alley — Bally Pin attribution (message #15564)](https://groups.io/g/ballyalley/message/15564)

@@ -16,52 +16,31 @@ Nola Donato entered computing through molecular modeling and early vector graphi
 - Left behind surviving ZGRASS assembly listings that document her implementation work.
 - Applied early graphics-system experience to hardware simulation at Mattel Electronics and M2 system software at 3DO.
 
-## Work and Collaborators
-
-### Bally add-on and ZGRASS
-
-1977–1982 · [Dave Nutting Associates](../companies/dave-nutting-associates.md), University of Illinois Chicago · Bally Professional Arcade computer add-on, ZGRASS
-
-Nola Donato, [Jay Fenton](./jamie-fenton.md), and Tom DeFanti developed ZGRASS for the Bally computer add-on after DeFanti connected with [Jeff Frederiksen](./jeff-frederiksen.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](./tony-miller.md) supported its hardware and demonstrations.
-
-Collaborators: [Jamie Fenton](./jamie-fenton.md) (ZGRASS co-developer and software demonstrator); Tom DeFanti (GRASS creator and ZGRASS collaborator); [Jeff Frederiksen](./jeff-frederiksen.md) (Bally hardware architect and add-on advocate); [Tony Miller](./tony-miller.md) (add-on hardware engineer and demonstration support).
-
-Evidence:
-- [Msg #104](https://groups.io/g/ballyalley/message/104)
-- [Msg #1392](https://groups.io/g/ballyalley/message/1392)
-- [Msg #8418](https://groups.io/g/ballyalley/message/8418)
-- [Msg #11180](https://groups.io/g/ballyalley/message/11180)
-- [Msg #17128](https://groups.io/g/ballyalley/message/17128)
+## Career and Projects
 
 ### From GRASS to GRASS3
 
-early-to-mid 1970s · University of Illinois Chicago · GRASS, GRASS3
+*early-to-mid 1970s*
 
 At the University of Illinois Chicago, Nola Donato moved from molecular modeling into computer graphics and worked with Tom DeFanti on the PDP-11/Vector General GRASS environment. DeFanti credited his postgraduate student with generalizing the system's concepts into GRASS3; Donato later described the practical challenge of pairing artists with programmers around the early vector system.
 
-Collaborators: Tom DeFanti (GRASS creator and research collaborator).
+### Bally add-on and ZGRASS
 
-Evidence:
-- [Msg #104](https://groups.io/g/ballyalley/message/104)
-- [Msg #17128](https://groups.io/g/ballyalley/message/17128)
+*1977–1982*
+
+Nola Donato, [Jay Fenton](./jamie-fenton.md), and Tom DeFanti developed ZGRASS for the Bally computer add-on after DeFanti connected with [Jeff Frederiksen](./jeff-frederiksen.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](./tony-miller.md) supported its hardware and demonstrations.
 
 ### Future-system research at Mattel Electronics
 
-early 1980s · Mattel Electronics
+*early 1980s*
 
 After moving to California, Nola Donato joined Mattel Electronics research. She evaluated and obtained advanced computers used to simulate proposed next-generation hardware, including comparisons between pixel-addressable and sprite-based display systems.
 
-Evidence:
-- [Msg #17128](https://groups.io/g/ballyalley/message/17128)
-
 ### M2 system software
 
-after the 1983 video-game contraction through the 1990s · Intel, The 3DO Company · M2 system software
+*after the 1983 video-game contraction through the 1990s*
 
 After Mattel, Nola Donato worked on productivity software and hardware components with Intel and other companies. She later joined 3DO to write M2 platform software, briefly moving to game development after the M2 technology was sold before leaving when 3DO dropped the platform.
-
-Evidence:
-- [Msg #17128](https://groups.io/g/ballyalley/message/17128)
 
 ## Later Career
 
@@ -74,6 +53,6 @@ After moving from Chicago to California, Donato joined Mattel Electronics resear
 - [Surviving Nola Donato ZGRASS source listings (message #17131)](https://groups.io/g/ballyalley/message/17131)
 - [Tom DeFanti — ZGRASS history and design (message #14174)](https://groups.io/g/ballyalley/message/14174)
 - [1978 BASIC Zgrass paper identification (message #19412)](https://groups.io/g/ballyalley/message/19412)
-- [Msg #1392](https://groups.io/g/ballyalley/message/1392)
-- [Msg #8418](https://groups.io/g/ballyalley/message/8418)
-- [Msg #11180](https://groups.io/g/ballyalley/message/11180)
+- [Tony Miller — 1979 CES add-on demonstration (message #1392)](https://groups.io/g/ballyalley/message/1392)
+- [Bally Alley — Bally add-on and ZGRASS (message #8418)](https://groups.io/g/ballyalley/message/8418)
+- [Jeff Frederiksen interview — AMI chip development (message #11180)](https://groups.io/g/ballyalley/message/11180)

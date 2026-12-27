@@ -16,11 +16,9 @@ Thiel worked on arcade sound at Gottlieb before joining [Action Graphics](../com
 | Rock ’n Bolt | 1985 | Audio |
 | Winter Games — original | 1985 | Audio |
 
-## Game and Project Connections
+## Related Pages
 
-Related personnel: [Elaine Hodgson](./elaine-hodgson.md), [Carl Norgren](./carl-norgren.md), [John M. Jaugilas](./john-m-jaugilas.md), [Richard Ditton](./richard-ditton.md).
-
-Related companies: [Action Graphics](../companies/action-graphics.md).
+[Carl Norgren](carl-norgren.md), [Elaine Hodgson](elaine-hodgson.md), [John M. Jaugilas](john-m-jaugilas.md), [Richard Ditton](richard-ditton.md).
 
 ## Sources
 

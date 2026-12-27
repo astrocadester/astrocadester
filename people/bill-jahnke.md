@@ -14,9 +14,9 @@ Jahnke is credited for the 1979 home-console Amazing Maze / Tic-Tac-Toe cartridg
 | --- | --- | --- |
 | Amazing Maze / Tic-Tac-Toe | 1979 | Programming |
 
-## Game and Project Connections
+## Related Pages
 
-Related companies: [Dave Nutting Associates](../companies/dave-nutting-associates.md).
+[Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
 ## Sources
 

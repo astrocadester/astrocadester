@@ -24,117 +24,59 @@ While studying electrical engineering at the University of Michigan, Bilbrey bou
 | ICBM Attack / Missile Attack | 1982 / 1985 | Programming |
 | [Treasure Cove](https://github.com/astrocadester/treasure) | 1983 | Development |
 
-## Work and Collaborators
+## Career and Projects
 
 ### Spectre Systems
 
-late 1970s–early 1980s · [Spectre Systems](../companies/spectre-systems.md) · Spectre Bally Arcade development system, ICBM Attack, Spectre Systems controller, Treasure Cove
+*late 1970s–early 1980s*
 
 Brett Bilbrey co-founded [Spectre Systems](../companies/spectre-systems.md) with [Michael Toth](./michael-toth.md) and [Marion Nalepa](./marion-nalepa.md). Bilbrey designed and programmed the games, Toth handled business arrangements and negotiated distribution through [Esoterica](../companies/esoterica.md), and Nalepa contributed sound to ICBM Attack.
 
-Collaborators: [Michael Toth](./michael-toth.md) (partner and business manager); [Marion Nalepa](./marion-nalepa.md) (partner and sound contributor).
-
-Evidence:
-- [Msg #7330](https://groups.io/g/ballyalley/message/7330)
-- [Msg #7334](https://groups.io/g/ballyalley/message/7334)
-- [Msg #15579](https://groups.io/g/ballyalley/message/15579)
-
-### Joining the DNA circle
-
-c. 1980–early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · Spectre Bally Arcade development system, ICBM Attack, Treasure Cove
-
-After Brett Bilbrey's reverse engineering exposed an intercept-register hardware problem, [Jeff Frederiksen](./jeff-frederiksen.md) invited him to Chicago. Bilbrey remained at the University of Michigan and demonstrated his remote cartridge-development system by creating ICBM Attack and then Treasure Cove.
-
-Collaborators: [Jeff Frederiksen](./jeff-frederiksen.md) (chipset designer, recruiter, and later employer).
-
-Evidence:
-- [Msg #7330](https://groups.io/g/ballyalley/message/7330)
-
-### Brief overlap at Dave Nutting Associates
-
-early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md)
-
-Brett Bilbrey recalled working briefly with [Alan McNeil](./alan-mcneil.md) near the end of McNeil's time at [Dave Nutting Associates](../companies/dave-nutting-associates.md). Bilbrey identified [Dave Otto](./dave-otto.md) as the facility manager during the same period.
-
-Collaborators: [Alan McNeil](./alan-mcneil.md) (game programmer); [Dave Otto](./dave-otto.md) (facility manager).
-
-Evidence:
-- [Msg #10730](https://groups.io/g/ballyalley/message/10730)
-- [Msg #13498](https://groups.io/g/ballyalley/message/13498)
-
-### Action Graphics and Cosmic Raiders
-
-early 1980s · [Action Graphics](../companies/action-graphics.md) · Cosmic Raiders
-
-[Dave Nutting](./dave-nutting.md) and [Jeff Frederiksen](./jeff-frederiksen.md) formed [Action Graphics](../companies/action-graphics.md) with [Bob Ogdon](./bob-ogdon.md), who served as president. The company contracted Brett Bilbrey after his two Spectre cartridges and supplied a DataMax UV-1 running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, Scot L. Norris, [Julie Malan](./julie-malan.md), and [Lisa Natting](./lisa-natting.md).
-
-Collaborators: [Dave Nutting](./dave-nutting.md) (Action Graphics co-founder); [Jeff Frederiksen](./jeff-frederiksen.md) (Action Graphics co-founder); [Bob Ogdon](./bob-ogdon.md) (Action Graphics head and released-game contributor); Scot L. Norris (released-game contributor); Julie Malan (released-game contributor); Lisa Natting (released-game contributor).
-
-Evidence:
-- [Msg #7330](https://groups.io/g/ballyalley/message/7330)
-- [Msg #11790](https://groups.io/g/ballyalley/message/11790)
-- [Msg #16985](https://groups.io/g/ballyalley/message/16985)
-
 ### Technical publishing and user groups
 
-late 1970s–early 1980s · Michigan Bally Users Group · Bally Arcade technical publishing
+*late 1970s–early 1980s*
 
 Brett Bilbrey shared reverse-engineering results, assembly routines, sprite techniques, and sound techniques through user groups and newsletters. He recalled teaching [Fred Cornett](./fred-cornett.md) material used in Cursor's Peek & Poke Manual and working with [George Moses](./george-moses.md) on several Bally Arcade projects.
 
-Collaborators: [Fred Cornett](./fred-cornett.md) (Cursor editor and Peek & Poke Manual author); [George Moses](./george-moses.md) (music and BASIC collaborator).
+### DNA facilities and release management
 
-Evidence:
-- [Msg #7330](https://groups.io/g/ballyalley/message/7330)
-- [Msg #8417](https://groups.io/g/ballyalley/message/8417)
-- [Msg #10316](https://groups.io/g/ballyalley/message/10316)
-
-### From DNA to digital video
-
-after the early-1980s video-game contraction · Frederiksen and Shu Laboratories, Intelligent Resources–Integrated Systems · Video Explorer
-
-After DNA's game-development operation closed, Brett Bilbrey joined [Jeff Frederiksen](./jeff-frederiksen.md), David Shu, and former DNA colleague [Dave Otto](./dave-otto.md) at Frederiksen and Shu Laboratories. Their digital-video frame-buffer work became Video Explorer and led to the Intelligent Resources–Integrated Systems spin-off.
-
-Collaborators: [Jeff Frederiksen](./jeff-frederiksen.md) (FSL co-founder and employer); [Dave Otto](./dave-otto.md) (FSL colleague); David Shu (FSL co-founder).
-
-Evidence:
-- [Msg #7330](https://groups.io/g/ballyalley/message/7330)
-- [Msg #13642](https://groups.io/g/ballyalley/message/13642)
-- [Msg #7242](https://groups.io/g/ballyalley/message/7242)
-
-### Keeping DNA's development operation running
-
-late 1970s–early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · ICEbox Development System
+*late 1970s–early 1980s*
 
 [Dave Otto](./dave-otto.md) handled facilities and security at [Dave Nutting Associates](../companies/dave-nutting-associates.md) while also helping with practical technical work. [Alan McNeil](./alan-mcneil.md) remembered him doing wire wrap on the Z80 development system and handling phones and office duties; Brett Bilbrey recalled that Otto tightly controlled version releases.
 
-Collaborators: [Dave Otto](./dave-otto.md) (facility, security, and release manager); [Alan McNeil](./alan-mcneil.md) (system and game programmer).
+### Spectre Systems and DNA
 
-Evidence:
-- [Msg #10728](https://groups.io/g/ballyalley/message/10728)
-- [Msg #8485](https://groups.io/g/ballyalley/message/8485)
-- [Msg #13498](https://groups.io/g/ballyalley/message/13498)
+*c. 1980–early 1980s*
+
+After Brett Bilbrey's reverse engineering exposed an intercept-register hardware problem, [Jeff Frederiksen](./jeff-frederiksen.md) invited him to Chicago. Bilbrey remained at the University of Michigan and demonstrated his remote cartridge-development system by creating ICBM Attack and then Treasure Cove.
+
+### Working with DNA colleagues
+
+*early 1980s*
+
+Brett Bilbrey recalled working briefly with [Alan McNeil](./alan-mcneil.md) near the end of McNeil's time at [Dave Nutting Associates](../companies/dave-nutting-associates.md). Bilbrey identified [Dave Otto](./dave-otto.md) as the facility manager during the same period.
+
+### Action Graphics and Cosmic Raiders
+
+*early 1980s*
+
+[Dave Nutting](./dave-nutting.md) and [Jeff Frederiksen](./jeff-frederiksen.md) formed [Action Graphics](../companies/action-graphics.md) with [Bob Ogdon](./bob-ogdon.md), who served as president. The company contracted Brett Bilbrey after his two Spectre cartridges and supplied a DataMax UV-1 running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md), and [Lisa Natting](./lisa-natting.md).
 
 ### Treasure Cove music
 
-early 1980s · [Spectre Systems](../companies/spectre-systems.md) · Treasure Cove
+*early 1980s*
 
 Brett Bilbrey programmed Treasure Cove while [George Moses](./george-moses.md) created its nautical musical score.
 
-Collaborators: [George Moses](./george-moses.md) (music composer and Astrocade sound specialist).
+### From DNA to digital video
 
-Evidence:
-- [Msg #10316](https://groups.io/g/ballyalley/message/10316)
-- [Msg #10808](https://groups.io/g/ballyalley/message/10808)
+*after the early-1980s video-game contraction*
+
+After DNA's game-development operation closed, Brett Bilbrey joined [Jeff Frederiksen](./jeff-frederiksen.md), David Shu, and former DNA colleague [Dave Otto](./dave-otto.md) at Frederiksen and Shu Laboratories. Their digital-video frame-buffer work became Video Explorer and led to the Intelligent Resources–Integrated Systems spin-off.
 
 ## Later Career
 
 After graduating, Bilbrey joined Frederiksen and Shu Laboratories after Bally's game-development operation at [Dave Nutting Associates](../companies/dave-nutting-associates.md) had closed. He later worked at Intelligent Resources–Integrated Systems and Intelligent Paradigm on computer and broadcast-video technology, including the Video Explorer frame buffer. He subsequently spent twelve years at Apple, where he led the Technology Advancement Group and worked on products and technologies including the Mac mini, Apple TV, and built-in iSight cameras.
-
-## Game and Project Connections
-
-Related personnel: [Marion Nalepa](./marion-nalepa.md), [Michael Toth](./michael-toth.md).
-
-Related companies: [Spectre Systems](../companies/spectre-systems.md), [Esoterica](../companies/esoterica.md), [Action Graphics](../companies/action-graphics.md).
 
 ## Sources
 
@@ -148,13 +90,13 @@ Related companies: [Spectre Systems](../companies/spectre-systems.md), [Esoteric
 - [Brett Bilbrey — Light pen and ICBM Attack development (message #19314)](https://groups.io/g/ballyalley/message/19314)
 - [University of Michigan–Dearborn — 2018 Alumni Difference Maker](https://michigandifferencemakers.com/brett_bilbrey)
 - [University of Michigan–Dearborn — National Advisory Council profile](https://umdearborn.edu/news/accomplished-leaders-focus-um-dearborns-future)
-- [Msg #7334](https://groups.io/g/ballyalley/message/7334)
-- [Msg #15579](https://groups.io/g/ballyalley/message/15579)
-- [Msg #10730](https://groups.io/g/ballyalley/message/10730)
-- [Msg #13498](https://groups.io/g/ballyalley/message/13498)
-- [Msg #11790](https://groups.io/g/ballyalley/message/11790)
-- [Msg #10316](https://groups.io/g/ballyalley/message/10316)
-- [Msg #7242](https://groups.io/g/ballyalley/message/7242)
-- [Msg #10728](https://groups.io/g/ballyalley/message/10728)
-- [Msg #8485](https://groups.io/g/ballyalley/message/8485)
-- [Msg #10808](https://groups.io/g/ballyalley/message/10808)
+- [Brett Bilbrey — Spectre and Esoterica roles (message #7334)](https://groups.io/g/ballyalley/message/7334)
+- [Spectre partners and surviving controllers (message #15579)](https://groups.io/g/ballyalley/message/15579)
+- [Bally Alley — Working with DNA colleagues (message #10730)](https://groups.io/g/ballyalley/message/10730)
+- [Brett Bilbrey — brief DNA overlap (message #13498)](https://groups.io/g/ballyalley/message/13498)
+- [Brett Bilbrey — Action Graphics formation (message #11790)](https://groups.io/g/ballyalley/message/11790)
+- [Brett Bilbrey — work with George Moses (message #10316)](https://groups.io/g/ballyalley/message/10316)
+- [Brett Bilbrey — Dave Otto at DNA and FSL (message #7242)](https://groups.io/g/ballyalley/message/7242)
+- [Alan McNeil — TERSE and DNA development recollections (message #10728)](https://groups.io/g/ballyalley/message/10728)
+- [Brett Bilbrey — DNA version-release control (message #8485)](https://groups.io/g/ballyalley/message/8485)
+- [Joystik — Astrocade's Underground (message #10808)](https://groups.io/g/ballyalley/message/10808)
