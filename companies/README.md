@@ -2,7 +2,7 @@
 
 [Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
 
-Development studios, manufacturers, publishers and related companies connected to DNA and the game inventory. Production, publishing, original design and platform-conversion credits are distinct roles.
+Development studios, manufacturers, publishers and related companies connected to DNA, its hardware, software, games and personnel.
 
 | Company | Focus |
 | --- | --- |

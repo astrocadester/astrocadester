@@ -22,8 +22,6 @@ Dave Nutting owned [Milwaukee Coin Industry](../companies/milwaukee-coin-industr
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Computer Blackjack | 1975–76 | Development |
@@ -57,7 +55,7 @@ Evidence:
 
 late 1970s–early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Bally/Midway](../companies/bally-midway.md) · Bally Professional Arcade hardware, Bally Professional Arcade system ROM, Bally Professional Arcade computer add-on
 
-Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers. The surviving accounts show a studio organized around specialist teams rather than a single author.
+Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers.
 
 Collaborators: [Jeff Frederiksen](./jeff-frederiksen.md) (hardware and custom-chip designer); [Alan McNeil](./alan-mcneil.md) (system and game programmer); [Jamie Fenton](./jamie-fenton.md) (system and game programmer); [Bob Ogdon](./bob-ogdon.md) (game designer and team leader).
 
@@ -105,7 +103,7 @@ Evidence:
 
 late 1970s–early 1980s · University of Illinois Chicago, [Dave Nutting Associates](../companies/dave-nutting-associates.md) · Bally Professional Arcade computer add-on, ZGRASS
 
-Leske studied under Tom DeFanti at UIC and introduced him to [Dave Nutting Associates](../companies/dave-nutting-associates.md). That connection brought DeFanti's graphics-language work into the Bally computer-expansion project. After leaving DNA for Zilog, Leske later returned to work with DeFanti, although the surviving archive messages do not define his later responsibilities.
+Leske studied under Tom DeFanti at UIC and introduced him to [Dave Nutting Associates](../companies/dave-nutting-associates.md). That connection brought DeFanti's graphics-language work into the Bally computer-expansion project. After leaving DNA for Zilog, Leske later returned to work with DeFanti.
 
 Collaborators: [Larry Leske](./larry-leske.md) (UIC student, DNA engineer, and project connection); Tom DeFanti (UIC professor and ZGRASS designer).
 
@@ -129,7 +127,7 @@ Evidence:
 
 late 1970s–1981 · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · Extra Bases, Gorf, Wizard of Wor
 
-After his home-cartridge work, [Bob Ogdon](./bob-ogdon.md) moved to DNA's coin-operated Extra Bases, Gorf, and Wizard of Wor teams. Ogdon credited Dave Nutting with the central ideas behind Gorf and Wizard of Wor. Fenton programmed Gorf in TERSE and worked within Ogdon's broader design group; the archive does not firmly establish that she programmed Wizard of Wor.
+After his home-cartridge work, [Bob Ogdon](./bob-ogdon.md) moved to DNA's coin-operated Extra Bases, Gorf, and Wizard of Wor teams. Ogdon credited Dave Nutting with the central ideas behind Gorf and Wizard of Wor. Fenton programmed Gorf in TERSE and worked within Ogdon's broader design group.
 
 Collaborators: [Bob Ogdon](./bob-ogdon.md) (game designer and team leader); [Jamie Fenton](./jamie-fenton.md) (DNA game programmer).
 
@@ -179,9 +177,7 @@ Evidence:
 
 After Bally withdrew from the home-console business, Nutting and Frederiksen formed [Action Graphics](../companies/action-graphics.md) with [Bob Ogdon](./bob-ogdon.md) to continue Astrocade cartridge development. Nutting later wrote Language of Nature: Quantum World Revealed and Secrets of the Creative Mind. Archive discussions sometimes confuse [Dave Nutting Associates](../companies/dave-nutting-associates.md) with [Nutting Associates](../companies/nutting-associates.md), the company associated with Computer Space; the latter belonged to his brother Bill and was a separate business.
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Jamie Fenton](./jamie-fenton.md).
 

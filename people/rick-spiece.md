@@ -21,8 +21,6 @@ Rick Spiece joined [Dave Nutting Associates](../companies/dave-nutting-associate
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Black Jack / Poker / Acey-Deucey | 1978–79 | Completion |
@@ -83,9 +81,7 @@ Evidence:
 - [Msg #11522](https://groups.io/g/ballyalley/message/11522)
 - [Msg #15564](https://groups.io/g/ballyalley/message/15564)
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Mason](./mason.md), [Bob Ogdon](./bob-ogdon.md), [Scot Norris](./scot-norris.md).
 

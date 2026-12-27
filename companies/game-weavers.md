@@ -8,19 +8,11 @@
 
 The Game Weavers name appears in the manual for the ColecoVision Pitfall! conversion and is associated with [Action Graphics](./action-graphics.md). The original Atari game was [David Crane](../people/david-crane.md)’s work.
 
-## Relationships
-
-The credit identifies a conversion team; the available sources do not establish a separately incorporated company.
-
-## People
-
-People connected with documented work or products below. Inclusion does not by itself establish employment.
+## Related People
 
 - [David Crane](../people/david-crane.md)
 
-## Games and Products in the Inventory
-
-The inventory may identify a developer, publisher, conversion studio, personnel connection or hardware lineage; these entries are not necessarily all developed by this company.
+## Related Games and Products
 
 | Game / Program | Year | Credited Personnel |
 | --- | --- | --- |

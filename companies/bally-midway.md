@@ -6,15 +6,13 @@
 
 ## Company History
 
-Bally and Midway provided the commercial setting for much of DNA’s microprocessor game development, from the 8080 Gun Fight through color Z80 arcade systems and pinball. Bally marketed the Professional Arcade home system. This page groups Bally and Midway for navigating the inventory; their legal and corporate histories are not identical.
+Bally and Midway provided the commercial setting for much of DNA’s microprocessor game development, from the 8080 Gun Fight through color Z80 arcade systems and pinball. Bally marketed the Professional Arcade home system.
 
 ## Relationships
 
-DNA was a research and development partner, not a synonym for all Bally or Midway games. Later Bally/Midway machines used derivatives of the Astrocade hardware.
+DNA was a research and development partner for Bally and Midway. Later Bally/Midway machines used derivatives of the Astrocade hardware.
 
-## People
-
-People connected with documented work or products below. Inclusion does not by itself establish employment.
+## Related People
 
 - [Alan McNeil](../people/alan-mcneil.md)
 - [Bob Ogdon](../people/bob-ogdon.md)
@@ -24,9 +22,7 @@ People connected with documented work or products below. Inclusion does not by i
 - [Jeff Frederiksen](../people/jeff-frederiksen.md)
 - [Tom McHugh](../people/tom-mchugh.md)
 
-## Games and Products in the Inventory
-
-The inventory may identify a developer, publisher, conversion studio, personnel connection or hardware lineage; these entries are not necessarily all developed by this company.
+## Related Games and Products
 
 | Game / Program | Year | Credited Personnel |
 | --- | --- | --- |
@@ -52,7 +48,7 @@ Frederiksen replaced the dense TTL logic of contemporary video games with an Int
 
 *late 1970s–early 1980s*
 
-Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](../people/lou-harp.md), and himself as core ROM programmers. The surviving accounts show a studio organized around specialist teams rather than a single author.
+Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](../people/lou-harp.md), and himself as core ROM programmers.
 
 ### Robby Roto and Ms. Gorf
 

@@ -10,7 +10,7 @@ After the original Bally home-console venture, the later Astrovision/Astrocade b
 
 ## Relationships
 
-Publishing credits do not necessarily identify the developer; the company was distinct from both DNA and [Action Graphics](./action-graphics.md).
+The company published cartridges developed by studios including [Action Graphics](./action-graphics.md) and [Perkins Engineering](./perkins-engineering.md).
 
 ## Related Projects and People
 

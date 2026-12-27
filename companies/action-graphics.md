@@ -12,9 +12,7 @@ Established in 1981 with [Bob Ogdon](../people/bob-ogdon.md) as president, Actio
 
 The organization retained a connection to DNA personnel and development technology, including the UV-1 and TERSE. After closure, [Elaine Hodgson](../people/elaine-hodgson.md) and [Richard Ditton](../people/richard-ditton.md) continued their work independently and formed [Incredible Technologies](./incredible-technologies.md).
 
-## People
-
-People connected with documented work or products below. Inclusion does not by itself establish employment.
+## Related People
 
 - [Bob Ogdon](../people/bob-ogdon.md)
 - [Brett Bilbrey](../people/brett-bilbrey.md)
@@ -36,9 +34,7 @@ People connected with documented work or products below. Inclusion does not by i
 - [Scot Norris](../people/scot-norris.md)
 - [Tom McHugh](../people/tom-mchugh.md)
 
-## Games and Products in the Inventory
-
-The inventory may identify a developer, publisher, conversion studio, personnel connection or hardware lineage; these entries are not necessarily all developed by this company.
+## Related Games and Products
 
 | Game / Program | Year | Credited Personnel |
 | --- | --- | --- |

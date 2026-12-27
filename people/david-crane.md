@@ -6,20 +6,16 @@
 
 ## Biography
 
-Crane created the original Pitfall! and The [Activision](../companies/activision.md) Decathlon for Atari platforms. Their later ports connect to the [Action Graphics](../companies/action-graphics.md) development lineage; the original designs are not attributed to that studio.
+Crane created the original Pitfall! and The [Activision](../companies/activision.md) Decathlon for Atari platforms. Their later ports connect to the [Action Graphics](../companies/action-graphics.md) development lineage.
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
-| Pitfall! — ColecoVision conversion | 1983 | Original game creator (not the conversion) |
-| The Activision Decathlon — AG conversions | 1983–84 | Original game creator (not the conversion) |
+| Pitfall! — ColecoVision conversion | 1983 | Original game creator |
+| The Activision Decathlon — AG conversions | 1983–84 | Original game creator |
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related companies: [The Game Weavers](../companies/game-weavers.md), [Action Graphics](../companies/action-graphics.md).
 

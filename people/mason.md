@@ -2,27 +2,19 @@
 
 [Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
 
-**Cartridge programmer (surname-only attribution)**
+**Cartridge programmer (credited as Mason)**
 
 ## Biography
 
-The surviving cartridge credit identifies Mason as the original programmer of Black Jack / Poker / Acey-Deucey; [Rickey Spiece](./rick-spiece.md) finished the cartridge. The available sources establish neither a given name nor a wider career. An unrelated person with the same surname should not be assumed to be this developer.
+The surviving cartridge credit identifies Mason as the original programmer of Black Jack / Poker / Acey-Deucey; [Rickey Spiece](./rick-spiece.md) finished the cartridge.
 
 ## Game Development Credits
-
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Black Jack / Poker / Acey-Deucey | 1978–79 | Initial programming |
 
-## Attribution Notes
-
-Only the surname is documented; no given name, employment dates or later career are assigned.
-
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Rick Spiece](./rick-spiece.md).
 

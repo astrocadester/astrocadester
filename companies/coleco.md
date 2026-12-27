@@ -10,7 +10,7 @@ Coleco’s ColecoVision and ADAM systems formed part of [Action Graphics](./acti
 
 ## Relationships
 
-The platform/publisher and contracted developer have distinct roles.
+[Action Graphics](./action-graphics.md) developed software for Coleco’s ColecoVision and ADAM platforms.
 
 ## Related Projects
 

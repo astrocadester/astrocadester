@@ -8,7 +8,7 @@ Also credited or referenced as: Robert Ogdon; Bob Ogden; Robert Ogden.
 
 ## Biography
 
-Bob Ogdon entered game development after his wife, Julie, introduced him to [Dave Nutting](./dave-nutting.md). A psychology graduate of the University of Puget Sound, he moved to Chicago and joined the group developing software for the Bally Professional Arcade. His first assignment became Brickyard/Clowns, including the home translation of Exidy's Clowns. He went on to co-develop Football with [Rick Spiece](./rick-spiece.md) and to design and program Bally Pin. DNA then moved him into coin-operated work on Extra Bases, Gorf, and Wizard of Wor. Contemporary accounts describe those games as team efforts: Ogdon shaped designs and led developers rather than producing every part alone.
+Bob Ogdon entered game development after his wife, Julie, introduced him to [Dave Nutting](./dave-nutting.md). A psychology graduate of the University of Puget Sound, he moved to Chicago and joined the group developing software for the Bally Professional Arcade. His first assignment became Brickyard/Clowns, including the home translation of Exidy's Clowns. He went on to co-develop Football with [Rick Spiece](./rick-spiece.md) and to design and program Bally Pin. DNA then moved him into coin-operated work on Extra Bases, Gorf, and Wizard of Wor. Ogdon shaped game designs and led development teams.
 
 ## Contributions
 
@@ -21,8 +21,6 @@ Bob Ogdon entered game development after his wife, Julie, introduced him to [Dav
 - Supervised [Dave Armstrong](./dave-armstrong.md)'s development of Quest for the Orb.
 
 ## Game Development Credits
-
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -42,7 +40,7 @@ The following entries are recorded in the [game inventory](../README.md). Releas
 
 late 1970s–early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Bally/Midway](../companies/bally-midway.md) · Bally Professional Arcade hardware, Bally Professional Arcade system ROM, Bally Professional Arcade computer add-on
 
-Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers. The surviving accounts show a studio organized around specialist teams rather than a single author.
+Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers.
 
 Collaborators: [Dave Nutting](./dave-nutting.md) (DNA founder and studio director); [Jeff Frederiksen](./jeff-frederiksen.md) (hardware and custom-chip designer); [Alan McNeil](./alan-mcneil.md) (system and game programmer); [Jamie Fenton](./jamie-fenton.md) (system and game programmer).
 
@@ -93,7 +91,7 @@ Evidence:
 
 late 1970s–1981 · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · Extra Bases, Gorf, Wizard of Wor
 
-After his home-cartridge work, Bob Ogdon moved to DNA's coin-operated Extra Bases, Gorf, and Wizard of Wor teams. Ogdon credited [Dave Nutting](./dave-nutting.md) with the central ideas behind Gorf and Wizard of Wor. Fenton programmed Gorf in TERSE and worked within Ogdon's broader design group; the archive does not firmly establish that she programmed Wizard of Wor.
+After his home-cartridge work, Bob Ogdon moved to DNA's coin-operated Extra Bases, Gorf, and Wizard of Wor teams. Ogdon credited [Dave Nutting](./dave-nutting.md) with the central ideas behind Gorf and Wizard of Wor. Fenton programmed Gorf in TERSE and worked within Ogdon's broader design group.
 
 Collaborators: [Dave Nutting](./dave-nutting.md) (studio leader and concept originator); [Jamie Fenton](./jamie-fenton.md) (DNA game programmer).
 
@@ -120,7 +118,7 @@ Evidence:
 
 late 1970s–early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · Gorf
 
-[Jamie Fenton](./jamie-fenton.md) and Bob Ogdon worked in DNA's game-development group, with Fenton programming Gorf in TERSE within the broader design organization Ogdon described. In a later interview Ogdon remembered Fenton as an exceptionally capable engineer and colleague. The available sources support their DNA collaboration, but not the connections app's stronger claim that they later co-founded [Action Graphics](../companies/action-graphics.md) together.
+[Jamie Fenton](./jamie-fenton.md) and Bob Ogdon worked in DNA's game-development group, with Fenton programming Gorf in TERSE within the broader design organization Ogdon described. In a later interview Ogdon remembered Fenton as an exceptionally capable engineer and colleague.
 
 Collaborators: [Jamie Fenton](./jamie-fenton.md) (game and systems programmer).
 
@@ -145,9 +143,7 @@ Evidence:
 
 When Bally withdrew from the home-console market, Ogdon became president of [Action Graphics](../companies/action-graphics.md), formed with [Dave Nutting](./dave-nutting.md) and [Jeff Frederiksen](./jeff-frederiksen.md) to continue Astrocade cartridge development. The company produced later work including Cosmic Raiders, credited in the archive to Ogdon, Scot L. Norris, [Julie Malan](./julie-malan.md), and [Lisa Natting](./lisa-natting.md). Ogdon also supervised [Dave Armstrong](./dave-armstrong.md)'s first project, Quest for the Orb, using DNA's graphics-oriented development language.
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Rick Spiece](./rick-spiece.md), [Scot Norris](./scot-norris.md), [Tom McHugh](./tom-mchugh.md), [Julie Malan](./julie-malan.md), [Lisa Natting](./lisa-natting.md).
 

@@ -15,8 +15,6 @@
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Conan the Barbarian / Quest for the Orb | 1982–85 | Development |
@@ -48,15 +46,9 @@ Evidence:
 - [Msg #690](https://groups.io/g/ballyalley/message/690)
 - [Msg #10791](https://groups.io/g/ballyalley/message/10791)
 
-## Attribution Notes
+## Game and Project Connections
 
-The inventory attributes Quest for the Orb to DNA; Ogdon’s contemporary account describes Armstrong working under [Action Graphics](../companies/action-graphics.md). The project chronology needs reconciliation.
-
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
-
-Related companies: [Dave Nutting Associates](../companies/dave-nutting-associates.md).
+Related companies: [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Action Graphics](../companies/action-graphics.md).
 
 ## Sources
 

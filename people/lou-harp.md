@@ -17,11 +17,9 @@ Also credited or referenced as: Lew Harp.
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
-| Checkmate — built-in | 1978 | Programming |
+| Checkmate — built-in | 1978 | Programming (Jamie Fenton’s recollection) |
 
 ## Work and Collaborators
 
@@ -38,13 +36,7 @@ Evidence:
 - [Msg #10728](https://groups.io/g/ballyalley/message/10728)
 - [Msg #6401](https://groups.io/g/ballyalley/message/6401)
 
-## Attribution Notes
-
-The built-in Checkmate credit in the inventory is probable, based on Fenton’s recollection; McNeil’s possible contribution remains open.
-
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related companies: [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 

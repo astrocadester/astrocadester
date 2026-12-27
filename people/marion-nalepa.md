@@ -8,7 +8,7 @@ Also credited or referenced as: Marian Nalepa; Marion Nelepa.
 
 ## Biography
 
-Marion Nalepa co-founded [Spectre Systems](../companies/spectre-systems.md) with [Brett Bilbrey](./brett-bilbrey.md) and [Michael Toth](./michael-toth.md). Bilbrey credited Nalepa with sound contributions to ICBM Attack and repeatedly identified him as one of the partners who built and sold Spectre's cartridges and controllers.
+Marion Nalepa co-founded [Spectre Systems](../companies/spectre-systems.md) with [Brett Bilbrey](./brett-bilbrey.md) and [Michael Toth](./michael-toth.md). Bilbrey credited Nalepa with sound contributions to ICBM Attack and repeatedly identified him as one of the partners who built and sold Spectre's cartridges and controllers. [George Moses](./george-moses.md) composed the musical score for Treasure Cove.
 
 ## Contributions
 
@@ -16,8 +16,6 @@ Marion Nalepa co-founded [Spectre Systems](../companies/spectre-systems.md) with
 - Contributed sound work to ICBM Attack and helped produce Spectre's physical releases.
 
 ## Game Development Credits
-
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -39,13 +37,7 @@ Evidence:
 - [Msg #7334](https://groups.io/g/ballyalley/message/7334)
 - [Msg #15579](https://groups.io/g/ballyalley/message/15579)
 
-## Attribution Notes
-
-The musical score for Treasure Cove is credited to [George Moses](./george-moses.md); Nalepa's broader development credit does not identify him as its composer.
-
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Brett Bilbrey](./brett-bilbrey.md), [Michael Toth](./michael-toth.md).
 

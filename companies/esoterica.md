@@ -6,23 +6,15 @@
 
 ## Company History
 
-Esoterica published Treasure Cove, developed by [Spectre Systems](./spectre-systems.md) and associated with the [Spectrecade](./spectre-systems.md) label. Its publishing role is distinct from cartridge development.
+Esoterica published Treasure Cove, developed by [Spectre Systems](./spectre-systems.md) and associated with the [Spectrecade](./spectre-systems.md) label.
 
-## Relationships
-
-Further corporate history is not established by the available sources.
-
-## People
-
-People connected with documented work or products below. Inclusion does not by itself establish employment.
+## Related People
 
 - [Brett Bilbrey](../people/brett-bilbrey.md)
 - [Marion Nalepa](../people/marion-nalepa.md)
 - [Michael Toth](../people/michael-toth.md)
 
-## Games and Products in the Inventory
-
-The inventory may identify a developer, publisher, conversion studio, personnel connection or hardware lineage; these entries are not necessarily all developed by this company.
+## Related Games and Products
 
 | Game / Program | Year | Credited Personnel |
 | --- | --- | --- |

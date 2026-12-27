@@ -6,20 +6,16 @@
 
 ## Biography
 
-Perkins designed Blue Ram expansion products and wrote Artillery Duel as a BASIC program, published by The Arcadian in May 1980 and reproduced in the AstroBASIC manual. He subsequently revised it for commercial cartridge release. [Bob Fabris](./bob-fabris.md) recalled his advisory role at DNA. His independent work also reached the Atari 2600 through [Xonox](../companies/xonox.md); that does not mean he personally programmed every port.
+Perkins designed Blue Ram expansion products and wrote Artillery Duel as a BASIC program, published by The Arcadian in May 1980 and reproduced in the AstroBASIC manual. He subsequently revised it for commercial cartridge release. [Bob Fabris](./bob-fabris.md) recalled his advisory role at DNA. His independent work also reached the Atari 2600 through [Xonox](../companies/xonox.md).
 
 ## Game Development Credits
-
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Artillery Duel | 1982 | Programming |
 | Artillery Duel — conversions | 1983 | Associated with subsequent conversions |
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related companies: [Perkins Engineering](../companies/perkins-engineering.md), [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Xonox](../companies/xonox.md).
 

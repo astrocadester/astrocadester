@@ -10,15 +10,11 @@ Ditton worked with [Elaine Hodgson](./elaine-hodgson.md) on the C64 Winter Games
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Winter Games — original | 1985 | Programming; completion after studio closure |
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Elaine Hodgson](./elaine-hodgson.md), [David Thiel](./david-thiel.md).
 

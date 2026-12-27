@@ -15,11 +15,9 @@ While studying electrical engineering at the University of Michigan, Bilbrey bou
 - Designed and built the [Spectre Systems](../companies/spectre-systems.md) controller, combining an analog joystick, keypad, and side buttons for ICBM Attack and possible future games.
 - Published Bally Arcade assembly techniques and programs through The Arcadian and Cursor and shared discoveries with the Michigan Bally Users Group.
 - Preserved and shared source code, development notes, prototypes, tapes, and other early Bally Arcade material with the modern archive community.
-- Accepted an [Action Graphics](../companies/action-graphics.md) assignment for a Defender-like cartridge later released as Cosmic Raiders, but returned the UV-1 system after difficulty adapting to TERSE; he did not program the released game.
+- Accepted an [Action Graphics](../companies/action-graphics.md) assignment for the early Cosmic Raiders project. He returned the UV-1 development system, and Bob Ogdon programmed the released cartridge.
 
 ## Game Development Credits
-
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -107,7 +105,7 @@ Evidence:
 
 late 1970s–early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · ICEbox Development System
 
-[Dave Otto](./dave-otto.md) handled facilities and security at [Dave Nutting Associates](../companies/dave-nutting-associates.md) while also helping with practical technical work. [Alan McNeil](./alan-mcneil.md) remembered him doing wire wrap on the Z80 development system and handling phones and office duties; Brett Bilbrey recalled that Otto tightly controlled version releases. Those accounts place him inside the production workflow even though they do not identify him as a game programmer.
+[Dave Otto](./dave-otto.md) handled facilities and security at [Dave Nutting Associates](../companies/dave-nutting-associates.md) while also helping with practical technical work. [Alan McNeil](./alan-mcneil.md) remembered him doing wire wrap on the Z80 development system and handling phones and office duties; Brett Bilbrey recalled that Otto tightly controlled version releases.
 
 Collaborators: [Dave Otto](./dave-otto.md) (facility, security, and release manager); [Alan McNeil](./alan-mcneil.md) (system and game programmer).
 
@@ -120,7 +118,7 @@ Evidence:
 
 early 1980s · [Spectre Systems](../companies/spectre-systems.md) · Treasure Cove
 
-Brett Bilbrey programmed Treasure Cove while [George Moses](./george-moses.md) created its nautical musical score. Bilbrey's later recollection of working with Moses and Danny Goodman's contemporary account together establish the collaboration and distinguish Moses's music work from Bilbrey's game programming.
+Brett Bilbrey programmed Treasure Cove while [George Moses](./george-moses.md) created its nautical musical score.
 
 Collaborators: [George Moses](./george-moses.md) (music composer and Astrocade sound specialist).
 
@@ -132,9 +130,7 @@ Evidence:
 
 After graduating, Bilbrey joined Frederiksen and Shu Laboratories after Bally's game-development operation at [Dave Nutting Associates](../companies/dave-nutting-associates.md) had closed. He later worked at Intelligent Resources–Integrated Systems and Intelligent Paradigm on computer and broadcast-video technology, including the Video Explorer frame buffer. He subsequently spent twelve years at Apple, where he led the Technology Advancement Group and worked on products and technologies including the Mac mini, Apple TV, and built-in iSight cameras.
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Marion Nalepa](./marion-nalepa.md), [Michael Toth](./michael-toth.md).
 

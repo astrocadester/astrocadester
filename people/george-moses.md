@@ -6,7 +6,7 @@
 
 ## Biography
 
-[Brett Bilbrey](./brett-bilbrey.md) remembered working with George Moses on several Arcade projects and described his specialty as music and BASIC rather than machine language. Danny Goodman's 1983 Joystik profile credited Moses with Treasure Cove's three-tune nautical score, music tapes, and a music-development system.
+[Brett Bilbrey](./brett-bilbrey.md) remembered working with George Moses on several Arcade projects and described his specialty as music and BASIC. Danny Goodman's 1983 Joystik profile credited Moses with Treasure Cove's three-tune nautical score, music tapes, and a music-development system.
 
 ## Contributions
 
@@ -32,7 +32,7 @@ Evidence:
 
 early 1980s · [Spectre Systems](../companies/spectre-systems.md) · Treasure Cove
 
-[Brett Bilbrey](./brett-bilbrey.md) programmed Treasure Cove while George Moses created its nautical musical score. Bilbrey's later recollection of working with Moses and Danny Goodman's contemporary account together establish the collaboration and distinguish Moses's music work from Bilbrey's game programming.
+[Brett Bilbrey](./brett-bilbrey.md) programmed Treasure Cove while George Moses created its nautical musical score.
 
 Collaborators: [Brett Bilbrey](./brett-bilbrey.md) (game designer and programmer).
 
@@ -44,7 +44,7 @@ Evidence:
 
 1983 · Wavemakers, Tiny Arcade, The Bit Fiddlers, RMH Enterprises, ABC Hobbycraft · Wavemakers software library, Omega Valley, Machine Language Manager, Astrocade Sourcebook, The Arcadian newsletter
 
-Danny Goodman's 1983 Joystik feature documented an interdependent Astrocade economy after Bally's withdrawal: independent programmers and publishers supplied software and tools, [Bob Fabris](./bob-fabris.md) connected users through the Arcadian, [Richard Houser](./richard-houser.md) cataloged the field, and ABC Hobbycraft distributed hardware and third-party products. This relationship records an ecosystem rather than claiming that every participant worked for the same company.
+Danny Goodman's 1983 Joystik feature documented an interdependent Astrocade economy after Bally's withdrawal: independent programmers and publishers supplied software and tools, [Bob Fabris](./bob-fabris.md) connected users through the Arcadian, [Richard Houser](./richard-houser.md) cataloged the field, and ABC Hobbycraft distributed hardware and third-party products.
 
 Collaborators: [Mike Peace](./mike-peace.md) (Wavemakers software publisher); [Tom McConnell](./tom-mcconnell.md) (Tiny Arcade founder and programmer); [Andy Guevara](./andy-guevara.md) (Bit Fiddlers machine-language tool developer); [Richard Houser](./richard-houser.md) (Sourcebook compiler and publisher); [Bob Fabris](./bob-fabris.md) (Arcadian editor and community organizer); [Guy McLimore, Jr.](./guy-mclimore.md) (ABC Hobbycraft dealer); Danny Goodman (contemporary reporter).
 

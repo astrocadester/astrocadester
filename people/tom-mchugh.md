@@ -15,8 +15,6 @@ Tom McHugh worked in the early processor-based game group around [Dave Nutting](
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | [Gun Fight](https://github.com/astrocadester/gunfight) | 1975 | Programming |
@@ -65,9 +63,7 @@ Evidence:
 - [Msg #690](https://groups.io/g/ballyalley/message/690)
 - [Msg #10791](https://groups.io/g/ballyalley/message/10791)
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Jeff Frederiksen](./jeff-frederiksen.md), [Jamie Fenton](./jamie-fenton.md), [Bob Ogdon](./bob-ogdon.md), [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md).
 

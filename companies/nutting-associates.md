@@ -6,15 +6,13 @@
 
 ## Company History
 
-[Bill Nutting](../people/bill-nutting.md) ran the California-based company associated with Computer Space. The connection to DNA is the Nutting brothers’ early business history, not a shared identity.
+[Bill Nutting](../people/bill-nutting.md) ran the California-based company associated with Computer Space. The Nutting brothers’ early coin-operated business work connects this company to DNA’s history.
 
 ## Relationships
 
 [Dave Nutting](../people/dave-nutting.md)’s later Milwaukee-based companies and [Dave Nutting Associates](./dave-nutting-associates.md) were separate organizations.
 
-## People
-
-People connected with documented work or products below. Inclusion does not by itself establish employment.
+## Related People
 
 - [Bill Nutting](../people/bill-nutting.md)
 - [Dave Nutting](../people/dave-nutting.md)

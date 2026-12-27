@@ -6,11 +6,9 @@
 
 ## Biography
 
-Thiel worked on arcade sound at Gottlieb before joining [Action Graphics](../companies/action-graphics.md). His professional biography identifies Artillery Duel (Atari 2600), Beamrider and Pitstop (Atari computers); the development credits also list Family Feud, Rock ’n Bolt and Winter Games. He subsequently worked at Free-Radical Software/[Incredible Technologies](../companies/incredible-technologies.md), including later Winter Games ports, and produced audio for pinball machines. Distinguish these platform-specific contributions from authorship of the original games.
+Thiel worked on arcade sound at Gottlieb before joining [Action Graphics](../companies/action-graphics.md). His professional biography identifies Artillery Duel (Atari 2600), Beamrider and Pitstop (Atari computers); the development credits also list Family Feud, Rock ’n Bolt and Winter Games. He subsequently worked at Free-Radical Software/[Incredible Technologies](../companies/incredible-technologies.md), including audio for the Amiga and Atari ST versions of Winter Games, and produced audio for pinball machines.
 
 ## Game Development Credits
-
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -18,13 +16,7 @@ The following entries are recorded in the [game inventory](../README.md). Releas
 | Rock ’n Bolt | 1985 | Audio |
 | Winter Games — original | 1985 | Audio |
 
-## Attribution Notes
-
-His professional biography specifically identifies the Amiga and Atari ST versions of Winter Games; the precise C64 audio contribution needs independent confirmation.
-
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Elaine Hodgson](./elaine-hodgson.md), [Carl Norgren](./carl-norgren.md), [John M. Jaugilas](./john-m-jaugilas.md), [Richard Ditton](./richard-ditton.md).
 

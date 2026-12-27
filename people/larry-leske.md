@@ -24,7 +24,7 @@ Lawrence A. “Larry” Leske was a University of Illinois Chicago student of co
 
 late 1970s–early 1980s · University of Illinois Chicago, [Dave Nutting Associates](../companies/dave-nutting-associates.md) · Bally Professional Arcade computer add-on, ZGRASS
 
-Leske studied under Tom DeFanti at UIC and introduced him to [Dave Nutting Associates](../companies/dave-nutting-associates.md). That connection brought DeFanti's graphics-language work into the Bally computer-expansion project. After leaving DNA for Zilog, Leske later returned to work with DeFanti, although the surviving archive messages do not define his later responsibilities.
+Leske studied under Tom DeFanti at UIC and introduced him to [Dave Nutting Associates](../companies/dave-nutting-associates.md). That connection brought DeFanti's graphics-language work into the Bally computer-expansion project. After leaving DNA for Zilog, Leske later returned to work with DeFanti.
 
 Collaborators: Tom DeFanti (UIC professor and ZGRASS designer); [Dave Nutting](./dave-nutting.md) (DNA founder and studio director).
 

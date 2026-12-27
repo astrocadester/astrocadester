@@ -17,8 +17,6 @@ Michael Toth co-founded [Spectre Systems](../companies/spectre-systems.md) with 
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | [Treasure Cove](https://github.com/astrocadester/treasure) | 1983 | Development |
@@ -38,9 +36,7 @@ Evidence:
 - [Msg #7334](https://groups.io/g/ballyalley/message/7334)
 - [Msg #15579](https://groups.io/g/ballyalley/message/15579)
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Brett Bilbrey](./brett-bilbrey.md), [Marion Nalepa](./marion-nalepa.md).
 

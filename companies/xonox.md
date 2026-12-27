@@ -12,15 +12,11 @@ Xonox is associated with the multi-platform releases of Artillery Duel following
 
 [John Perkins](../people/john-perkins.md) also worked on other Atari 2600 titles for Xonox.
 
-## People
-
-People connected with documented work or products below. Inclusion does not by itself establish employment.
+## Related People
 
 - [John Perkins](../people/john-perkins.md)
 
-## Games and Products in the Inventory
-
-The inventory may identify a developer, publisher, conversion studio, personnel connection or hardware lineage; these entries are not necessarily all developed by this company.
+## Related Games and Products
 
 | Game / Program | Year | Credited Personnel |
 | --- | --- | --- |

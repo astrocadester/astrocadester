@@ -12,9 +12,7 @@ Formed in 1974 by [Dave Nutting](../people/dave-nutting.md) and [Jeff Frederikse
 
 The studio linked hardware engineering, game design and programming. The later [Action Graphics](./action-graphics.md) organization continued part of the home-cartridge development lineage.
 
-## People
-
-People connected with documented work or products below. Inclusion does not by itself establish employment.
+## Related People
 
 - [Alan McNeil](../people/alan-mcneil.md)
 - [Bill Adams](../people/bill-adams.md)
@@ -39,9 +37,7 @@ People connected with documented work or products below. Inclusion does not by i
 - [Tom McHugh](../people/tom-mchugh.md)
 - [Tony Miller](../people/tony-miller.md)
 
-## Games and Products in the Inventory
-
-The inventory may identify a developer, publisher, conversion studio, personnel connection or hardware lineage; these entries are not necessarily all developed by this company.
+## Related Games and Products
 
 | Game / Program | Year | Credited Personnel |
 | --- | --- | --- |
@@ -106,7 +102,7 @@ Frederiksen replaced the dense TTL logic of contemporary video games with an Int
 
 *late 1970s–early 1980s*
 
-Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](../people/lou-harp.md), and himself as core ROM programmers. The surviving accounts show a studio organized around specialist teams rather than a single author.
+Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](../people/lou-harp.md), and himself as core ROM programmers.
 
 ### Astrocade software reviews
 
@@ -148,7 +144,7 @@ After [Brett Bilbrey](../people/brett-bilbrey.md)'s reverse engineering exposed 
 
 *late 1970s–early 1980s*
 
-Leske studied under Tom DeFanti at UIC and introduced him to [Dave Nutting](../people/dave-nutting.md) Associates. That connection brought DeFanti's graphics-language work into the Bally computer-expansion project. After leaving DNA for Zilog, Leske later returned to work with DeFanti, although the surviving archive messages do not define his later responsibilities.
+Leske studied under Tom DeFanti at UIC and introduced him to [Dave Nutting](../people/dave-nutting.md) Associates. That connection brought DeFanti's graphics-language work into the Bally computer-expansion project. After leaving DNA for Zilog, Leske later returned to work with DeFanti.
 
 ### Bally Professional Arcade computer add-on
 
@@ -202,7 +198,7 @@ Spiece's most ambitious unreleased experiment was Voltan, a hybrid built from a 
 
 *late 1970s–1981*
 
-After his home-cartridge work, [Bob Ogdon](../people/bob-ogdon.md) moved to DNA's coin-operated Extra Bases, Gorf, and Wizard of Wor teams. Ogdon credited [Dave Nutting](../people/dave-nutting.md) with the central ideas behind Gorf and Wizard of Wor. Fenton programmed Gorf in TERSE and worked within Ogdon's broader design group; the archive does not firmly establish that she programmed Wizard of Wor.
+After his home-cartridge work, [Bob Ogdon](../people/bob-ogdon.md) moved to DNA's coin-operated Extra Bases, Gorf, and Wizard of Wor teams. Ogdon credited [Dave Nutting](../people/dave-nutting.md) with the central ideas behind Gorf and Wizard of Wor. Fenton programmed Gorf in TERSE and worked within Ogdon's broader design group.
 
 ### Coin-op designs brought home
 
@@ -226,7 +222,7 @@ After his home-cartridge work, [Bob Ogdon](../people/bob-ogdon.md) moved to DNA'
 
 *late 1970s–early 1980s*
 
-[Dave Otto](../people/dave-otto.md) handled facilities and security at [Dave Nutting](../people/dave-nutting.md) Associates while also helping with practical technical work. [Alan McNeil](../people/alan-mcneil.md) remembered him doing wire wrap on the Z80 development system and handling phones and office duties; [Brett Bilbrey](../people/brett-bilbrey.md) recalled that Otto tightly controlled version releases. Those accounts place him inside the production workflow even though they do not identify him as a game programmer.
+[Dave Otto](../people/dave-otto.md) handled facilities and security at [Dave Nutting](../people/dave-nutting.md) Associates while also helping with practical technical work. [Alan McNeil](../people/alan-mcneil.md) remembered him doing wire wrap on the Z80 development system and handling phones and office duties; [Brett Bilbrey](../people/brett-bilbrey.md) recalled that Otto tightly controlled version releases.
 
 ### Founding Dave Nutting Associates
 
@@ -244,7 +240,7 @@ After his home-cartridge work, [Bob Ogdon](../people/bob-ogdon.md) moved to DNA'
 
 *late 1970s–early 1980s*
 
-[Jamie Fenton](../people/jamie-fenton.md) and [Bob Ogdon](../people/bob-ogdon.md) worked in DNA's game-development group, with Fenton programming Gorf in TERSE within the broader design organization Ogdon described. In a later interview Ogdon remembered Fenton as an exceptionally capable engineer and colleague. The available sources support their DNA collaboration, but not the connections app's stronger claim that they later co-founded [Action Graphics](./action-graphics.md) together.
+[Jamie Fenton](../people/jamie-fenton.md) and [Bob Ogdon](../people/bob-ogdon.md) worked in DNA's game-development group, with Fenton programming Gorf in TERSE within the broader design organization Ogdon described. In a later interview Ogdon remembered Fenton as an exceptionally capable engineer and colleague.
 
 ## Sources
 

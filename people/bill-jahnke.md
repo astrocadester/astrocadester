@@ -6,19 +6,15 @@
 
 ## Biography
 
-Jahnke is credited for the 1979 home-console Amazing Maze / Tic-Tac-Toe cartridge. This is the separate console version, not the earlier 8080 arcade Amazing Maze. Further career history has not been established.
+Jahnke is credited for the 1979 home-console Amazing Maze / Tic-Tac-Toe cartridge. The cartridge brought the arcade maze game to the Z80-based home console alongside Tic-Tac-Toe.
 
 ## Game Development Credits
-
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Amazing Maze / Tic-Tac-Toe | 1979 | Programming |
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related companies: [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 

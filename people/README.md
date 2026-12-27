@@ -2,7 +2,7 @@
 
 [Game Inventory](../README.md) · [People](../people/README.md) · [Companies](../companies/README.md)
 
-Developers, engineers, designers, artists, audio specialists and contributors associated with DNA, the Astrocade and related studios. Original authors of converted games are included where their connection is documented. Individual profiles distinguish documented credits from incomplete or uncertain attributions.
+Developers, engineers, designers, artists, audio specialists and contributors associated with DNA, the Astrocade and related studios. Profiles feature biographies, game credits, original works, platform conversions and professional relationships.
 
 | Person | Role |
 | --- | --- |
@@ -27,7 +27,7 @@ Developers, engineers, designers, artists, audio specialists and contributors as
 | [Guy McLimore, Jr.](guy-mclimore.md) | ABC Hobbycraft co-founder and major dealer of Astrocade hardware, memory products, and third-party software. |
 | [Larry Leske](larry-leske.md) | Original hardware designer of the Bally Professional Arcade computer add-on and the UIC connection who introduced Tom DeFanti and ZGRASS to Dave Nutting Associates. |
 | [Julie Malan](julie-malan.md) | Action Graphics cartridge artist |
-| [Mason](mason.md) | Cartridge programmer (surname-only attribution) |
+| [Mason](mason.md) | Cartridge programmer (credited as Mason) |
 | [Tom McConnell](tom-mcconnell.md) | Founder of Tiny Arcade and publisher of third-party Bally BASIC software including Omega Valley. |
 | [Tom McHugh](tom-mchugh.md) | Early DNA game programmer associated with Gun Fight and later credited on Action Graphics' home adaptation The Incredible Wizard. |
 | [Alan McNeil](alan-mcneil.md) | Dave Nutting Associates programmer, creator of TERSE, and contributor to the Bally Professional Arcade system ROM and early software. |

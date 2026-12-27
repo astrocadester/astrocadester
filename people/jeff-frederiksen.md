@@ -20,8 +20,6 @@ Jeff Frederiksen learned electronics in the U.S. Air Force and later joined [Dav
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Flicker (prototype) | 1974 | Development |
@@ -57,7 +55,7 @@ Evidence:
 
 late 1970s–early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Bally/Midway](../companies/bally-midway.md) · Bally Professional Arcade hardware, Bally Professional Arcade system ROM, Bally Professional Arcade computer add-on
 
-Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers. The surviving accounts show a studio organized around specialist teams rather than a single author.
+Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers.
 
 Collaborators: [Dave Nutting](./dave-nutting.md) (DNA founder and studio director); [Alan McNeil](./alan-mcneil.md) (system and game programmer); [Jamie Fenton](./jamie-fenton.md) (system and game programmer); [Bob Ogdon](./bob-ogdon.md) (game designer and team leader).
 
@@ -161,9 +159,7 @@ Evidence:
 
 Frederiksen remained involved as the home system expanded toward a computer. At Astrovision's March 1981 sales meeting he demonstrated the revised BASIC interface, discussed the planned add-under, and presented ZGRASS with Tom DeFanti. His 1979 letter to [Bob Fabris](./bob-fabris.md) also documents a clock-driver repair for early Arcade hardware. After the video-game contraction, Frederiksen and David Shu formed Frederiksen and Shu Laboratories, where [Brett Bilbrey](./brett-bilbrey.md) worked on digital-video systems that led to Video Explorer. Frederiksen later worked in Apple's VLSI group.
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Tom McHugh](./tom-mchugh.md).
 

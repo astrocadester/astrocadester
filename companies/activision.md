@@ -6,7 +6,7 @@
 
 ## Company History
 
-Activision published the original Pitfall!, Beamrider and The Activision Decathlon and commissioned or published versions on other platforms. The inventory covers [Action Graphics](./action-graphics.md)-related conversions rather than Activision’s entire catalog.
+Activision published the original Pitfall!, Beamrider and The Activision Decathlon and commissioned or published versions on other platforms. [Action Graphics](./action-graphics.md) contributed conversions of these titles.
 
 ## Relationships
 

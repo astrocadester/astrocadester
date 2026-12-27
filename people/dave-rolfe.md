@@ -6,19 +6,15 @@
 
 ## Biography
 
-Rolfe created the original Beamrider; [Action Graphics](../companies/action-graphics.md) handled later platform conversions. His inclusion documents the original-game relationship rather than employment at [Action Graphics](../companies/action-graphics.md).
+Rolfe created the original Beamrider; [Action Graphics](../companies/action-graphics.md) handled later platform conversions.
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
-| Beamrider — AG conversions | 1983–84 | Original game creator (not the conversion) |
+| Beamrider — AG conversions | 1983–84 | Original game creator |
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Jamie Fenton](./jamie-fenton.md).
 

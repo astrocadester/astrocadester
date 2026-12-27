@@ -10,16 +10,12 @@ Hodgson programmed the ADAM adaptation of Family Feud according to the Game Deve
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Family Feud — ADAM | 1985 | Programming |
 | Winter Games — original | 1985 | Completion after studio closure |
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [David Thiel](./david-thiel.md), [Richard Ditton](./richard-ditton.md).
 

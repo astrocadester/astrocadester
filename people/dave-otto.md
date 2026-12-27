@@ -6,7 +6,7 @@
 
 ## Biography
 
-Dave Otto kept the [Dave Nutting Associates](../companies/dave-nutting-associates.md) operation running during the Bally Professional Arcade period. [Alan McNeil](./alan-mcneil.md) remembered him handling security, phones, and some wire-wrap work on DNA's dedicated Z80 development system; [Brett Bilbrey](./brett-bilbrey.md) described him as the facility manager and recalled that Otto tightly controlled version releases. Ken Lill's description of surviving prototypes also attributes assembly of a gold Bally BASIC cartridge, dated May 14, 1981, to Otto, although that identification remains a collector's recollection rather than a production record.
+Dave Otto kept the [Dave Nutting Associates](../companies/dave-nutting-associates.md) operation running during the Bally Professional Arcade period. [Alan McNeil](./alan-mcneil.md) remembered him handling security, phones, and some wire-wrap work on DNA's dedicated Z80 development system; [Brett Bilbrey](./brett-bilbrey.md) described him as the facility manager and recalled that Otto tightly controlled version releases. Ken Lill's description of surviving prototypes also attributes assembly of a gold Bally BASIC cartridge, dated May 14, 1981, to Otto.
 
 ## Contributions
 
@@ -70,7 +70,7 @@ Evidence:
 
 late 1970s–early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · ICEbox Development System
 
-Dave Otto handled facilities and security at [Dave Nutting Associates](../companies/dave-nutting-associates.md) while also helping with practical technical work. [Alan McNeil](./alan-mcneil.md) remembered him doing wire wrap on the Z80 development system and handling phones and office duties; [Brett Bilbrey](./brett-bilbrey.md) recalled that Otto tightly controlled version releases. Those accounts place him inside the production workflow even though they do not identify him as a game programmer.
+Dave Otto handled facilities and security at [Dave Nutting Associates](../companies/dave-nutting-associates.md) while also helping with practical technical work. [Alan McNeil](./alan-mcneil.md) remembered him doing wire wrap on the Z80 development system and handling phones and office duties; [Brett Bilbrey](./brett-bilbrey.md) recalled that Otto tightly controlled version releases.
 
 Collaborators: [Alan McNeil](./alan-mcneil.md) (system and game programmer); [Brett Bilbrey](./brett-bilbrey.md) (programmer and later colleague).
 

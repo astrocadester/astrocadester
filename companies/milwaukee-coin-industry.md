@@ -10,11 +10,9 @@
 
 ## Relationships
 
-Milwaukee Coin Industry belongs to [Dave Nutting](../people/dave-nutting.md)’s business history, not the California company run by his brother Bill.
+[Dave Nutting](../people/dave-nutting.md) operated Milwaukee Coin Industry before founding DNA.
 
-## People
-
-People connected with documented work or products below. Inclusion does not by itself establish employment.
+## Related People
 
 - [Bill Nutting](../people/bill-nutting.md)
 - [Dave Nutting](../people/dave-nutting.md)

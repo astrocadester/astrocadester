@@ -20,14 +20,12 @@ Alan McNeil worked at [Dave Nutting Associates](../companies/dave-nutting-associ
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | [Boot Hill](https://github.com/astrocadester/boothill) | 1977 | Programming |
 | Gunfight — built-in | 1978 | Programming |
 | [Sea Wolf II](https://github.com/astrocadester/SeaWolfII) | 1978 | Programming |
-| Speed Math / Bingo Math | 1978 | Programming |
+| Speed Math / Bingo Math | 1978 | Speed Math programming |
 
 ## Work and Collaborators
 
@@ -35,7 +33,7 @@ The following entries are recorded in the [game inventory](../README.md). Releas
 
 late 1970s–early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Bally/Midway](../companies/bally-midway.md) · Bally Professional Arcade hardware, Bally Professional Arcade system ROM, Bally Professional Arcade computer add-on
 
-Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers. The surviving accounts show a studio organized around specialist teams rather than a single author.
+Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers.
 
 Collaborators: [Dave Nutting](./dave-nutting.md) (DNA founder and studio director); [Jeff Frederiksen](./jeff-frederiksen.md) (hardware and custom-chip designer); [Jamie Fenton](./jamie-fenton.md) (system and game programmer); [Bob Ogdon](./bob-ogdon.md) (game designer and team leader).
 
@@ -133,7 +131,7 @@ Evidence:
 
 late 1970s–early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · ICEbox Development System
 
-[Dave Otto](./dave-otto.md) handled facilities and security at [Dave Nutting Associates](../companies/dave-nutting-associates.md) while also helping with practical technical work. Alan McNeil remembered him doing wire wrap on the Z80 development system and handling phones and office duties; [Brett Bilbrey](./brett-bilbrey.md) recalled that Otto tightly controlled version releases. Those accounts place him inside the production workflow even though they do not identify him as a game programmer.
+[Dave Otto](./dave-otto.md) handled facilities and security at [Dave Nutting Associates](../companies/dave-nutting-associates.md) while also helping with practical technical work. Alan McNeil remembered him doing wire wrap on the Z80 development system and handling phones and office duties; [Brett Bilbrey](./brett-bilbrey.md) recalled that Otto tightly controlled version releases.
 
 Collaborators: [Dave Otto](./dave-otto.md) (facility, security, and release manager); [Brett Bilbrey](./brett-bilbrey.md) (programmer and later colleague).
 
@@ -146,13 +144,7 @@ Evidence:
 
 [Tony Miller](./tony-miller.md) recruited McNeil from DNA as Universal Research Laboratories staffed the Stern group that created Berzerk. McNeil designed and programmed Berzerk and later Frenzy; former DNA coworkers [Terry Coleman](./terry-coleman.md) and [Jim Hemmer](./jim-hemmer.md) handled hardware and printed-circuit work. McNeil later joined Miller at Xtar for a time to work on a 3D game.
 
-## Attribution Notes
-
-The Bingo Math attribution is retained from the inventory. McNeil’s recollection separately credits Jeff McKenna with the cartridge, so the individual contributions need reconciliation.
-
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related companies: [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 

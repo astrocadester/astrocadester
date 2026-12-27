@@ -10,11 +10,9 @@ Nutting Industries belongs to [Dave Nutting](../people/dave-nutting.md)’s pre-
 
 ## Relationships
 
-The available research connects this business to the later formation of DNA through [Dave Nutting](../people/dave-nutting.md), rather than through Computer Space.
+[Dave Nutting](../people/dave-nutting.md) carried his coin-operated business experience into the later formation of DNA.
 
-## People
-
-People connected with documented work or products below. Inclusion does not by itself establish employment.
+## Related People
 
 - [Bill Nutting](../people/bill-nutting.md)
 - [Dave Nutting](../people/dave-nutting.md)

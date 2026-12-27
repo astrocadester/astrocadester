@@ -10,7 +10,7 @@
 
 ## Relationships
 
-The company is included because of its personnel continuity with [Action Graphics](./action-graphics.md), not as a DNA subsidiary.
+The company was founded by former [Action Graphics](./action-graphics.md) contractors Elaine Hodgson and Richard Ditton.
 
 ## Founders
 

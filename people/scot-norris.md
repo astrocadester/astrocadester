@@ -6,11 +6,9 @@
 
 ## Biography
 
-Norris contributed to the Astrocade cartridge catalog and the [Action Graphics](../companies/action-graphics.md) team. The Cosmic Raiders and Solar Conqueror manuals distinguish his audio and design work from the programming and graphics credits. Grand Prix / Demolition Derby and Bally Pin also carry development attributions. The Incredible Wizard manual credits him among its creators.
+Norris contributed to the Astrocade cartridge catalog and the [Action Graphics](../companies/action-graphics.md) team. The Cosmic Raiders manual credits his audio work, and the Solar Conqueror manual credits his design and audio contributions. Grand Prix / Demolition Derby and Bally Pin also carry development attributions. The Incredible Wizard manual credits him among its creators.
 
 ## Game Development Credits
-
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -20,9 +18,7 @@ The following entries are recorded in the [game inventory](../README.md). Releas
 | [Solar Conqueror](https://github.com/astrocadester/solarcnq/) | 1982–83 | Design / audio |
 | The Incredible Wizard / Wizard of Wor | 1982 | Developers |
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Bob Ogdon](./bob-ogdon.md), [Rick Spiece](./rick-spiece.md), [Julie Malan](./julie-malan.md), [Lisa Natting](./lisa-natting.md), [Tom McHugh](./tom-mchugh.md).
 

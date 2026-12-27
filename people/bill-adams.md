@@ -6,11 +6,9 @@
 
 ## Biography
 
-Adams is associated with Galactic Invasion, Pirate’s Chase and the surviving Muncher and Soccer projects. The catalog includes both released cartridges and prototypes; their development status should not be confused with commercial release. Employment dates and later career are not established here.
+Adams programmed the released Galactic Invasion and Pirate’s Chase cartridges and the Muncher and Soccer projects, which survive in prototype form.
 
 ## Game Development Credits
-
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
@@ -19,9 +17,7 @@ The following entries are recorded in the [game inventory](../README.md). Releas
 | Pac-Man / Muncher | 1983 | Programming |
 | Soccer / Dribbling / Shoot Out | 1985 | Programming |
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related companies: [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 

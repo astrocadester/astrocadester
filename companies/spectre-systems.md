@@ -10,20 +10,16 @@
 
 ## Relationships
 
-Spectrecade was the label associated with its releases. Treasure Cove was published by [Esoterica](./esoterica.md). Bilbrey later contracted with [Action Graphics](./action-graphics.md), but did not program the released Cosmic Raiders.
+Spectrecade was the label associated with its releases. Treasure Cove was published by [Esoterica](./esoterica.md). Bilbrey later contracted with [Action Graphics](./action-graphics.md) on the early Cosmic Raiders project; Bob Ogdon programmed the released cartridge.
 
-## People
-
-People connected with documented work or products below. Inclusion does not by itself establish employment.
+## Related People
 
 - [Brett Bilbrey](../people/brett-bilbrey.md)
 - [George Moses](../people/george-moses.md)
 - [Marion Nalepa](../people/marion-nalepa.md)
 - [Michael Toth](../people/michael-toth.md)
 
-## Games and Products in the Inventory
-
-The inventory may identify a developer, publisher, conversion studio, personnel connection or hardware lineage; these entries are not necessarily all developed by this company.
+## Related Games and Products
 
 | Game / Program | Year | Credited Personnel |
 | --- | --- | --- |
@@ -42,7 +38,7 @@ The inventory may identify a developer, publisher, conversion studio, personnel 
 
 *early 1980s*
 
-[Brett Bilbrey](../people/brett-bilbrey.md) programmed Treasure Cove while [George Moses](../people/george-moses.md) created its nautical musical score. Bilbrey's later recollection of working with Moses and Danny Goodman's contemporary account together establish the collaboration and distinguish Moses's music work from Bilbrey's game programming.
+[Brett Bilbrey](../people/brett-bilbrey.md) programmed Treasure Cove while [George Moses](../people/george-moses.md) created its nautical musical score.
 
 ## Sources
 

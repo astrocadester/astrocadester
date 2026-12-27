@@ -23,8 +23,6 @@ Jamie Fenton, credited as Jay Fenton during her Bally and [Dave Nutting Associat
 
 ## Game Development Credits
 
-The following entries are recorded in the [game inventory](../README.md). Release dates and roles are inventory attributions, not employment dates.
-
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Computer Blackjack | 1975–76 | Development |
@@ -46,7 +44,7 @@ The following entries are recorded in the [game inventory](../README.md). Releas
 
 late 1970s–early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Bally/Midway](../companies/bally-midway.md) · Bally Professional Arcade hardware, Bally Professional Arcade system ROM, Bally Professional Arcade computer add-on
 
-Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers. The surviving accounts show a studio organized around specialist teams rather than a single author.
+Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-chip design into the Bally Professional Arcade and supported it with system software, cartridges, and a proposed computer expansion. Ogdon recalled joining a group of roughly twenty designers under Nutting, while McNeil identified Fenton, [Lou Harp](./lou-harp.md), and himself as core ROM programmers.
 
 Collaborators: [Dave Nutting](./dave-nutting.md) (DNA founder and studio director); [Jeff Frederiksen](./jeff-frederiksen.md) (hardware and custom-chip designer); [Alan McNeil](./alan-mcneil.md) (system and game programmer); [Bob Ogdon](./bob-ogdon.md) (game designer and team leader).
 
@@ -139,7 +137,7 @@ Evidence:
 
 late 1970s–1981 · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · Extra Bases, Gorf, Wizard of Wor
 
-After his home-cartridge work, [Bob Ogdon](./bob-ogdon.md) moved to DNA's coin-operated Extra Bases, Gorf, and Wizard of Wor teams. Ogdon credited [Dave Nutting](./dave-nutting.md) with the central ideas behind Gorf and Wizard of Wor. Fenton programmed Gorf in TERSE and worked within Ogdon's broader design group; the archive does not firmly establish that she programmed Wizard of Wor.
+After his home-cartridge work, [Bob Ogdon](./bob-ogdon.md) moved to DNA's coin-operated Extra Bases, Gorf, and Wizard of Wor teams. Ogdon credited [Dave Nutting](./dave-nutting.md) with the central ideas behind Gorf and Wizard of Wor. Fenton programmed Gorf in TERSE and worked within Ogdon's broader design group.
 
 Collaborators: [Bob Ogdon](./bob-ogdon.md) (game designer and team leader); [Dave Nutting](./dave-nutting.md) (studio leader and concept originator).
 
@@ -165,7 +163,7 @@ Evidence:
 
 late 1970s–early 1980s · [Dave Nutting Associates](../companies/dave-nutting-associates.md) · Gorf
 
-Jamie Fenton and [Bob Ogdon](./bob-ogdon.md) worked in DNA's game-development group, with Fenton programming Gorf in TERSE within the broader design organization Ogdon described. In a later interview Ogdon remembered Fenton as an exceptionally capable engineer and colleague. The available sources support their DNA collaboration, but not the connections app's stronger claim that they later co-founded [Action Graphics](../companies/action-graphics.md) together.
+Jamie Fenton and [Bob Ogdon](./bob-ogdon.md) worked in DNA's game-development group, with Fenton programming Gorf in TERSE within the broader design organization Ogdon described. In a later interview Ogdon remembered Fenton as an exceptionally capable engineer and colleague.
 
 Collaborators: [Bob Ogdon](./bob-ogdon.md) (designer and team leader).
 
@@ -178,9 +176,7 @@ Evidence:
 
 Fenton later co-founded MacroMind and created VideoWorks, the animation program that evolved into MacroMind Director and then Macromedia Director. She subsequently worked in software and research, including at SRI International. Her preserved disks, documents, and ICEbox development hardware eventually entered the Computer History Museum collection, making original Bally, TERSE, Gorf, Ms. Gorf, and AstroBASIC material available for study.
 
-## Inventory Connections
-
-These are people and companies associated with the same inventory entries; a shared credit does not by itself establish employment or a direct working relationship.
+## Game and Project Connections
 
 Related personnel: [Dave Nutting](./dave-nutting.md), [Tom McHugh](./tom-mchugh.md), [Dave Rolfe](./dave-rolfe.md).
 
