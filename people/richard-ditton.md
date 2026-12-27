@@ -1,0 +1,17 @@
+# Richard Ditton
+
+Ditton worked with [Elaine Hodgson](./elaine-hodgson.md) on the C64 Winter Games project as an [Action Graphics](../companies/action-graphics.md) contractor. Following the studio’s closure, they finished the work independently and founded Free-Radical Software, later [Incredible Technologies](../companies/incredible-technologies.md), in 1985.
+
+## Games
+
+| Game / Program | Year | Contribution |
+| --- | --- | --- |
+| Winter Games — original | 1985 | Programming; completion after studio closure |
+
+**Related:** [David Thiel](david-thiel.md).
+
+## Sources
+
+- [GGB Magazine — Just Incredible, interview with Ditton](https://ggbmagazine.com/articles/just-incredible/)
+- [Incredible Technologies company history](https://www.itsgames.com/)
+- [Game Developer Research Institute — Action Graphics credits](https://gdri.smspower.org/wiki/index.php/Action_Graphics)
