@@ -1,6 +1,6 @@
 # Brian Taylor
 
-Brian Taylor was the AMI silicon designer who worked with [Jeff Frederiksen](./jeff-frederiksen.md) on the Bally Arcade custom chipset. Frederiksen developed the original TTL architecture to replace much of the discrete circuitry in DNA's processor-based arcade platform, and Taylor converted it into five-micrometer silicon.
+Brian Taylor was the [AMI](../companies/ami.md) silicon designer who worked with [Jeff Frederiksen](./jeff-frederiksen.md) on the Bally Arcade custom chipset. Frederiksen developed the original TTL architecture to replace much of the discrete circuitry in DNA's processor-based arcade platform, and Taylor converted it into five-micrometer silicon.
 
 The chipset became the foundation of the Bally Professional Arcade, including its home-computer expansion connector.
 

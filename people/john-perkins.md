@@ -11,6 +11,8 @@ Perkins designed Blue Ram expansion products and wrote Artillery Duel as a BASIC
 
 **Related:** [Dave Nutting Associates](../companies/dave-nutting-associates.md), [Perkins Engineering](../companies/perkins-engineering.md).
 
+Around 1982, Perkins passed the Blue RAM rights to [Ken Lill](ken-lill.md), who continued supplying expansion hardware and software. Perkins also gave Lill an original Bally add-under PCB; that board and surviving schematics help document the development of the Bally computer expansion.
+
 ## Sources
 
 - [Perkins Engineering prototype road test](https://www.ballyalley.com/perkins/perkins_artillery_duel_roadtest.pdf)
@@ -18,3 +20,5 @@ Perkins designed Blue Ram expansion products and wrote Artillery Duel as a BASIC
 - [Bally Alley — Astrocade, Xonox, Atari and John Perkins](https://www.ballyalley.com/ballyalley/articles/articles.html)
 - [Perkins Engineering archives](https://www.ballyalley.com/program_downloads/ram_expansion_required/perkins_engineering/perkins_engineering.html)
 - [Artillery Duel — credit reference](https://www.atariarchive.org/an-interview-with-bob-ogdon/)
+- [Ken Lill — Bally add-under PCB](https://www.ballyalley.com/pics/hardware_pics/Bally_Add-Under_PCB/Bally_Add-Under_PCB.html)
+- [Perkins Engineering archive](https://www.ballyalley.com/perkins/perkins.html)

@@ -30,11 +30,11 @@ Dave Otto handled facilities and security at [Dave Nutting Associates](../compan
 
 *after the early-1980s video-game contraction*
 
-After DNA's game-development operation closed, [Brett Bilbrey](./brett-bilbrey.md) joined [Jeff Frederiksen](./jeff-frederiksen.md), David Shu, and former DNA colleague Dave Otto at Frederiksen and Shu Laboratories. Their digital-video frame-buffer work became Video Explorer and led to the Intelligent Resources–Integrated Systems spin-off.
+After DNA's game-development operation closed, [Brett Bilbrey](./brett-bilbrey.md) joined [Jeff Frederiksen](./jeff-frederiksen.md), [David Shu](./david-shu.md), and former DNA colleague Dave Otto at [Frederiksen and Shu Laboratories](../companies/frederiksen-shu-laboratories.md). Their digital-video frame-buffer work became Video Explorer and led to the [Intelligent Resources](../companies/intelligent-resources.md)–Integrated Systems spin-off.
 
 ## Later Career
 
-[Brett Bilbrey](./brett-bilbrey.md) later worked with Otto again at Frederiksen and Shu Laboratories and remained in contact with him. [Jamie Fenton](./jamie-fenton.md) identified Otto as a possible lead to nine-track tapes that once held Bally Arcade, Gun Fight, Sea Wolf, and pinball source code. Otto also became part of video-game history as the namesake of Berzerk's Evil Otto: [Tony Miller](./tony-miller.md), who managed the Berzerk team after leaving DNA, stated directly that the team named the smiling pursuer after him.
+[Brett Bilbrey](./brett-bilbrey.md) later worked with Otto again at [Frederiksen and Shu Laboratories](../companies/frederiksen-shu-laboratories.md) and remained in contact with him. [Jamie Fenton](./jamie-fenton.md) identified Otto as a possible lead to nine-track tapes that once held Bally Arcade, Gun Fight, Sea Wolf, and pinball source code. Otto also became part of video-game history as the namesake of Berzerk's Evil Otto: [Tony Miller](./tony-miller.md), who managed the Berzerk team after leaving DNA, stated directly that the team named the smiling pursuer after him.
 
 ## Sources
 

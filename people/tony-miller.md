@@ -8,7 +8,7 @@ Miller requested the BUZOFF expansion-bus signal so that external hardware could
 
 *1977–1982*
 
-[Nola Donato](./nola-donato.md), [Jay Fenton](./jamie-fenton.md), and Tom DeFanti developed ZGRASS for the Bally computer add-on after DeFanti connected with [Jeff Frederiksen](./jeff-frederiksen.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while Tony Miller supported its hardware and demonstrations.
+[Nola Donato](./nola-donato.md), [Jay Fenton](./jamie-fenton.md), and [Tom DeFanti](./tom-defanti.md) developed ZGRASS for the Bally computer add-on after DeFanti connected with [Jeff Frederiksen](./jeff-frederiksen.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while Tony Miller supported its hardware and demonstrations.
 
 ## DNA's Z80 development system
 
@@ -20,7 +20,7 @@ Miller requested the BUZOFF expansion-bus signal so that external hardware could
 
 *late 1970s–early 1980s*
 
-After leaving DNA, Tony Miller helped staff Universal Research Laboratories for Stern and recruited [Alan McNeil](./alan-mcneil.md) first, followed by former DNA colleagues [Terry Coleman](./terry-coleman.md), [Jim Hemmer](./jim-hemmer.md), and [Bill Jahnke](./bill-jahnke.md). Miller managed Berzerk while McNeil designed and programmed the game; McNeil later created Frenzy and briefly joined Miller at Xtar to work on a 3D project.
+After leaving DNA, Tony Miller helped staff [Universal Research Laboratories](../companies/universal-research-laboratories.md) for Stern and recruited [Alan McNeil](./alan-mcneil.md) first, followed by former DNA colleagues [Terry Coleman](./terry-coleman.md), [Jim Hemmer](./jim-hemmer.md), and [Bill Jahnke](./bill-jahnke.md). Miller managed Berzerk while McNeil designed and programmed the game; McNeil later created Frenzy and briefly joined Miller at Xtar to work on a 3D project.
 
 ## Bally Professional Arcade computer add-on
 
@@ -42,7 +42,7 @@ Tony Miller stated that the Berzerk team named Evil Otto after [Dave Otto](./dav
 
 ## Later Career
 
-After leaving DNA for another coin-operated-game company, Miller helped staff Universal Research Laboratories for Stern. He recruited [Alan McNeil](./alan-mcneil.md) first, followed by former DNA colleagues [Terry Coleman](./terry-coleman.md), [Jim Hemmer](./jim-hemmer.md), and [Bill Jahnke](./bill-jahnke.md), and managed development of Berzerk. Miller later helped start Xtar, where McNeil briefly worked on a 3D game. In the Bally Alley archive, Miller also became an valuable source of technical information, explaining the console's expansion bus, custom-chip implementation, video hardware, memory timing, and the add-on's history.
+After leaving DNA for another coin-operated-game company, Miller helped staff [Universal Research Laboratories](../companies/universal-research-laboratories.md) for Stern. He recruited [Alan McNeil](./alan-mcneil.md) first, followed by former DNA colleagues [Terry Coleman](./terry-coleman.md), [Jim Hemmer](./jim-hemmer.md), and [Bill Jahnke](./bill-jahnke.md), and managed development of Berzerk. Miller later helped start Xtar, where McNeil briefly worked on a 3D game. In the Bally Alley archive, Miller also became a valuable source of technical information, explaining the console's expansion bus, custom-chip implementation, video hardware, memory timing, and the add-on's history.
 
 ## Sources
 

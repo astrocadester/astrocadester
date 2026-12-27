@@ -39,7 +39,7 @@ The studio linked hardware engineering, game design and programming. The later [
 
 *mid-1970s*
 
-Frederiksen replaced the dense TTL logic of contemporary video games with an Intel 8080 and a bitmap display. Nutting accompanied him to Midway with the experimental prototype and pitched Gun Fight to Hank Ross and Iggy Wolverton, who approved the project. A later historical account identifies [Tom McHugh](../people/tom-mchugh.md) and Nutting with the game's software and describes Amazing Maze as a test program that became a commercial release.
+Frederiksen replaced the dense TTL logic of contemporary video games with an Intel 8080 and a bitmap display. Nutting accompanied him to Midway with the experimental prototype and pitched Gun Fight to [Hank Ross](../people/hank-ross.md) and [Iggy Wolverton](../people/iggy-wolverton.md), who approved the project. A later historical account identifies [Tom McHugh](../people/tom-mchugh.md) and Nutting with the game's software and describes Amazing Maze as a test program that became a commercial release.
 
 ## University of Wisconsin–Milwaukee and early arcade games
 
@@ -63,7 +63,7 @@ Fenton created Bally BASIC as a compact programming environment for the Professi
 
 *1977–1982*
 
-[Nola Donato](../people/nola-donato.md), [Jay Fenton](../people/jamie-fenton.md), and Tom DeFanti developed ZGRASS for the Bally computer add-on after DeFanti connected with [Jeff Frederiksen](../people/jeff-frederiksen.md) at [Dave Nutting Associates](./dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](../people/tony-miller.md) supported its hardware and demonstrations.
+[Nola Donato](../people/nola-donato.md), [Jay Fenton](../people/jamie-fenton.md), and [Tom DeFanti](../people/tom-defanti.md) developed ZGRASS for the Bally computer add-on after DeFanti connected with [Jeff Frederiksen](../people/jeff-frederiksen.md) at [Dave Nutting Associates](./dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](../people/tony-miller.md) supported its hardware and demonstrations.
 
 ## Early Bally Professional Arcade cartridges
 
@@ -93,7 +93,7 @@ Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-
 
 *late 1970s–early 1980s*
 
-Leske studied under Tom DeFanti at UIC and introduced him to [Dave Nutting Associates](./dave-nutting-associates.md). That connection brought DeFanti's graphics-language work into the Bally computer-expansion project. After leaving DNA for Zilog, Leske later returned to work with DeFanti.
+Leske studied under [Tom DeFanti](../people/tom-defanti.md) at UIC and introduced him to [Dave Nutting Associates](./dave-nutting-associates.md). That connection brought DeFanti's graphics-language work into the Bally computer-expansion project. After leaving DNA for Zilog, Leske later returned to work with DeFanti.
 
 ## Bally Professional Arcade computer add-on
 
@@ -159,7 +159,7 @@ After [Brett Bilbrey](../people/brett-bilbrey.md)'s reverse engineering exposed 
 
 *early 1980s*
 
-Tom Meeks recalled meeting Nutting and Ogdon's Chicago team almost every Friday while Astrocade still relied on DNA for software. Meeks brought test results and reactions from enthusiasts and public demonstrations; the developers used that feedback to revise games and remained open to outside suggestions.
+[Tom Meeks](../people/tom-meeks.md) recalled meeting Nutting and Ogdon's Chicago team almost every Friday while Astrocade still relied on DNA for software. Meeks brought test results and reactions from enthusiasts and public demonstrations; the developers used that feedback to revise games and remained open to outside suggestions.
 
 ## Working with DNA colleagues
 
@@ -208,7 +208,7 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 | Red Baron / Panzer Attack | 1978 | [Rick Spiece](../people/rick-spiece.md) |
 | [Sea Wolf / Missile](https://github.com/astrocadester/SeaWolf-Missile) | 1978 | [Rick Spiece](../people/rick-spiece.md) |
 | [Sea Wolf II](https://github.com/astrocadester/SeaWolfII) | 1978 | [Alan McNeil](../people/alan-mcneil.md) |
-| Speed Math / Bingo Math | 1978 | [Alan McNeil](../people/alan-mcneil.md), [Jeff McKenna](../people/jeff-mckenna.md) |
+| Speed Math / Bingo Math | 1978 | [Alan McNeil](../people/alan-mcneil.md), [Dick Ainsworth](../people/dick-ainsworth.md), [Jeff McKenna](../people/jeff-mckenna.md) |
 | Tornado Baseball / Tennis / Handball / Hockey | 1978 | [Tom McHugh](../people/tom-mchugh.md) (original arcade baseball programming) |
 | Amazing Maze / Tic-Tac-Toe | 1979 | [Bill Jahnke](../people/bill-jahnke.md) |
 | Bally Pin / Astrocade Pinball | 1979 | [Bob Ogdon](../people/bob-ogdon.md), [Scot Norris](../people/scot-norris.md) |
@@ -298,3 +298,4 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 - [Gorf development history — Desert Gun origins](https://en.wikipedia.org/wiki/Gorf#Background_and_pre-production)
 - [Space Zap — licensing and development](https://www.arcade-history.com/game/2565/space-zap-model-902)
 - [Clowns — original Circus](https://www.arcade-history.com/game/478)
+- [Dick Ainsworth — adaptive learning and Bingo Math](http://www.ballyalley.com/ballyalley/interviews/dick_ainsworth.txt)

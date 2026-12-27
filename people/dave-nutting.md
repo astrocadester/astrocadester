@@ -24,7 +24,7 @@ At [Milwaukee Coin Industry](../companies/milwaukee-coin-industry.md), Dave Nutt
 
 *1971*
 
-A contemporary Cash Box photograph identifies Dave Nutting with [Milwaukee Coin Industry](../companies/milwaukee-coin-industry.md) colleagues JoAn Mason and David Winter around the company's Red Baron electromechanical game.
+A contemporary Cash Box photograph identifies Dave Nutting with [Milwaukee Coin Industry](../companies/milwaukee-coin-industry.md) colleagues [JoAn Mason](./joan-mason.md) and [David Winter](./david-winter.md) around the company's Red Baron electromechanical game.
 
 ## Founding Dave Nutting Associates
 
@@ -36,7 +36,7 @@ Dave Nutting and [Jeff Frederiksen](./jeff-frederiksen.md) established [Dave Nut
 
 *mid-1970s*
 
-Frederiksen replaced the dense TTL logic of contemporary video games with an Intel 8080 and a bitmap display. Nutting accompanied him to Midway with the experimental prototype and pitched Gun Fight to Hank Ross and Iggy Wolverton, who approved the project. A later historical account identifies [Tom McHugh](./tom-mchugh.md) and Nutting with the game's software and describes Amazing Maze as a test program that became a commercial release.
+Frederiksen replaced the dense TTL logic of contemporary video games with an Intel 8080 and a bitmap display. Nutting accompanied him to Midway with the experimental prototype and pitched Gun Fight to [Hank Ross](./hank-ross.md) and [Iggy Wolverton](./iggy-wolverton.md), who approved the project. A later historical account identifies [Tom McHugh](./tom-mchugh.md) and Nutting with the game's software and describes Amazing Maze as a test program that became a commercial release.
 
 ## Building the Bally Professional Arcade team
 
@@ -54,7 +54,7 @@ Nutting directed a multidisciplinary DNA staff that turned Frederiksen's custom-
 
 *late 1970s–early 1980s*
 
-Leske studied under Tom DeFanti at UIC and introduced him to [Dave Nutting Associates](../companies/dave-nutting-associates.md). That connection brought DeFanti's graphics-language work into the Bally computer-expansion project. After leaving DNA for Zilog, Leske later returned to work with DeFanti.
+Leske studied under [Tom DeFanti](./tom-defanti.md) at UIC and introduced him to [Dave Nutting Associates](../companies/dave-nutting-associates.md). That connection brought DeFanti's graphics-language work into the Bally computer-expansion project. After leaving DNA for Zilog, Leske later returned to work with DeFanti.
 
 ## Extra Bases, Gorf, and Wizard of Wor
 
@@ -66,13 +66,13 @@ After his home-cartridge work, [Bob Ogdon](./bob-ogdon.md) moved to DNA's coin-o
 
 *early 1980s*
 
-Tom Meeks recalled meeting Nutting and Ogdon's Chicago team almost every Friday while Astrocade still relied on DNA for software. Meeks brought test results and reactions from enthusiasts and public demonstrations; the developers used that feedback to revise games and remained open to outside suggestions.
+[Tom Meeks](./tom-meeks.md) recalled meeting Nutting and Ogdon's Chicago team almost every Friday while Astrocade still relied on DNA for software. Meeks brought test results and reactions from enthusiasts and public demonstrations; the developers used that feedback to revise games and remained open to outside suggestions.
 
 ## Action Graphics and Cosmic Raiders
 
 *early 1980s*
 
-Dave Nutting and [Jeff Frederiksen](./jeff-frederiksen.md) formed [Action Graphics](../companies/action-graphics.md) with [Bob Ogdon](./bob-ogdon.md), who served as president. The company contracted [Brett Bilbrey](./brett-bilbrey.md) after his two Spectre cartridges and supplied a DataMax UV-1 running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md), and [Lisa Natting](./lisa-natting.md).
+Dave Nutting and [Jeff Frederiksen](./jeff-frederiksen.md) formed [Action Graphics](../companies/action-graphics.md) with [Bob Ogdon](./bob-ogdon.md), who served as president. The company contracted [Brett Bilbrey](./brett-bilbrey.md) after his two Spectre cartridges and supplied a [DataMax UV-1](../companies/datamax.md) running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md), and [Lisa Natting](./lisa-natting.md).
 
 ## Robby Roto and Ms. Gorf
 

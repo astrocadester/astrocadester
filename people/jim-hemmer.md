@@ -14,7 +14,7 @@
 
 *late 1970s–early 1980s*
 
-After leaving DNA, [Tony Miller](./tony-miller.md) helped staff Universal Research Laboratories for Stern and recruited [Alan McNeil](./alan-mcneil.md) first, followed by former DNA colleagues [Terry Coleman](./terry-coleman.md), Jim Hemmer, and [Bill Jahnke](./bill-jahnke.md). Miller managed Berzerk while McNeil designed and programmed the game; McNeil later created Frenzy and briefly joined Miller at Xtar to work on a 3D project.
+After leaving DNA, [Tony Miller](./tony-miller.md) helped staff [Universal Research Laboratories](../companies/universal-research-laboratories.md) for Stern and recruited [Alan McNeil](./alan-mcneil.md) first, followed by former DNA colleagues [Terry Coleman](./terry-coleman.md), Jim Hemmer, and [Bill Jahnke](./bill-jahnke.md). Miller managed Berzerk while McNeil designed and programmed the game; McNeil later created Frenzy and briefly joined Miller at Xtar to work on a 3D project.
 
 ## Bally Professional Arcade hardware
 

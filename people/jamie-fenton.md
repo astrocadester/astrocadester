@@ -2,7 +2,7 @@
 
 *Also credited as: Jay Fenton; Jamie Faye Fenton.*
 
-Jamie Fenton, credited as Jay Fenton during her Bally and [Dave Nutting Associates](../companies/dave-nutting-associates.md) work, was one of the central programmers behind the Bally Professional Arcade. She worked with [Alan McNeil](./alan-mcneil.md) and [Lou Harp](./lou-harp.md) on the system ROM, wrote Bally BASIC and its later AstroBASIC revision, and created experimental versions including Color BASIC. Fenton also helped Tom DeFanti and [Nola Donato](./nola-donato.md) develop ZGRASS and demonstrated software for the Bally computer add-on. In DNA's coin-operated work she programmed 280 Zzzap and Gorf, then developed The Adventures of Robby Roto and the unreleased Ms. Gorf. Surviving Gorf and AstroBASIC source recovered from her disks documents both her game work and DNA's TERSE-based development practice.
+Jamie Fenton, credited as Jay Fenton during her Bally and [Dave Nutting Associates](../companies/dave-nutting-associates.md) work, was one of the central programmers behind the Bally Professional Arcade. She worked with [Alan McNeil](./alan-mcneil.md) and [Lou Harp](./lou-harp.md) on the system ROM, wrote Bally BASIC and its later AstroBASIC revision, and created experimental versions including Color BASIC. Fenton also helped [Tom DeFanti](./tom-defanti.md) and [Nola Donato](./nola-donato.md) develop ZGRASS and demonstrated software for the Bally computer add-on. In DNA's coin-operated work she programmed 280 Zzzap and Gorf, then developed The Adventures of Robby Roto and the unreleased Ms. Gorf. Surviving Gorf and AstroBASIC source recovered from her disks documents both her game work and DNA's TERSE-based development practice.
 
 Her BASIC work included Extended BASIC, an experimental 32-color version of Color BASIC and a utility for converting 300-baud tapes to 2000 baud.
 
@@ -24,13 +24,13 @@ Jamie Fenton and [Tom McHugh](./tom-mchugh.md) knew each other through the Unive
 
 *1977–1980*
 
-Fenton created Bally BASIC as a compact programming environment for the Professional Arcade and later revised it as AstroBASIC. She also developed expanded and experimental variants, including Color BASIC, and used the language for programs such as Life and Nuke the @&#%$*. A December 1980 AstroBASIC assembly listing recovered from her original disks preserves the implementation.
+Fenton created Bally BASIC as a compact programming environment for the Professional Arcade and later revised it as AstroBASIC. She also developed expanded and experimental variants, including Color BASIC, and used the language for programs such as Life and Nuke the @&#%$*. A December 1980 AstroBASIC assembly listing recovered from her original disks preserves the implementation. [Dick Ainsworth](dick-ainsworth.md) wrote the original BASIC book and companion cassette and designed the keypad entry and music notation systems.
 
 ## Bally add-on and ZGRASS
 
 *1977–1982*
 
-[Nola Donato](./nola-donato.md), Jay Fenton, and Tom DeFanti developed ZGRASS for the Bally computer add-on after DeFanti connected with [Jeff Frederiksen](./jeff-frederiksen.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](./tony-miller.md) supported its hardware and demonstrations.
+[Nola Donato](./nola-donato.md), Jay Fenton, and [Tom DeFanti](./tom-defanti.md) developed ZGRASS for the Bally computer add-on after DeFanti connected with [Jeff Frederiksen](./jeff-frederiksen.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](./tony-miller.md) supported its hardware and demonstrations.
 
 ## Building the Bally Professional Arcade team
 
@@ -66,7 +66,9 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](./dave-nutting
 
 *2010–2018*
 
-Fenton retained DNA disks, source listings, manuals, and an ICEbox development system for decades. Al Kossow began recovering the unusual disk formats, exposing Gorf, AstroBASIC, TERSE, and partial Ms. Gorf material. Fenton later donated the hardware and documents to the Computer History Museum, where the collection supports continued reconstruction of DNA's tools and software.
+Fenton retained DNA disks, source listings, manuals, and an ICEbox development system for decades. [Al Kossow](./al-kossow.md) began recovering the unusual disk formats, exposing Gorf, AstroBASIC, TERSE, and partial Ms. Gorf material. Fenton later donated the hardware and documents to the Computer History Museum, where the collection supports continued reconstruction of DNA's tools and software.
+
+The recovery effort grew from [Paul Thacker](paul-thacker.md)'s interest in preserving Ms. Gorf and [Al Kossow](al-kossow.md)'s work reading Fenton's disks. [Adam Trionfo](adam-trionfo.md) and community members helped document the disk formats and the software revealed by the recovered material.
 
 ## Later Career
 
@@ -126,3 +128,5 @@ Fenton later co-founded MacroMind and created VideoWorks, the animation program 
 - [An Interview with Bob Ogdon](https://www.atariarchive.org/an-interview-with-bob-ogdon/)
 - [October 1982 Arcadian advertisement](https://ballyalley.com/newsletters/arcadian/arcadian_vol_4/arcadian_vol_4_issue_12.pdf#page=8)
 - [Bally Alley — archived Life and Nuke tapes](https://ballyalley.com/program_downloads/2000_baud_programs/jay_fenton/jay_fenton.html)
+- [Al Kossow and Paul Thacker — recovery of Fenton’s development disks](https://groups.io/g/ballyalley/message/10721)
+- [Dick Ainsworth — Bally BASIC book, cassette and keypad](http://www.ballyalley.com/ballyalley/interviews/dick_ainsworth.txt)

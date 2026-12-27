@@ -1,6 +1,6 @@
 # Brett Bilbrey
 
-While studying electrical engineering at the University of Michigan, Brett Bilbrey bought a Bally Arcade and reverse-engineered its Z80 hardware and ROM. He and his friends [Michael Toth](./michael-toth.md) and [Marion Nalepa](./marion-nalepa.md) founded [Spectre Systems](../companies/spectre-systems.md) in the late 1970s and early 1980s. They built a TRS-80 development system that mapped expansion RAM into the console's cartridge space, allowing them to write and test cartridge software.
+While studying electrical engineering at the University of Michigan, Brett Bilbrey bought a Bally Arcade and reverse-engineered its Z80 hardware and ROM. He and his friends [Michael Toth](./michael-toth.md) and [Marion Nalepa](./marion-nalepa.md) founded [Spectre Systems](../companies/spectre-systems.md) in the late 1970s and early 1980s. They built a TRS-80 development system that mapped expansion RAM into the console's cartridge space, allowing them to write and test cartridge software. The TRS-80 assembler placed object code directly into the mapped RAM; resetting the Bally Arcade immediately ran the new program. Bilbrey could also change constants in the mapped memory while the game was running, tuning movement and other behavior without rebuilding the program.
 
 ## ICBM Attack and Treasure Cove
 
@@ -12,11 +12,11 @@ Bilbrey shared assembly routines, sprite and sound techniques and other discover
 
 ## Cosmic Raiders
 
-[Action Graphics](../companies/action-graphics.md), founded by [Dave Nutting](./dave-nutting.md), Frederiksen and [Bob Ogdon](./bob-ogdon.md), contracted Bilbrey for early work on Cosmic Raiders and supplied a DataMax UV-1 development system running TERSE. Bilbrey returned the system, and Ogdon programmed the released cartridge with [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md) and [Lisa Natting](./lisa-natting.md).
+[Action Graphics](../companies/action-graphics.md), founded by [Dave Nutting](./dave-nutting.md), [Jeff Frederiksen](./jeff-frederiksen.md) and [Bob Ogdon](./bob-ogdon.md), contracted Bilbrey for early work on Cosmic Raiders and supplied a [DataMax UV-1](../companies/datamax.md) development system running TERSE. Bilbrey returned the system, and Ogdon designed and programmed the released cartridge, with audio by [Scot Norris](./scot-norris.md) and graphics by [Julie Malan](./julie-malan.md) and [Lisa Natting](./lisa-natting.md).
 
 ## Digital Video and Apple
 
-After graduating and following the closure of DNA's game development operation, Bilbrey joined Frederiksen, David Shu and Otto at Frederiksen and Shu Laboratories. Their digital-video frame-buffer work became Video Explorer and led to the Intelligent Resources–Integrated Systems spin-off. Bilbrey subsequently worked at Intelligent Paradigm and spent twelve years at Apple, where he led the Technology Advancement Group and worked on the Mac mini, Apple TV and built-in iSight cameras.
+After graduating and following the closure of DNA's game development operation, Bilbrey joined Frederiksen, [David Shu](./david-shu.md) and Otto at [Frederiksen and Shu Laboratories](../companies/frederiksen-shu-laboratories.md). Their digital-video frame-buffer work became Video Explorer and led to the [Intelligent Resources](../companies/intelligent-resources.md)–Integrated Systems spin-off. Bilbrey subsequently worked at Intelligent Paradigm and spent twelve years at Apple, where he led the Technology Advancement Group and worked on the Mac mini, Apple TV and built-in iSight cameras.
 
 ## Games
 
@@ -47,3 +47,4 @@ After graduating and following the closure of DNA's game development operation, 
 - [Alan McNeil — TERSE and DNA development recollections (message #10728)](https://groups.io/g/ballyalley/message/10728)
 - [Brett Bilbrey — DNA version-release control (message #8485)](https://groups.io/g/ballyalley/message/8485)
 - [Joystik — Astrocade's Underground (message #10808)](https://groups.io/g/ballyalley/message/10808)
+- [Brett Bilbrey — TRS-80 development system and live cartridge RAM](https://groups.io/g/ballyalley/message/8486)

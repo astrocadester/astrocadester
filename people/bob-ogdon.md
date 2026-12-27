@@ -34,13 +34,13 @@ After his home-cartridge work, Bob Ogdon moved to DNA's coin-operated Extra Base
 
 *early 1980s*
 
-Tom Meeks recalled meeting Nutting and Ogdon's Chicago team almost every Friday while Astrocade still relied on DNA for software. Meeks brought test results and reactions from enthusiasts and public demonstrations; the developers used that feedback to revise games and remained open to outside suggestions.
+[Tom Meeks](./tom-meeks.md) recalled meeting Nutting and Ogdon's Chicago team almost every Friday while Astrocade still relied on DNA for software. Meeks brought test results and reactions from enthusiasts and public demonstrations; the developers used that feedback to revise games and remained open to outside suggestions.
 
 ## Action Graphics and Cosmic Raiders
 
 *early 1980s*
 
-[Dave Nutting](./dave-nutting.md) and [Jeff Frederiksen](./jeff-frederiksen.md) formed [Action Graphics](../companies/action-graphics.md) with Bob Ogdon, who served as president. The company contracted [Brett Bilbrey](./brett-bilbrey.md) after his two Spectre cartridges and supplied a DataMax UV-1 running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md), and [Lisa Natting](./lisa-natting.md).
+[Dave Nutting](./dave-nutting.md) and [Jeff Frederiksen](./jeff-frederiksen.md) formed [Action Graphics](../companies/action-graphics.md) with Bob Ogdon, who served as president. The company contracted [Brett Bilbrey](./brett-bilbrey.md) after his two Spectre cartridges and supplied a [DataMax UV-1](../companies/datamax.md) running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md), and [Lisa Natting](./lisa-natting.md).
 
 ## Arcade games adapted for the home
 

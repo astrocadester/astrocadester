@@ -26,7 +26,7 @@ At Milwaukee Coin Industry, [Dave Nutting](../people/dave-nutting.md) asked [Jef
 
 *1971*
 
-A contemporary Cash Box photograph identifies [Dave Nutting](../people/dave-nutting.md) with Milwaukee Coin Industry colleagues JoAn Mason and David Winter around the company's Red Baron electromechanical game.
+A contemporary Cash Box photograph identifies [Dave Nutting](../people/dave-nutting.md) with Milwaukee Coin Industry colleagues [JoAn Mason](../people/joan-mason.md) and [David Winter](../people/david-winter.md) around the company's Red Baron electromechanical game.
 
 ## Founding Dave Nutting Associates
 
