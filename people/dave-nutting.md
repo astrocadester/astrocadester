@@ -87,6 +87,7 @@ After Bally withdrew from the home-console business, Nutting and Frederiksen for
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Computer Blackjack | 1975–76 | Development |
+| Ten Pin Deluxe | 1984 | Production |
 
 **Related:** [Bill Nutting](bill-nutting.md), [Larry Leske](larry-leske.md).
 
@@ -114,3 +115,4 @@ After Bally withdrew from the home-console business, Nutting and Frederiksen for
 - [They Create Worlds — Nutting Associates history](https://videogamehistorian.wordpress.com/tag/nutting-associates/)
 - [The History of How We Play — Whenceforth Dave Nutting?](https://thehistoryofhowweplay.wordpress.com/2026/05/04/whenceforth-dave-nutting/)
 - [The Dot Eaters — Gun Fight and Nutting Associates](https://thedoteaters.com/?bitstory=bitstory-article-2%2Fgun-fight-and-nutting-associates)
+- [Ten Pin Deluxe — development credits](https://www.arcade-history.com/?id=4668&n=10-pin-deluxe&page=detail)

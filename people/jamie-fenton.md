@@ -6,6 +6,8 @@ Jamie Fenton, credited as Jay Fenton during her Bally and [Dave Nutting Associat
 
 Her BASIC work included Extended BASIC, an experimental 32-color version of Color BASIC and a utility for converting 300-baud tapes to 2000 baud.
 
+In 1982 [George Moses Co.](../companies/george-moses-co.md) published Fenton’s Life on cassette, with Nuke the Bastards on the other side. Life used fast machine-language routines to advance Conway’s cellular automaton at about one generation per second.
+
 ## University of Wisconsin–Milwaukee and early arcade games
 
 *early-to-mid 1970s*
@@ -84,6 +86,8 @@ Fenton later co-founded MacroMind and created VideoWorks, the animation program 
 | [Gorf](https://github.com/astrocadester/Gorf) | 1981 | Programming |
 | [The Adventures of Robby Roto!](https://github.com/astrocadester/RobbyRoto) | 1981 | Programming |
 | Ms. Gorf | 1982–83 | Programming |
+| Life | 1982 | Programming |
+| Nuke the Bastards | 1982 | Programming |
 | Pitstop | 1983 | C64 conversion |
 | Beamrider — AG conversions | 1983–84 | C64 conversion |
 
@@ -120,3 +124,5 @@ Fenton later co-founded MacroMind and created VideoWorks, the animation program 
 - [Bally Alley — Extra Bases, Gorf, and Wizard of Wor (message #11787)](https://groups.io/g/ballyalley/message/11787)
 - [They Create Worlds summary — Amazing Maze and Gun Fight development (message #17998)](https://groups.io/g/ballyalley/message/17998)
 - [An Interview with Bob Ogdon](https://www.atariarchive.org/an-interview-with-bob-ogdon/)
+- [October 1982 Arcadian advertisement](https://ballyalley.com/newsletters/arcadian/arcadian_vol_4/arcadian_vol_4_issue_12.pdf#page=8)
+- [Bally Alley — archived Life and Nuke tapes](https://ballyalley.com/program_downloads/2000_baud_programs/jay_fenton/jay_fenton.html)

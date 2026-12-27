@@ -203,17 +203,17 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 | Scribbling — built-in | 1978 | [Jamie Fenton](../people/jamie-fenton.md) |
 | 280 Zzzap / Dodgem | 1978 | [Jamie Fenton](../people/jamie-fenton.md) |
 | Black Jack / Poker / Acey-Deucey | 1978–79 | [Mason](../people/mason.md), [Rick Spiece](../people/rick-spiece.md) |
-| Brickyard / Clowns | 1978 | [Bob Ogdon](../people/bob-ogdon.md) |
+| Brickyard / Clowns | 1978 | [Bob Ogdon](../people/bob-ogdon.md), [Scot Norris](../people/scot-norris.md) |
 | Football | 1978 | [Bob Ogdon](../people/bob-ogdon.md), [Rick Spiece](../people/rick-spiece.md) |
 | Red Baron / Panzer Attack | 1978 | [Rick Spiece](../people/rick-spiece.md) |
 | [Sea Wolf / Missile](https://github.com/astrocadester/SeaWolf-Missile) | 1978 | [Rick Spiece](../people/rick-spiece.md) |
 | [Sea Wolf II](https://github.com/astrocadester/SeaWolfII) | 1978 | [Alan McNeil](../people/alan-mcneil.md) |
-| Speed Math / Bingo Math | 1978 | [Alan McNeil](../people/alan-mcneil.md) |
+| Speed Math / Bingo Math | 1978 | [Alan McNeil](../people/alan-mcneil.md), [Jeff McKenna](../people/jeff-mckenna.md) |
 | Tornado Baseball / Tennis / Handball / Hockey | 1978 | — |
 | Amazing Maze / Tic-Tac-Toe | 1979 | [Bill Jahnke](../people/bill-jahnke.md) |
 | Bally Pin / Astrocade Pinball | 1979 | [Bob Ogdon](../people/bob-ogdon.md), [Scot Norris](../people/scot-norris.md) |
 | Space Invaders / Astro Battle | 1979 | [Bob Ogdon](../people/bob-ogdon.md) |
-| Star Battle | 1979 | — |
+| Star Battle | 1979 | [Lou Harp](../people/lou-harp.md) |
 | [Extra Bases](https://github.com/astrocadester/ExtraBases) | 1980 | [Bob Ogdon](../people/bob-ogdon.md) |
 | [Wizard of Wor](https://github.com/astrocadester/WizardOfWor) | 1980 | [Tom McHugh](../people/tom-mchugh.md), [Bob Ogdon](../people/bob-ogdon.md) |
 | [Space Zap](https://github.com/astrocadester/SpaceZap) | 1980 | — |
@@ -222,14 +222,15 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 | [Gorf](https://github.com/astrocadester/Gorf) | 1981 | [Jamie Fenton](../people/jamie-fenton.md) |
 | Space Fortress | 1981 | [Bob Ogdon](../people/bob-ogdon.md) |
 | [The Adventures of Robby Roto!](https://github.com/astrocadester/RobbyRoto) | 1981 | [Jamie Fenton](../people/jamie-fenton.md) |
+| Grand Prix / Demolition Derby | 1981 | [Bob Ogdon](../people/bob-ogdon.md), [Rick Spiece](../people/rick-spiece.md), [Scot Norris](../people/scot-norris.md) |
 | Artillery Duel | 1982 | [John Perkins](../people/john-perkins.md) |
-| Baby Pac-Man | 1982 | — |
-| Conan the Barbarian / Quest for the Orb | 1982–85 | [Dave Armstrong](../people/dave-armstrong.md) |
-| Demons & Dragons (prototype) | 1982 | — |
+| Baby Pac-Man | 1982 | [Claude Fernandez](../people/claude-fernandez.md), [Rehman Merchant](../people/rehman-merchant.md), [Margaret Hudson](../people/margaret-hudson.md), [Pat McMahon](../people/pat-mcmahon.md) |
+| Demons & Dragons (prototype) | 1982 | [Pat Lawlor](../people/pat-lawlor.md) |
 | Ms. Gorf | 1982–83 | [Jamie Fenton](../people/jamie-fenton.md) |
 | Pirate’s Chase | 1982 | [Bill Adams](../people/bill-adams.md) |
-| [Professor Pac-Man](https://github.com/astrocadester/ProfessorPacMan) | 1983 | — |
-| Ten Pin Deluxe | 1984 | — |
+| [Professor Pac-Man](https://github.com/astrocadester/ProfessorPacMan) | 1983 | [Rick Frankel](../people/rick-frankel.md), [Mark Steven Pierce](../people/mark-steven-pierce.md), [Sue Forner](../people/sue-forner.md), [Marc Canter](../people/marc-canter.md) |
+| Pac-Man / Muncher | 1983 | [Bill Adams](../people/bill-adams.md) |
+| Ten Pin Deluxe | 1984 | [Pat Lawlor](../people/pat-lawlor.md), [Dave Nutting](../people/dave-nutting.md) |
 | 10 Pin Champ / Strikes and Spares | 1985 | — |
 
 ## Sources
@@ -286,3 +287,9 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 - [Brett Bilbrey — DNA version-release control (message #8485)](https://groups.io/g/ballyalley/message/8485)
 - [Art Institute of Chicago — Chicago New Media 1973–1992 oral histories](https://www.artic.edu/pdf/static/download-collection.publications.digital-publications-sections.show-16.pdf)
 - [An Interview with Bob Ogdon](https://www.atariarchive.org/an-interview-with-bob-ogdon/)
+- [Star Battle — credits](https://www.mobygames.com/game/71051/star-battle/)
+- [Professor Pac-Man — Joystik, September 1983](https://www.digitpress.com/library/magazines/joystik/joystik_sep83.pdf#page=12)
+- [Professor Pac-Man — development credits](https://en.wikipedia.org/wiki/Professor_Pac-Man)
+- [Ten Pin Deluxe — development credits](https://www.arcade-history.com/?id=4668&n=10-pin-deluxe&page=detail)
+- [Demons & Dragons — development credits](https://www.arcade-history.com/?id=3957&n=demons-and-dragons&page=detail)
+- [Baby Pac-Man — design team](https://pinside.com/pinball/machine/baby-pac-man)

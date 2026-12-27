@@ -2,7 +2,7 @@
 
 *Also credited as: Al McNeil.*
 
-Alan McNeil worked at [Dave Nutting Associates](../companies/dave-nutting-associates.md) from March 1977 through April 1979. He developed the original TERSE engine and worked on the Bally Professional Arcade system ROM with [Jay Fenton](./jamie-fenton.md) and [Lou Harp](./lou-harp.md), writing its interrupt and sound routines as well as DEMO, Speed Math and Gunfight. Consultant Jeff McKenna completed Bingo Math near the console's ship date. [Jamie Fenton](./jamie-fenton.md) remembered Checkmate as probably Harp's work, with possible contributions from McNeil.
+Alan McNeil worked at [Dave Nutting Associates](../companies/dave-nutting-associates.md) from March 1977 through April 1979. He developed the original TERSE engine and worked on the Bally Professional Arcade system ROM with [Jay Fenton](./jamie-fenton.md) and [Lou Harp](./lou-harp.md), writing its interrupt and sound routines as well as DEMO, Speed Math and Gunfight. Consultant [Jeff McKenna](./jeff-mckenna.md) completed Bingo Math near the console's ship date. [Jamie Fenton](./jamie-fenton.md) remembered Checkmate as probably Harp's work, with possible contributions from McNeil.
 
 ## TERSE and DNA's Z80 Development System
 

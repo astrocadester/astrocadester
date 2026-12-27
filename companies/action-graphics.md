@@ -50,16 +50,18 @@ Action Graphics adapted DNA's Wizard of Wor design for the Astrocade as The Incr
 | --- | --- | --- |
 | Cosmic Raiders | 1982–83 | [Bob Ogdon](../people/bob-ogdon.md), [Scot Norris](../people/scot-norris.md), [Julie Malan](../people/julie-malan.md), [Lisa Natting](../people/lisa-natting.md) |
 | [Solar Conqueror](https://github.com/astrocadester/solarcnq/) | 1982–83 | [Tom McHugh](../people/tom-mchugh.md), [Scot Norris](../people/scot-norris.md), [Julie Malan](../people/julie-malan.md) |
-| The Incredible Wizard / Wizard of Wor | 1982 | [Tom McHugh](../people/tom-mchugh.md), [Scot Norris](../people/scot-norris.md), [Julie Malan](../people/julie-malan.md) |
+| The Incredible Wizard / Wizard of Wor | 1982 | [Bob Ogdon](../people/bob-ogdon.md), [Tom McHugh](../people/tom-mchugh.md), [Scot Norris](../people/scot-norris.md), [Julie Malan](../people/julie-malan.md) |
+| Conan the Barbarian / Quest for the Orb | 1982–85 | [Dave Armstrong](../people/dave-armstrong.md) |
 | Pitfall! — ColecoVision conversion | 1983 | [David Crane](../people/david-crane.md) |
-| Pitstop | 1983 | [Jamie Fenton](../people/jamie-fenton.md) |
+| Pitstop | 1983 | [Jamie Fenton](../people/jamie-fenton.md), [David Thiel](../people/david-thiel.md) |
 | [Treasure Cove](https://github.com/astrocadester/treasure) | 1983 | [Brett Bilbrey](../people/brett-bilbrey.md), [Marion Nalepa](../people/marion-nalepa.md), [Michael Toth](../people/michael-toth.md) |
-| Beamrider — AG conversions | 1983–84 | [Dave Rolfe](../people/dave-rolfe.md), [Jamie Fenton](../people/jamie-fenton.md) |
+| Beamrider — AG conversions | 1983–84 | [Dave Rolfe](../people/dave-rolfe.md), [Jamie Fenton](../people/jamie-fenton.md), [David Thiel](../people/david-thiel.md) |
 | The Activision Decathlon — AG conversions | 1983–84 | [David Crane](../people/david-crane.md) |
-| Richard Scarry’s Best Electronic Word Book Ever! | 1984 | — |
-| Zenji — AG conversions | 1984 | — |
+| Artillery Duel — conversions | 1983 | [Michael Schwartz](../people/michael-schwartz.md), [Jerry Brinson](../people/jerry-brinson.md), [David Thiel](../people/david-thiel.md) |
+| Richard Scarry’s Best Electronic Word Book Ever! | 1984 | [David Thiel](../people/david-thiel.md) |
+| Zenji — AG conversions | 1984 | [Matthew Hubbard](../people/matthew-hubbard.md) (original game) |
 | Family Feud — ADAM | 1985 | [Elaine Hodgson](../people/elaine-hodgson.md), [David Thiel](../people/david-thiel.md) |
-| Jeopardy! — ADAM | 1985 | — |
+| Jeopardy! — ADAM | 1985 | [David Thiel](../people/david-thiel.md) |
 | Rock ’n Bolt | 1985 | [Carl Norgren](../people/carl-norgren.md), [John M. Jaugilas](../people/john-m-jaugilas.md), [David Thiel](../people/david-thiel.md) |
 | Winter Games — original | 1985 | [Richard Ditton](../people/richard-ditton.md), [Elaine Hodgson](../people/elaine-hodgson.md), [David Thiel](../people/david-thiel.md) |
 
@@ -76,3 +78,4 @@ Action Graphics adapted DNA's Wizard of Wor design for the Astrocade as The Incr
 - [Bally Alley — Arcade games adapted for the home (message #11121)](https://groups.io/g/ballyalley/message/11121)
 - [Bally Alley — Arcade games adapted for the home (message #11131)](https://groups.io/g/ballyalley/message/11131)
 - [The Incredible Wizard manual credits (message #690)](https://groups.io/g/ballyalley/message/690)
+- [In the Chair: David Thiel — Retro Gamer interview](https://adamarchive.org/archive/Media/Interviews/Retro%20Gamer%20-%20Coder%20David%20Thiel.pdf#page=4)

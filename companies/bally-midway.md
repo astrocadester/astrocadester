@@ -49,7 +49,10 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 | Game / Program | Year | People |
 | --- | --- | --- |
 | Fireball — home version | 1976 | [Jamie Fenton](../people/jamie-fenton.md) |
-| Baby Pac-Man | 1982 | — |
+| Letter Match / Spell ’n Score / Crosswords | 1978 | — |
+| Dogpatch | 1980 | — |
+| Baby Pac-Man | 1982 | [Claude Fernandez](../people/claude-fernandez.md), [Rehman Merchant](../people/rehman-merchant.md), [Margaret Hudson](../people/margaret-hudson.md), [Pat McMahon](../people/pat-mcmahon.md) |
+| Earth Friend / Earth, Friend, Mission | 1982 | — |
 | 10 Pin Champ / Strikes and Spares | 1985 | — |
 
 ## Sources
@@ -66,3 +69,6 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 - [1982 Robby Roto and Ms. Gorf interview footage (message #13624)](https://groups.io/g/ballyalley/message/13624)
 - [Frederiksen's 1979 clock-driver repair letter (message #11607)](https://groups.io/g/ballyalley/message/11607)
 - [Frederiksen bitmap-patent report (message #13976)](https://groups.io/g/ballyalley/message/13976)
+- [MAME Astrocade software catalog](https://sources.debian.org/src/mame/0.251%2Bdfsg.1-1/hash/astrocde.xml)
+- [Earth Friend — Museum of the Game](https://www.arcade-museum.com/Videogame/earth-friend)
+- [Baby Pac-Man — design team](https://pinside.com/pinball/machine/baby-pac-man)

@@ -71,6 +71,7 @@ When Bally withdrew from the home-console market, Ogdon became president of [Act
 | Grand Prix / Demolition Derby | 1981 | Developers |
 | Space Fortress | 1981 | Programming |
 | Cosmic Raiders | 1982–83 | Programming |
+| The Incredible Wizard / Wizard of Wor | 1982 | Programming |
 
 **Related:** [Alan McNeil](alan-mcneil.md), [Bally/Midway](../companies/bally-midway.md), [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 

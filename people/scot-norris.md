@@ -6,6 +6,7 @@ Norris contributed to the Astrocade cartridge catalog and the [Action Graphics](
 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
+| Brickyard / Clowns | 1978 | Audio |
 | Bally Pin / Astrocade Pinball | 1979 | Developers |
 | Grand Prix / Demolition Derby | 1981 | Developers |
 | Cosmic Raiders | 1982–83 | Audio |
