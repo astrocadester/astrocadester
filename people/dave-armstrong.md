@@ -4,6 +4,8 @@
 
 He and [Scot Norris](./scot-norris.md) wrote the documentation for The Incredible Wizard.
 
+Armstrong led DNA’s proposal for a three-dimensional color-vector Tron game. The project evolved into the Earth Friend prototype.
+
 ## Arcade games adapted for the home
 
 *1981–1982*
@@ -21,6 +23,7 @@ He and [Scot Norris](./scot-norris.md) wrote the documentation for The Incredibl
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Conan the Barbarian / Quest for the Orb | 1982–85 | Development |
+| Earth Friend / Earth, Friend, Mission | 1982 | Development lead |
 
 **Related:** [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
@@ -31,3 +34,4 @@ He and [Scot Norris](./scot-norris.md) wrote the documentation for The Incredibl
 - [Conan the Barbarian / Quest for the Orb — credit reference](https://vtda.org/pubs/Electronic_Fun_Computer_Games/Electronic_Fun_Computer_and_Games_Vol_01_01_1982_Nov.pdf)
 - [Bally Alley — Arcade games adapted for the home (message #11121)](https://groups.io/g/ballyalley/message/11121)
 - [Bally Alley — Arcade games adapted for the home (message #11131)](https://groups.io/g/ballyalley/message/11131)
+- [Earth Friend — DNA’s vector prototype](https://www.rotheblog.com/2008/10/arcade/nutting-associates-arcade-vector-prototype/)

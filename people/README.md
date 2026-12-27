@@ -27,6 +27,7 @@ Developers, engineers, designers, artists, audio specialists and contributors as
 | [Richard Houser](richard-houser.md) | Astrocade cataloger and RMH Enterprises publisher of the semiannual Sourcebook. |
 | [Matthew Hubbard](matthew-hubbard.md) | Activision game designer and programmer |
 | [Margaret Hudson](margaret-hudson.md) | Bally pinball artist |
+| [Howell Ivy](howell-ivy.md) | Exidy Circus designer and programmer |
 | [Bill Jahnke](bill-jahnke.md) | Astrocade cartridge programmer |
 | [John M. Jaugilas](john-m-jaugilas.md) | Commodore 64 programmer |
 | [Guy McLimore, Jr.](guy-mclimore.md) | ABC Hobbycraft co-founder and major dealer of Astrocade hardware, memory products, and third-party software. |
@@ -59,3 +60,4 @@ Developers, engineers, designers, artists, audio specialists and contributors as
 | [Brian Taylor](brian-taylor.md) | AMI silicon designer who translated Jeff Frederiksen's Bally Arcade logic design into the production custom-chip set. |
 | [David Thiel](david-thiel.md) | Interactive audio designer and musician |
 | [Michael Toth](michael-toth.md) | Spectre Systems co-founder and business manager for ICBM Attack and Treasure Cove. |
+| [Edward Valeau](edward-valeau.md) | Exidy Circus designer and programmer |

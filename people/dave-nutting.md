@@ -6,6 +6,8 @@ Dave Nutting owned [Milwaukee Coin Industry](../companies/milwaukee-coin-industr
 
 His staff included [Alan McNeil](./alan-mcneil.md), [Tony Miller](./tony-miller.md) and [Tom McHugh](./tom-mchugh.md).
 
+His early light-gun game, initially called Gorf, developed into Desert Gun in 1977.
+
 ## The Nutting brothers' coin-operated businesses
 
 *1960s–early 1970s*
@@ -87,6 +89,10 @@ After Bally withdrew from the home-console business, Nutting and Frederiksen for
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Computer Blackjack | 1975–76 | Development |
+| [Gun Fight](https://github.com/astrocadester/gunfight) | 1975 | Development |
+| [Desert Gun](https://github.com/astrocadester/desert-gun) | 1977 | Early development |
+| [Wizard of Wor](https://github.com/astrocadester/WizardOfWor) | 1980 | Concept |
+| [Gorf](https://github.com/astrocadester/Gorf) | 1981 | Concept |
 | Ten Pin Deluxe | 1984 | Production |
 
 **Related:** [Bill Nutting](bill-nutting.md), [Larry Leske](larry-leske.md).
@@ -116,3 +122,4 @@ After Bally withdrew from the home-console business, Nutting and Frederiksen for
 - [The History of How We Play — Whenceforth Dave Nutting?](https://thehistoryofhowweplay.wordpress.com/2026/05/04/whenceforth-dave-nutting/)
 - [The Dot Eaters — Gun Fight and Nutting Associates](https://thedoteaters.com/?bitstory=bitstory-article-2%2Fgun-fight-and-nutting-associates)
 - [Ten Pin Deluxe — development credits](https://www.arcade-history.com/?id=4668&n=10-pin-deluxe&page=detail)
+- [Gorf development history — Desert Gun origins](https://en.wikipedia.org/wiki/Gorf#Background_and_pre-production)

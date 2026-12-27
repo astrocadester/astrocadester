@@ -2,6 +2,8 @@
 
 Tom McHugh worked in the early processor-based game group around [Dave Nutting](./dave-nutting.md) and [Jeff Frederiksen](./jeff-frederiksen.md). Archive histories identify him with the software for Gun Fight, built on Frederiksen's 8080 bitmap platform. The Incredible Wizard manual later credited McHugh, [Scot Norris](./scot-norris.md), and [Julie Malan](./julie-malan.md) as its creators in conjunction with [Action Graphics](../companies/action-graphics.md).
 
+McHugh programmed the original Tornado Baseball. Double Play expanded its interpreter, and Extra Inning retained much of that code. Tornado Baseball was also adapted for the Bally Professional Arcade sports cartridge.
+
 ## The 8080 prototype and Gun Fight
 
 *mid-1970s*
@@ -28,9 +30,12 @@ Frederiksen replaced the dense TTL logic of contemporary video games with an Int
 | [Amazing Maze](https://github.com/astrocadester/amazing-maze) | 1976 | Development |
 | [Sea Wolf](https://github.com/astrocadester/seawolf) | 1976 | Programming |
 | Tornado Baseball / Ball Park | 1976 | Programming |
+| Double Play | 1977 | Original Tornado Baseball programming |
+| Extra Inning | 1978 | Original Tornado Baseball programming |
+| Tornado Baseball / Tennis / Handball / Hockey | 1978 | Original arcade baseball programming |
 | [Wizard of Wor](https://github.com/astrocadester/WizardOfWor) | 1980 | Development |
 | [Solar Conqueror](https://github.com/astrocadester/solarcnq/) | 1982–83 | Programming |
-| The Incredible Wizard / Wizard of Wor | 1982 | Developers |
+| The Incredible Wizard / Wizard of Wor | 1982 | Programming |
 
 **Related:** [Bally/Midway](../companies/bally-midway.md), [Dave Nutting Associates](../companies/dave-nutting-associates.md).
 
@@ -45,3 +50,4 @@ Frederiksen replaced the dense TTL logic of contemporary video games with an Int
 - [Jeff Frederiksen interview — AMI chip development (message #11180)](https://groups.io/g/ballyalley/message/11180)
 - [Jamie Fenton — Biography](https://www.fentonia.com/bio/)
 - [Electronic Games — Meet Bob Ogdon, archived in message #10791](https://groups.io/g/ballyalley/message/10791)
+- [Tom McHugh interview — Tornado Baseball](https://thehistoryofhowweplay.wordpress.com/2018/04/03/interview-tom-mchugh/)

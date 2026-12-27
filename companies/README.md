@@ -12,6 +12,8 @@ Development studios, manufacturers, publishers and related companies connected t
 | [Dave Nutting Associates](dave-nutting-associates.md) | Microprocessor game research, hardware engineering and software development |
 | [Epyx](epyx.md) | Computer game publisher and development partner |
 | [Esoterica](esoterica.md) | Independent Astrocade publisher |
+| [Exidy](exidy.md) | Original developer of Circus |
+| [Game-A-Tron](game-a-tron.md) | Original developer of Space Zap |
 | [George Moses Co.](george-moses-co.md) | Independent Astrocade software publisher |
 | [Incredible Technologies](incredible-technologies.md) | Later studio founded by former Action Graphics contractors |
 | [Milwaukee Coin Industry](milwaukee-coin-industry.md) | Coin-operated game engineering before DNA |

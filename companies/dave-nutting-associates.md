@@ -185,7 +185,7 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 | --- | --- | --- |
 | Flicker (prototype) | 1974 | [Jeff Frederiksen](../people/jeff-frederiksen.md) |
 | Computer Blackjack | 1975–76 | [Jamie Fenton](../people/jamie-fenton.md), [Dave Nutting](../people/dave-nutting.md) |
-| [Gun Fight](https://github.com/astrocadester/gunfight) | 1975 | [Tom McHugh](../people/tom-mchugh.md) |
+| [Gun Fight](https://github.com/astrocadester/gunfight) | 1975 | [Tom McHugh](../people/tom-mchugh.md), [Dave Nutting](../people/dave-nutting.md), [Jeff Frederiksen](../people/jeff-frederiksen.md) |
 | [Amazing Maze](https://github.com/astrocadester/amazing-maze) | 1976 | [Jeff Frederiksen](../people/jeff-frederiksen.md), [Tom McHugh](../people/tom-mchugh.md) |
 | Fireball — home version | 1976 | [Jamie Fenton](../people/jamie-fenton.md) |
 | [Sea Wolf](https://github.com/astrocadester/seawolf) | 1976 | [Tom McHugh](../people/tom-mchugh.md), [Jamie Fenton](../people/jamie-fenton.md) |
@@ -193,10 +193,10 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 | [280-ZZZAP](https://github.com/astrocadester/280-zzzap) | 1977 | [Jamie Fenton](../people/jamie-fenton.md) |
 | [Boot Hill](https://github.com/astrocadester/boothill) | 1977 | [Alan McNeil](../people/alan-mcneil.md) |
 | [Checkmate](https://github.com/astrocadester/checkmate) | 1977 | [Jamie Fenton](../people/jamie-fenton.md) |
-| [Desert Gun](https://github.com/astrocadester/desert-gun) | 1977 | — |
-| Double Play | 1977 | — |
-| Clowns | 1978 | — |
-| Extra Inning | 1978 | — |
+| [Desert Gun](https://github.com/astrocadester/desert-gun) | 1977 | [Dave Nutting](../people/dave-nutting.md) |
+| Double Play | 1977 | [Tom McHugh](../people/tom-mchugh.md) (original Tornado Baseball programming) |
+| Clowns | 1978 | [Edward Valeau](../people/edward-valeau.md), [Howell Ivy](../people/howell-ivy.md) (original Circus) |
+| Extra Inning | 1978 | [Tom McHugh](../people/tom-mchugh.md) (original Tornado Baseball programming) |
 | Gunfight — built-in | 1978 | [Alan McNeil](../people/alan-mcneil.md) |
 | Checkmate — built-in | 1978 | [Lou Harp](../people/lou-harp.md) |
 | Calculator — built-in | 1978 | [Jeff Frederiksen](../people/jeff-frederiksen.md) |
@@ -209,23 +209,24 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 | [Sea Wolf / Missile](https://github.com/astrocadester/SeaWolf-Missile) | 1978 | [Rick Spiece](../people/rick-spiece.md) |
 | [Sea Wolf II](https://github.com/astrocadester/SeaWolfII) | 1978 | [Alan McNeil](../people/alan-mcneil.md) |
 | Speed Math / Bingo Math | 1978 | [Alan McNeil](../people/alan-mcneil.md), [Jeff McKenna](../people/jeff-mckenna.md) |
-| Tornado Baseball / Tennis / Handball / Hockey | 1978 | — |
+| Tornado Baseball / Tennis / Handball / Hockey | 1978 | [Tom McHugh](../people/tom-mchugh.md) (original arcade baseball programming) |
 | Amazing Maze / Tic-Tac-Toe | 1979 | [Bill Jahnke](../people/bill-jahnke.md) |
 | Bally Pin / Astrocade Pinball | 1979 | [Bob Ogdon](../people/bob-ogdon.md), [Scot Norris](../people/scot-norris.md) |
 | Space Invaders / Astro Battle | 1979 | [Bob Ogdon](../people/bob-ogdon.md) |
 | Star Battle | 1979 | [Lou Harp](../people/lou-harp.md) |
 | [Extra Bases](https://github.com/astrocadester/ExtraBases) | 1980 | [Bob Ogdon](../people/bob-ogdon.md) |
-| [Wizard of Wor](https://github.com/astrocadester/WizardOfWor) | 1980 | [Tom McHugh](../people/tom-mchugh.md), [Bob Ogdon](../people/bob-ogdon.md) |
+| [Wizard of Wor](https://github.com/astrocadester/WizardOfWor) | 1980 | [Tom McHugh](../people/tom-mchugh.md), [Bob Ogdon](../people/bob-ogdon.md), [Dave Nutting](../people/dave-nutting.md) |
 | [Space Zap](https://github.com/astrocadester/SpaceZap) | 1980 | — |
 | Biorhythm | 1981 | — |
 | Galaxian / Galactic Invasion | 1981 | [Bill Adams](../people/bill-adams.md) |
-| [Gorf](https://github.com/astrocadester/Gorf) | 1981 | [Jamie Fenton](../people/jamie-fenton.md) |
+| [Gorf](https://github.com/astrocadester/Gorf) | 1981 | [Jamie Fenton](../people/jamie-fenton.md), [Dave Nutting](../people/dave-nutting.md) |
 | Space Fortress | 1981 | [Bob Ogdon](../people/bob-ogdon.md) |
 | [The Adventures of Robby Roto!](https://github.com/astrocadester/RobbyRoto) | 1981 | [Jamie Fenton](../people/jamie-fenton.md) |
 | Grand Prix / Demolition Derby | 1981 | [Bob Ogdon](../people/bob-ogdon.md), [Rick Spiece](../people/rick-spiece.md), [Scot Norris](../people/scot-norris.md) |
 | Artillery Duel | 1982 | [John Perkins](../people/john-perkins.md) |
 | Baby Pac-Man | 1982 | [Claude Fernandez](../people/claude-fernandez.md), [Rehman Merchant](../people/rehman-merchant.md), [Margaret Hudson](../people/margaret-hudson.md), [Pat McMahon](../people/pat-mcmahon.md) |
 | Demons & Dragons (prototype) | 1982 | [Pat Lawlor](../people/pat-lawlor.md) |
+| Earth Friend / Earth, Friend, Mission | 1982 | [Dave Armstrong](../people/dave-armstrong.md) |
 | Ms. Gorf | 1982–83 | [Jamie Fenton](../people/jamie-fenton.md) |
 | Pirate’s Chase | 1982 | [Bill Adams](../people/bill-adams.md) |
 | [Professor Pac-Man](https://github.com/astrocadester/ProfessorPacMan) | 1983 | [Rick Frankel](../people/rick-frankel.md), [Mark Steven Pierce](../people/mark-steven-pierce.md), [Sue Forner](../people/sue-forner.md), [Marc Canter](../people/marc-canter.md) |
@@ -293,3 +294,7 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 - [Ten Pin Deluxe — development credits](https://www.arcade-history.com/?id=4668&n=10-pin-deluxe&page=detail)
 - [Demons & Dragons — development credits](https://www.arcade-history.com/?id=3957&n=demons-and-dragons&page=detail)
 - [Baby Pac-Man — design team](https://pinside.com/pinball/machine/baby-pac-man)
+- [Earth Friend — DNA’s vector prototype](https://www.rotheblog.com/2008/10/arcade/nutting-associates-arcade-vector-prototype/)
+- [Gorf development history — Desert Gun origins](https://en.wikipedia.org/wiki/Gorf#Background_and_pre-production)
+- [Space Zap — licensing and development](https://www.arcade-history.com/game/2565/space-zap-model-902)
+- [Clowns — original Circus](https://www.arcade-history.com/game/478)

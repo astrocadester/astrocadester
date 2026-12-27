@@ -75,6 +75,7 @@ Frederiksen remained involved as the home system expanded toward a computer. At 
 | Game / Program | Year | Contribution |
 | --- | --- | --- |
 | Flicker (prototype) | 1974 | Development |
+| [Gun Fight](https://github.com/astrocadester/gunfight) | 1975 | Hardware |
 | [Amazing Maze](https://github.com/astrocadester/amazing-maze) | 1976 | Development |
 | Calculator — built-in | 1978 | Programming |
 
