@@ -1,6 +1,6 @@
 # Nola Donato
 
-Nola Donato entered computing through molecular modeling and early vector graphics, then worked with Tom DeFanti on the original PDP-11/Vector General GRASS system at the University of Illinois Chicago. DeFanti recalled that Donato generalized GRASS's ideas into GRASS3 before the Bally project. After DeFanti connected with [Jeff Frederiksen](./jeff-frederiksen.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977, Donato, [Jay Fenton](./jamie-fenton.md), and DeFanti built ZGRASS for the proposed Bally computer add-on. Donato told Kevin Bunch that the different processor and display architecture required an essentially new implementation: she was the principal author of its language layer and made it more BASIC-like at Bally's request. DeFanti's own account credits the three programmers collectively, and surviving source listings preserve work by Donato, Fenton, and DeFanti.
+Nola Donato entered computing through molecular modeling and early vector graphics, then worked with [Tom DeFanti](./tom-defanti.md) on the original PDP-11/Vector General GRASS system at the University of Illinois Chicago. DeFanti recalled that Donato generalized GRASS's ideas into GRASS3 before the Bally project. After DeFanti connected with [Jeff Frederiksen](./jeff-frederiksen.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977, Donato, [Jay Fenton](./jamie-fenton.md), and DeFanti built ZGRASS for the proposed Bally computer add-on. Donato told Kevin Bunch that the different processor and display architecture required an essentially new implementation: she was the principal author of its language layer and made it more BASIC-like at Bally's request. DeFanti's own account credits the three programmers collectively, and surviving source listings preserve work by Donato, Fenton, and DeFanti.
 
 In 1978 she co-authored “BASIC Zgrass: A Sophisticated Graphics Language for the Bally Home Library Computer.”
 
@@ -8,13 +8,13 @@ In 1978 she co-authored “BASIC Zgrass: A Sophisticated Graphics Language for t
 
 *early-to-mid 1970s*
 
-At the University of Illinois Chicago, Nola Donato moved from molecular modeling into computer graphics and worked with Tom DeFanti on the PDP-11/Vector General GRASS environment. DeFanti credited his postgraduate student with generalizing the system's concepts into GRASS3; Donato later described the practical challenge of pairing artists with programmers around the early vector system.
+At the University of Illinois Chicago, Nola Donato moved from molecular modeling into computer graphics and worked with [Tom DeFanti](./tom-defanti.md) on the PDP-11/Vector General GRASS environment. DeFanti credited his postgraduate student with generalizing the system's concepts into GRASS3; Donato later described the practical challenge of pairing artists with programmers around the early vector system.
 
 ## Bally add-on and ZGRASS
 
 *1977–1982*
 
-Nola Donato, [Jay Fenton](./jamie-fenton.md), and Tom DeFanti developed ZGRASS for the Bally computer add-on after DeFanti connected with [Jeff Frederiksen](./jeff-frederiksen.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](./tony-miller.md) supported its hardware and demonstrations.
+Nola Donato, [Jay Fenton](./jamie-fenton.md), and [Tom DeFanti](./tom-defanti.md) developed ZGRASS for the Bally computer add-on after DeFanti connected with [Jeff Frederiksen](./jeff-frederiksen.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](./tony-miller.md) supported its hardware and demonstrations.
 
 ## Future-system research at Mattel Electronics
 

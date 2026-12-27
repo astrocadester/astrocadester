@@ -2,7 +2,7 @@
 
 *Also credited as: Jeffrey Frederiksen; Jeffrey E. Frederiksen; Jeff Fredericksen.*
 
-Jeff Frederiksen learned electronics in the U.S. Air Force and later joined [Dave Nutting](./dave-nutting.md) at [Milwaukee Coin Industry](../companies/milwaukee-coin-industry.md). In a 2011 archive interview, Frederiksen described replacing an electromechanical Bally Flicker pinball machine with an Intel 4004/4040 controller housed in the “Bally Brain.” He then built an Intel 8080 bitmap-video prototype that Frederiksen and Nutting carried to Midway; it became the hardware basis for Gun Fight. Seeking to reduce the remaining TTL circuitry, Frederiksen designed the Bally Arcade custom chipset with AMI engineer [Brian Taylor](./brian-taylor.md). Although conceived for coin-operated games, he deliberately shaped the Bally Professional Arcade for home use and included an expansion connector for a keyboard and computer peripherals.
+Jeff Frederiksen learned electronics in the U.S. Air Force and later joined [Dave Nutting](./dave-nutting.md) at [Milwaukee Coin Industry](../companies/milwaukee-coin-industry.md). In a 2011 archive interview, Frederiksen described replacing an electromechanical Bally Flicker pinball machine with an Intel 4004/4040 controller housed in the “Bally Brain.” He then built an Intel 8080 bitmap-video prototype that Frederiksen and Nutting carried to Midway; it became the hardware basis for Gun Fight. Seeking to reduce the remaining TTL circuitry, Frederiksen designed the Bally Arcade custom chipset with [AMI](../companies/ami.md) engineer [Brian Taylor](./brian-taylor.md). Although conceived for coin-operated games, he deliberately shaped the Bally Professional Arcade for home use and included an expansion connector for a keyboard and computer peripherals.
 
 His Bally-assigned patents 4,296,930 and 4,301,503 cover bitmap graphics techniques later licensed to Astrocade. He continued supporting the console through hardware fixes and public demonstrations.
 
@@ -22,7 +22,7 @@ At [Milwaukee Coin Industry](../companies/milwaukee-coin-industry.md), [Dave Nut
 
 *mid-1970s*
 
-Frederiksen replaced the dense TTL logic of contemporary video games with an Intel 8080 and a bitmap display. Nutting accompanied him to Midway with the experimental prototype and pitched Gun Fight to Hank Ross and Iggy Wolverton, who approved the project. A later historical account identifies [Tom McHugh](./tom-mchugh.md) and Nutting with the game's software and describes Amazing Maze as a test program that became a commercial release.
+Frederiksen replaced the dense TTL logic of contemporary video games with an Intel 8080 and a bitmap display. Nutting accompanied him to Midway with the experimental prototype and pitched Gun Fight to [Hank Ross](./hank-ross.md) and [Iggy Wolverton](./iggy-wolverton.md), who approved the project. A later historical account identifies [Tom McHugh](./tom-mchugh.md) and Nutting with the game's software and describes Amazing Maze as a test program that became a commercial release.
 
 ## The Bally Arcade custom chipset
 
@@ -34,7 +34,7 @@ Jeff Frederiksen designed a custom chip set to replace much of the remaining TTL
 
 *1977–1982*
 
-[Nola Donato](./nola-donato.md), [Jay Fenton](./jamie-fenton.md), and Tom DeFanti developed ZGRASS for the Bally computer add-on after DeFanti connected with Jeff Frederiksen at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](./tony-miller.md) supported its hardware and demonstrations.
+[Nola Donato](./nola-donato.md), [Jay Fenton](./jamie-fenton.md), and [Tom DeFanti](./tom-defanti.md) developed ZGRASS for the Bally computer add-on after DeFanti connected with Jeff Frederiksen at [Dave Nutting Associates](../companies/dave-nutting-associates.md) in 1977. Donato described herself as the principal author of the new Z80 language implementation; DeFanti credited the three programmers collectively. Frederiksen tied the language to the Bally hardware and promoted the add-on, while [Tony Miller](./tony-miller.md) supported its hardware and demonstrations.
 
 ## Building the Bally Professional Arcade team
 
@@ -58,17 +58,17 @@ After [Brett Bilbrey](./brett-bilbrey.md)'s reverse engineering exposed an inter
 
 *early 1980s*
 
-[Dave Nutting](./dave-nutting.md) and Jeff Frederiksen formed [Action Graphics](../companies/action-graphics.md) with [Bob Ogdon](./bob-ogdon.md), who served as president. The company contracted [Brett Bilbrey](./brett-bilbrey.md) after his two Spectre cartridges and supplied a DataMax UV-1 running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md), and [Lisa Natting](./lisa-natting.md).
+[Dave Nutting](./dave-nutting.md) and Jeff Frederiksen formed [Action Graphics](../companies/action-graphics.md) with [Bob Ogdon](./bob-ogdon.md), who served as president. The company contracted [Brett Bilbrey](./brett-bilbrey.md) after his two Spectre cartridges and supplied a [DataMax UV-1](../companies/datamax.md) running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](./scot-norris.md), [Julie Malan](./julie-malan.md), and [Lisa Natting](./lisa-natting.md).
 
 ## From DNA to digital video
 
 *after the early-1980s video-game contraction*
 
-After DNA's game-development operation closed, [Brett Bilbrey](./brett-bilbrey.md) joined Jeff Frederiksen, David Shu, and former DNA colleague [Dave Otto](./dave-otto.md) at Frederiksen and Shu Laboratories. Their digital-video frame-buffer work became Video Explorer and led to the Intelligent Resources–Integrated Systems spin-off.
+After DNA's game-development operation closed, [Brett Bilbrey](./brett-bilbrey.md) joined Jeff Frederiksen, [David Shu](./david-shu.md), and former DNA colleague [Dave Otto](./dave-otto.md) at [Frederiksen and Shu Laboratories](../companies/frederiksen-shu-laboratories.md). Their digital-video frame-buffer work became Video Explorer and led to the [Intelligent Resources](../companies/intelligent-resources.md)–Integrated Systems spin-off.
 
 ## Later Career
 
-Frederiksen remained involved as the home system expanded toward a computer. At Astrovision's March 1981 sales meeting he demonstrated the revised BASIC interface, discussed the planned add-under, and presented ZGRASS with Tom DeFanti. His 1979 letter to [Bob Fabris](./bob-fabris.md) also documents a clock-driver repair for early Arcade hardware. After the video-game contraction, Frederiksen and David Shu formed Frederiksen and Shu Laboratories, where [Brett Bilbrey](./brett-bilbrey.md) worked on digital-video systems that led to Video Explorer. Frederiksen later worked in Apple's VLSI group.
+Frederiksen remained involved as the home system expanded toward a computer. At Astrovision's March 1981 sales meeting he demonstrated the revised BASIC interface, discussed the planned add-under, and presented ZGRASS with [Tom DeFanti](./tom-defanti.md). His 1979 letter to [Bob Fabris](./bob-fabris.md) also documents a clock-driver repair for early Arcade hardware. After the video-game contraction, Frederiksen and [David Shu](./david-shu.md) formed [Frederiksen and Shu Laboratories](../companies/frederiksen-shu-laboratories.md), where [Brett Bilbrey](./brett-bilbrey.md) worked on digital-video systems that led to Video Explorer. Frederiksen later worked in Apple's VLSI group.
 
 ## Games
 

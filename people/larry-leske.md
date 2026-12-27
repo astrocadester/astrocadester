@@ -2,13 +2,13 @@
 
 *Also credited as: Lawrence Leske; Lawrence A. Leske.*
 
-Lawrence A. “Larry” Leske was a University of Illinois Chicago student of computer-graphics professor Tom DeFanti when he joined the Bally Professional Arcade work at [Dave Nutting Associates](../companies/dave-nutting-associates.md). [Tony Miller](./tony-miller.md) identified Leske as the engineer initially assigned to the computer add-on and credited him with connecting DeFanti to DNA. Leske left DNA for Zilog before the add-on was productized; Miller inherited the prototype and recalled that several of Leske's planned audio features were removed during the redesign. Leske later returned to work with DeFanti, tying the add-on's hardware lineage to the ZGRASS graphics-language effort.
+Lawrence A. “Larry” Leske was a University of Illinois Chicago student of computer-graphics professor [Tom DeFanti](./tom-defanti.md) when he joined the Bally Professional Arcade work at [Dave Nutting Associates](../companies/dave-nutting-associates.md). [Tony Miller](./tony-miller.md) identified Leske as the engineer initially assigned to the computer add-on and credited him with connecting DeFanti to DNA. Leske left DNA for Zilog before the add-on was productized; Miller inherited the prototype and recalled that several of Leske's planned audio features were removed during the redesign. Leske later returned to work with DeFanti, tying the add-on's hardware lineage to the ZGRASS graphics-language effort.
 
 ## Bringing Tom DeFanti and ZGRASS to DNA
 
 *late 1970s–early 1980s*
 
-Leske studied under Tom DeFanti at UIC and introduced him to [Dave Nutting Associates](../companies/dave-nutting-associates.md). That connection brought DeFanti's graphics-language work into the Bally computer-expansion project. After leaving DNA for Zilog, Leske later returned to work with DeFanti.
+Leske studied under [Tom DeFanti](./tom-defanti.md) at UIC and introduced him to [Dave Nutting Associates](../companies/dave-nutting-associates.md). That connection brought DeFanti's graphics-language work into the Bally computer-expansion project. After leaving DNA for Zilog, Leske later returned to work with DeFanti.
 
 ## Bally Professional Arcade computer add-on
 

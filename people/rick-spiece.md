@@ -14,7 +14,9 @@ Rick Spiece began at DNA in 1977 with Seawolf/Missile, developed on wire-wrapped
 
 *late 1970s*
 
-Rick Spiece shared an office with [Alan McNeil](./alan-mcneil.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md). Spiece remembered McNeil creating the original TERSE engine and later used the language to prototype cartridge work before completing released games in Z80 assembly.
+Rick Spiece shared an office with [Alan McNeil](./alan-mcneil.md) at [Dave Nutting Associates](../companies/dave-nutting-associates.md). Spiece remembered McNeil creating the original TERSE engine, whose recursive name stood for Terse Efficient Recursive Stack Engine. DNA wrote the implementation in-house. Spiece used TERSE for experimental cartridge work and Z80 assembly for his released games.
+
+At a 1979 graphics exhibition associated with [Tom DeFanti](tom-defanti.md), Spiece demonstrated loading an image from disk to a color monitor while entering commands on a separate monochrome screen. Karen Nelson recorded the demonstration in a contemporary letter to [Bob Fabris](bob-fabris.md), providing a glimpse of the development hardware in use.
 
 ## Voltan video-pinball prototype
 
@@ -54,3 +56,4 @@ Spiece's most ambitious unreleased experiment was Voltan, a hybrid built from a 
 - [Electronic Games — Meet Bob Ogdon, archived in message #10791](https://groups.io/g/ballyalley/message/10791)
 - [Bally Alley — Brickyard/Clowns source attribution (message #11522)](https://groups.io/g/ballyalley/message/11522)
 - [Bally Alley — Bally Pin attribution (message #15564)](https://groups.io/g/ballyalley/message/15564)
+- [Karen Nelson — September 1979 letter to Bob Fabris](https://ballyalley.com/newsletters/arcadian/letters/letters.html#KarenNelsonLetterSeptember101979)

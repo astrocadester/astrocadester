@@ -30,7 +30,7 @@ The organization retained a connection to DNA personnel and development technolo
 
 *early 1980s*
 
-[Dave Nutting](../people/dave-nutting.md) and [Jeff Frederiksen](../people/jeff-frederiksen.md) formed Action Graphics with [Bob Ogdon](../people/bob-ogdon.md), who served as president. The company contracted [Brett Bilbrey](../people/brett-bilbrey.md) after his two Spectre cartridges and supplied a DataMax UV-1 running TERSE. Bilbrey returned the system when the development method proved a poor fit; the released Cosmic Raiders was completed by Ogdon, [Scot Norris](../people/scot-norris.md), [Julie Malan](../people/julie-malan.md), and [Lisa Natting](../people/lisa-natting.md).
+[Dave Nutting](../people/dave-nutting.md) and [Jeff Frederiksen](../people/jeff-frederiksen.md) formed Action Graphics with [Bob Ogdon](../people/bob-ogdon.md), who served as president. The company contracted [Brett Bilbrey](../people/brett-bilbrey.md) after his two Spectre cartridges and supplied a [DataMax UV-1](./datamax.md) running TERSE. Bilbrey returned the system and Ogdon designed and programmed the released Cosmic Raiders, with sound by [Scot Norris](../people/scot-norris.md) and graphics by [Julie Malan](../people/julie-malan.md) and [Lisa Natting](../people/lisa-natting.md).
 
 ## Arcade games adapted for the home
 

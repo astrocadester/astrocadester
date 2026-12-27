@@ -55,6 +55,8 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 | Earth Friend / Earth, Friend, Mission | 1982 | — |
 | 10 Pin Champ / Strikes and Spares | 1985 | — |
 
+Midway co-founders [Hank Ross](../people/hank-ross.md) and [Iggy Wolverton](../people/iggy-wolverton.md) approved DNA's early Gun Fight development after Nutting and Frederiksen presented the microprocessor-based prototype.
+
 ## Sources
 
 - [Jeff Frederiksen interview](https://ballyalley.com/ballyalley/interviews/Jeff_Frederiksen_Interview.txt)
@@ -72,3 +74,4 @@ Fenton developed The Adventures of Robby Roto with [Dave Nutting](../people/dave
 - [MAME Astrocade software catalog](https://sources.debian.org/src/mame/0.251%2Bdfsg.1-1/hash/astrocde.xml)
 - [Earth Friend — Museum of the Game](https://www.arcade-museum.com/Videogame/earth-friend)
 - [Baby Pac-Man — design team](https://pinside.com/pinball/machine/baby-pac-man)
+- [RePlay — Midway and Bally founders](https://www.replaymag.com/midway-bally-legends-together-in-hall-of-fame/)

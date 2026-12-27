@@ -14,7 +14,7 @@ TERSE was also demonstrated on the proposed Bally Professional Arcade computer a
 
 ## Berzerk and Frenzy
 
-After leaving DNA, McNeil joined Universal Research Laboratories, where Miller assembled the Stern team that developed Berzerk. McNeil designed and programmed the game; Coleman and Hemmer worked on hardware and printed circuits, and former DNA colleague [Bill Jahnke](./bill-jahnke.md) also joined the group. Miller recalled that the team named Evil Otto after Dave Otto. McNeil went on to create Frenzy and briefly joined Miller at Xtar to work on a 3D game.
+After leaving DNA, McNeil joined [Universal Research Laboratories](../companies/universal-research-laboratories.md), where Miller assembled the Stern team that developed Berzerk. McNeil designed and programmed the game; Coleman and Hemmer worked on hardware and printed circuits, and former DNA colleague [Bill Jahnke](./bill-jahnke.md) also joined the group. Miller recalled that the team named Evil Otto after Dave Otto. McNeil went on to create Frenzy and briefly joined Miller at Xtar to work on a 3D game.
 
 ## Games
 
