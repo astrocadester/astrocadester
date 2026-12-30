@@ -6,6 +6,8 @@ This collection explores the games of DNA and related studios through original s
 
 **Historical Reference:** [People](people/README.md) · [Companies](companies/README.md)
 
+**Technical Reference:** [DNA Design Reference](dna-design-reference.md)
+
 | Game | Development |
 | :--- | :--- |
 | **Flicker (prototype)**<br>1974 · Pinball<br>DNA Programmable Pinball | Microprocessor-controlled pinball.<br>**Company:** [DNA](companies/dave-nutting-associates.md)<br>**Development:** [Jeff Frederiksen](people/jeff-frederiksen.md) |
