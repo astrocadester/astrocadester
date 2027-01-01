@@ -4,7 +4,7 @@ DNA pioneered microprocessor-based game development, from programmable pinball a
 
 This collection explores the games of DNA and related studios through original source code, technical documentation and reverse engineering.
 
-**Historical Reference:** [People](people/README.md) · [Companies](companies/README.md)
+[People](people/README.md) · [Companies](companies/README.md) · [BA Gallery](BAG/)
 
 | Game | Development |
 | :--- | :--- |

@@ -1,0 +1,234 @@
+; THE PITS, by Rex Goulding
+; ARCADIAN 3, no. 10 (Aug. 12, 1981): 108. 
+;
+; File Location:
+;
+; H:\Astrocade\_To_Finish\Software (Type-In)\Pits, The\
+;   The Pits (1980)(Rex Goulding)(300-Baud)(Listing)(With Comments).txt
+; 
+; The BASIC listing ("printout") was created using prg2txt.  All BASIC
+; keywords and special characters in the listing use the prg2txt format.  
+;
+; This commented file had all comments proceeded by a semicolon (";").
+; "The Pits - Commented" by Adam Trionfo.
+; September 19, 2016
+;
+
+; Lines 1 -4 are comments
+; -----------------------
+
+   1 .
+   2 .
+   3 .THE PITS
+   4 .BY REX GOULDING    
+
+; Line 5 sets  &(9) = 167 - HORCB (HORizontal Color Boundary) = $A7 = 10100111B
+;                           Bits 6 and 7 (binary 10) map the border color
+;             &(11) = 249 - COLBX (COLor BloCK multi-port) = $0B
+;              &(1) = 249 - COL1R (COLor 1 Right) = $F9
+;                FC = 249 - Foreground Color = $F9 (Blue)
+;                BC = 119 - Background Color = $77 (Yellow) 
+
+   5 &(9)=167;&(11)=249;&(1)=249;FC=249;BC=119
+   
+; Lines 10-19 - Clear screen and print title screen   
+
+ 10 clear 
+ 17 print 
+ 18 print "    THE PITS!"
+ 19 print 
+
+; Lines 20-100 - Ask the player's name.  Use the @() array to store name.
+; 
+;    20 - Ask user name
+;    30 - Initialize N to 0.  N holds how many letters in player's name
+;    40 - FOR/NEXT loop - Accept up to 10 characters
+;    50 -                 Place Keypress into B
+;    60 -                 Does B = GO?  If so, leave FOR/NEXT loop
+;    70 -                 Display B on TV screen
+;    80 -                 Increment N + 1.
+;    90 -                 Place keypress into @() array
+;   100 -                 Loop 10 times                                                                            
+
+ 20 print "ENTER NAME, THEN PRESS GO"
+ 30 N=0
+ 40 for A=1to 10
+ 50 B=KP
+ 60 if B=13goto 110
+ 70 TV=B
+ 80 N=N+1
+ 90 @(A)=B
+100 next A
+ 
+; Lines 110-150 - Clear screen.  Print "THANK YOU, <Player's name>"
+; 
+;   110 -                 Clear screen
+;   115 -                 Insert blank line
+;   120 -                 Print "THANK YOU"
+;   130 - FOR/NEXT loop   Print player's name from @() array  
+;   140 -                 Display element A from @() array                   
+;   150 -                 Loop until full player's name printed 
+
+110 clear 
+115 print 
+120 print "THANK YOU ",
+130 for A=1to N
+140 TV=@(A)
+150 next A
+ 
+; Lines 160-170 - Wait a short time, then clear the screen 
+ 
+160 for A=1to 152
+165 next A
+170 clear 
+
+; Initialize Player's position and Number of Moves
+;
+;   200 -                 Set initial position of player's square
+;   210 -                 Initialize C (Number of Moves) to zero
+;   
+ 
+200 X=-76;Y=26
+210 C=0
+ 
+; Draw 100 random-sized BOXes on the screen.  Note: X,Y range is the center
+; of the BOX.  
+;
+;   220 - FOR/NEXT loop   Setup loop for 100 times
+;   230 -                 Draw a BOX - X-Range = -70 to 74  
+;                                    - Y-Range = -36 to 40     
+;                                    - 7x7 pixels in FC (Blue)
+;   240 -                 Loop back 100 times 
+ 
+220 for A=1to 100
+230 box 75-rnd (145),41-rnd (77),7,7,1
+240 next A
+ 
+; Print "BEGIN" message
+ 
+243 print "BEGIN"
+ 
+; Draw Player - The player is a 1 pixel square.  The drawing method is "reverse"
+  
+244 box X,Y,1,1,3
+ 
+; Draw "Home Base" (Player's Goal) - This is the medium-size box in the
+; lower-right corner of the screen.
+ 
+246 box 72,-42,3,3,3
+ 
+; Line 40 - Place cursor on the lower-left side of the screen.
+;           CX=-77 is the first X cursor position on the left side.
+;           CY=-40 is the lowest Y position.     
+ 
+247 CX=-77;CY=-40
+ 
+; Check for input on hand contoller #1
+;   250 -                Check for JX (Right) Movement
+;   255 -                Check for JY (forward (up)) Movement
+;   260 -                GOTO loop for user input
+  
+250 if JX(1)goto 270
+255 if JY(1)goto 270
+260 goto 250
+ 
+;  
+ 
+; Scroll screen one line
+ 
+270 print 
+
+; Draw "Home Base" (Player's Goal) - This is the medium-size box in the
+; lower-right corner of the screen.
+
+275 box 72,-34,3,3,3
+
+280 box 72,-42,3,3,3
+290 Y=Y+8
+
+; Draw a 1-pixel-wide line near the right-edge of the screen.
+
+295 box 76,0,1,80,1
+
+
+
+300 for A=1to 10
+310 box 75-rnd (145),-27-rnd (8),7,7,1
+320 box X,Y,1,1,3
+330 X=X+JX(1)mul 2;Y=Y+JY(1)mul 2
+340 box X,Y,1,1,3
+350 if PX(X,Y)=0goto 410
+360 MU="1"
+370 next A
+
+;   380 -                 Increase C (Number of Moves) + 1
+
+380 C=C+1
+
+400 goto 270
+
+;   410 -                 Has the player reached "home?"
+;                         If so, then branch to "YOU WIN" Routine 
+
+410 if X=72if Y=-42goto 560
+
+420 for A=1to 10
+430 &(23)=255;&(21)=255
+440 BC=40
+450 next A
+460 for A=1to 30
+470 BC=55
+480 next A
+490 &(23)=0;&(21)=0
+500 BC=119
+510 print "YOU BLEW IT ",
+520 for A=1to N
+530 TV=@(A)
+540 next A
+550 goto 620
+
+;   560 -                 The player has reached "Home"
+;                         Display "YOU WON" 
+
+560 print "YOU WON ",
+
+;   570-590 -             Display player's name
+
+570 for A=1to N
+580 TV=@(A)
+590 next A
+
+;   600                   Display C (Number of Moves) 
+
+600 print C," MOVES"
+
+;   610                   Did player complete game in less than 16 moves?
+;                         Is so, then print congratulatory message
+
+610 if C<16print "GOOD WORK !!!"
+
+;   620-660                   Ask the player if they want to play again.
+;                             If so, then player should pull trigger
+;                             Loop for awhile to see if trigger is pulled                               
+;                             If trigger pulled then loop to VERY beginning
+;                             of program to ask player's name.
+
+620 print 
+630 print "PLAY AGAIN? (PULL TRIGGER)"
+640 for A=1to 150
+650 if TR(1)goto 110
+660 next A
+
+;   670                       Does another person want to play?
+;                             Loop for awhile to see if trigger is pulled
+;                             If trigger pulled then loop to VERY beginning
+;                             of program to ask player's name.
+
+670 print "NEW PLAYER? (PULL TRIGGER)"
+680 for A=1to 150
+690 if TR(1)clear ;goto 17
+700 next A
+
+;   710 - The Program ENDs.  Print Game Over message.
+
+710 print "SO LONG for NOW

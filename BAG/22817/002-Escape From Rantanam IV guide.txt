@@ -1,0 +1,85 @@
+Escape From Rantanam IV is the fourth and final game in the Gibeleous series. Unlike other games, you are not able to rest to recover strength (health). Instead, when you defeat a monster, you can enter Y to loot a power cell from a robot and recover that way. I found that simply going straight for the exit didn't level me up enough to fight the enemy at the end, so I created a path to defeat even more monsters. Also, room 24 is programmed as an automatic exit which ends the game. So, the extra level loading instructions will be different and you don't have to halt the program.
+
+Start in room 34
+S->46
+W->45
+W->44
+W->43
+W->42
+W->41
+N->29
+W->28
+W->27
+W->26
+N->14
+W->13
+At this point, I was at strength 44, experience 12. The most direct route to the exit would continue south to room 25, but as I had trouble defeating the monster in room 37, I chose to detour to level up further.
+N->1
+E->2
+E->3
+E->4
+E->5
+E->6
+E->7
+S->19
+E->20
+N->8
+E->9 [strength 49, experience 15]
+W->8
+S->20
+W->19
+N->7
+W->6
+W->5
+W->4
+W->3
+W->2
+W->1
+S->13
+S->25
+S->37
+To level up even further, detour here instead of going directly to 36.
+E->38
+E->39
+W->38
+W->37 [the strongest monster is in this room]
+W->36 
+N->24
+The exit is Room 24
+
+It says, "The Escape Hatch At Last", ending the game, but there's more level data to load, with a different maze and even stronger monsters. There's really no way to say what room you're supposed to start in. Using R=R-24 is the instruction for The Crown Of Zeus, and at least works for the previous games, but this is invalid for this level. R is the room number times 4, so we end with R= 24*4 = 96. 96 - 24 = 72. 72 / 4 = room 18. But room 18 has no exits, so you would be immediately trapped. From the maze data, I have chosen room 27 as a logical starting point. The most direct way to get there is:
+
+R=108;:INPUT @(0),192
+
+AstroBASIC prints out "WHAT?", but you can just ignore this. It happens on the other programs as well.
+
+Start in room 27
+E->28
+E->29
+S->41
+E->42
+E->43
+E->44
+E->45
+E->47
+N->35
+N->23
+N->11
+W->10
+W->9
+W->8
+W->7
+W->6
+W->5
+W->4
+W->3
+W->2
+W->1
+S->13
+S->25
+S->37
+E->38
+W->37
+W->36 [the strongest monster is in this room]
+N->24
+Again, room 24 is hardcoded as the exit.

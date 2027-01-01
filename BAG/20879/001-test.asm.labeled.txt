@@ -1,0 +1,79 @@
+; Disassembly of the file "D:\Astrocade_02\_Programming_(Test_Area)\Tools\DZ80\dZ80\Test_Ken_Lill\test.bin"
+; 
+; CPU Type: Z80
+; 
+; Created with dZ80 2.0
+;    using script "D:\Astrocade_02\_Programming_(Test_Area)\Tools\DZ80\dZ80\Bally_HVG_LUA_script\BallyHVG.LUA"
+; 
+; on Wednesday, 03 of January 2024 at 08:27 PM
+; 
+        JP      L2003
+l2003:  XOR     A
+        OUT     ($0AH),A
+        LD      SP,$4FCEH
+        SYSTEM  INTPC                   ;  UPI INTerPret with Context create
+        ;
+        DO      FILL                    ;  UPI FILL memory with data
+        DW      $4000                   ;  ... Memory Address = 16384
+        DW      $0F00                   ;  ... Byte Count = 3840
+        DB      $00H                    ;  ... Data = 0
+        ;
+        DO      FILL                    ;  UPI FILL memory with data
+        DW      $6000                   ;  ... Memory Address = 24576
+        DW      $2000                   ;  ... Byte Count = 8192
+        DB      $00H                    ;  ... Data = 0
+        ;
+        DO      MOVE                    ;  UPI MOVE block transfer
+        DW      $6000                   ;  ... Destination Address = 24576
+        DW      $0E00                   ;  ... Byte Count = 3584
+        DW      $2200                   ;  ... Source Address = 8704
+        ;
+        DO      MOVE                    ;  UPI MOVE block transfer
+        DW      $7000                   ;  ... Destination Address = 28672
+        DW      $1000                   ;  ... Byte Count = 4096
+        DW      $3000                   ;  ... Source Address = 12288
+        ;
+        DO      STRDIS                  ;  UPI STRing DISplay
+        DB      $00H                    ;  ... X = 0
+        DB      $10H                    ;  ... Y = 16
+        DB      $14H                    ;  ... Options = 20
+        DW      $20A0                   ;  ... String Address = 8352
+        ;
+        DO      STRDIS                  ;  UPI STRing DISplay
+        DB      $00H                    ;  ... X = 0
+        DB      $36H                    ;  ... Y = 54
+        DB      $63H                    ;  ... Options = 99
+        DW      $20C0                   ;  ... String Address = 8384
+        ;
+        DONT    XINTC                   ;  UPI eXit INTerpreter with Context
+        ;
+        LD      HL,$6000H
+        LD      ($5FFCH),HL
+        LD      HL,$6C2EH
+        LD      ($6FFEH),HL
+        LD      SP,$6FF0H
+        LD      A,$CAH
+        OUT     ($0AH),A
+        SYSSUK  MOVE                    ;  UPI MOVE block transfer
+        DW      $9000                   ;  ... Destination Address = 36864
+        DW      $5045                   ;  ... Byte Count = 20549
+        DW      $C320                   ;  ... Source Address = 49952
+        ;
+        NOP     
+        SUB     B
+        NOP     
+        LD      HL,$2C0EH
+        LD      DE,$20AEH
+        LD      B,$12H
+l2058:  LD      C,(HL)
+        LD      A,(DE)
+        CP      C
+        JR      NZ,L2058
+        DEC     B
+        JR      Z,L2065
+        INC     HL
+        LD      (DE),A
+        JR      L2058
+        CALL    L2164
+        JP      L243E
+        NOP     
