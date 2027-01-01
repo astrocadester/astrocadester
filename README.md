@@ -4,7 +4,7 @@ DNA pioneered microprocessor-based game development, from programmable pinball a
 
 This collection explores the games of DNA and related studios through original source code, technical documentation and reverse engineering.
 
-[People](people/README.md) · [Companies](companies/README.md) · [BA Gallery](astrocadester.github.io/astrocadester/BAG)
+[People](people/README.md) · [Companies](companies/README.md) · [BA Gallery](https://astrocadester.github.io/astrocadester/BAG)
 
 | Game | Development |
 | :--- | :--- |
