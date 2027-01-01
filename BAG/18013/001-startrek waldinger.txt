@@ -1,0 +1,102 @@
+5 S=0;F=0; E=300; &(19)=20;&(20)=10
+10 clear ; NT=3;BC=16;FC=7
+15 for A=21 to 40; @(A)=50;next A
+25 A=0
+30 clear ; gosub 100
+35 CY=10;print ;print #3,A, "KLINGONS"
+36 K=A
+37 for A=1 to 800; next A
+38 clear
+40 print "QUAD", #3, Q, " SEC", #3,T
+50 gosub 140
+60 clear ; BC=16; FC=7
+65 if K<1 goto 700
+70 goto 40
+100 for I= 1 to 20
+105 P=rnd (2)-1
+106 if P=1 P=rnd (3)
+108 A=A+P
+110 @(I)=P
+120 next I
+130 Q=rnd (20);T=rnd (5) ;return
+140 input "COMMAND:"C
+150 if C=1 goto 260
+160 if C=2 goto 330
+170 if C=3 goto 580
+175 if C=5 goto 620
+185 clear ;CY=0; print "COMPUTER ACTIVE"
+190 if @(Q)#0 clear ; goto 205
+197 print "SENSORS:NEGATIVE"
+198 for A=1 to 700; next A
+200 return
+205 BC=99;FC=0;CX=-20;print "RED ALERT"
+220 for A=1 to 800;next A
+225 NT=3
+230 clear
+240 CY=20;print ;Z=@(Q) ;print #3,Z, " KLINGONS IN THIS QUADRANT"
+245 if S<10 print "SHIELDS TOO LOW"
+247 V=rnd (10) ;print "TRAJ. IS ",#1,V
+248 for A=1to 900; next A
+250 return
+260 clear ;CY=10;input "TO WHICH QUADRANT?"C
+270 W=ABS(Q-C)
+280 if W>6W=6
+305 E=E-rnd (5)mul W
+320 return
+330 if @(Q)=0return
+331 clear ; input "TRAJ."X
+335 F=1
+340 if X=V goto 360
+350 F=0
+360 clear ; print "PHASERS FIRED"
+370 clear
+375 E=E-5+rnd (10)
+380 BC=0;FC=7
+385 for A = 1 to 45; box rnd (160)-80,rnd (87)-44,1,1,1;next A
+390 X=rnd (30)-60;Y=rnd (60)-30;A=10;gosub 395; goto 410
+395 box X,Y,8,8,3;box X-A,Y,12,4,3;line X-A,Y,4;line X-A,Y+6,1
+400 line X-A,Y,4;line X-A,Y-6,1
+405 box (X-A)-Adiv 5+1,Y+6,8,3,1;box (X-A)-Adiv 5+1,Y-6,8,3,1
+407 return
+410 U=X
+415 X=ABS(X) ;A=-10;gosub 395
+420 FC=126
+430 if F=0 line -X,Y-rnd (15),1;for A=1 to 200;&(21)=15;next A;&(21)=0; goto 450
+440 line -X,Y,1;for A=1 to 200;&(21)=15;next A;&(21)=0
+441 @(Q+20)=@(Q+20)-3mul rnd (12);if @(Q+20)>0 goto 450
+445 &(23)=255;&(21)=255;for A=1 to 800; next A
+447 print "KLINGON DESTROYED";K=K-1
+448 @(Q)=@(Q)-1;print #2,K," LEFT"
+449 V=0;@(Q+20)=50;&(21)=0;goto 248
+450 J=rnd (10)
+460 if J =1 goto 500
+470 J=Jmul rnd (2)
+480 S=S-J
+493 line U,Y,4;line X,Y,1
+495 &(21)=15
+497 for A= 1 to 700; next A
+498 &(21)=0; goto 510
+500 line U,Y,4;line X,Y+rnd (15),1;print "MISS"; goto 220
+510 print "HIT"
+520 for A=1 to 700; next A
+525 if S<1 print "DESTROYED"; goto 700
+530 print "DAMAGE:",#1,S
+531 print #10,@(Q+20)
+534 for A=1 to 900;next A
+535 return
+580 input "SHIELDS?"S
+590 if S>E goto 580
+610 return
+620 clear ;print "LR SCAN"
+621 M=3
+623 if Q-M<1 goto 660
+624 if Q-M>20 goto 660
+625 print Q-M,#1,":",#1
+630 if @(Q-M)=0 print "0",; goto 660
+635 if @(Q-M)>9 print #1,@(Q-M),; goto 660
+640 print #1,@(Q-M)
+660 print
+670 M=M-1
+675 if M<-3 goto 248
+680 goto 623
+700 clear

@@ -1,0 +1,94 @@
+<BALLY format=2 loadCount=1 fileLength=7141>                      
+	<LOAD format=2 loadNumber=1 headerLength=3.008617 footerLength=1.002585 checkSum=0xea>
+		<DATA length=3729>
+			<BASIC>
+				<LINE number=  10>for A=0to 9;@(A)=0;next A</LINE>
+				<LINE number=  20>clear ;H=rnd (50)-44;A=-80;T=rnd (9);line A,H,4;I=H</LINE>
+				<LINE number=  30>A=A+rnd (10);H=H+rnd (9)-T;if H<-44H=-44;T=4</LINE>
+				<LINE number=  40>if H>-10T=6</LINE>
+				<LINE number=  50>T=T+(T>5)|*|2-rnd (3)+1;if A>78A=79</LINE>
+				<LINE number=  60>line A,H,1;if A#79goto 30</LINE>
+				<LINE number=  70>H=I;W=rnd (51)-26</LINE>
+				<LINE number=  80>for A=-80to 79;line A,-44,4;if PX(A,H)goto 120</LINE>
+				<LINE number=  90>for Y=1to 60;if PX(A,H+Y)H=H+Y;goto 120</LINE>
+				<LINE number= 100>if (PX(A,H-Y)=0)+(H-Y<-44)next Y</LINE>
+				<LINE number= 110>H=H-Y</LINE>
+				<LINE number= 120>line A,H,1;next A;S=rnd (2)|*|2-3;G=rnd (3)+2</LINE>
+				<LINE number= 130>for P=0to 5step 5;X=rnd (31)-75+(P=5)|*|120;for H=-44to 20;if PX(X,H)next H</LINE>
+				<LINE number= 140>Y=H+rnd (5)-3;if Y<-40Y=-40</LINE>
+				<LINE number= 150>box X+(P=0)|*|4-2,Y+4,11,15,2;box X,Y,5,5,1;box X+(P=0)|*|2-1,Y-3,3,1,1</LINE>
+				<LINE number= 160>line X,Y,4;line X+(P=0)|*|12-6,Y,1;@(P+1)=X;@(P+2)=Y;next P</LINE>
+				<LINE number= 170>P=(S=1)|*|5;C=P|divided_by|5+1</LINE>
+				<LINE number= 180>for N=1to 11;box @(P+1),@(P+2)+1,3,1,3;next N;NT=1</LINE>
+				<LINE number= 190>W=W+rnd (9)-5;CX=-9;CY=40;print "WIND";CX=-9;if W TV=95+(W>0)|*|2</LINE>
+				<LINE number= 200>print #3,ABS(W)</LINE>
+				<LINE number= 210>CX=S|*|51-22;CY=40;A=@(P+4);print "ANGLE",#3,A</LINE>
+				<LINE number= 220>CX=S|*|51-22;B=@(P+3);print "BAGS ",#1,B|divided_by|10,".",RM</LINE>
+				<LINE number= 230>if TR(C)goto 350</LINE>
+				<LINE number= 240>K=(KN(C)+128)|*|S+(S#1)|*|255;if ABS(K-E)<10goto 300</LINE>
+				<LINE number= 250>E=K;A=K|divided_by|15|*|5;@(P+4)=A;CY=40;CX=S|*|51+8;print #3,A</LINE>
+				<LINE number= 260>gosub 280;X=@(P+1);Y=@(P+2);line X-3|*|S,Y,4;box X-5|*|S,Y+4,5,9,2</LINE>
+				<LINE number= 270>K=K|divided_by|100;J=RM;line X-(3+K|divided_by|25)|*|S,Y+J|divided_by|25,1;goto 300</LINE>
+				<LINE number= 280>gosub 500+A|*|2|*|(A<45)+(90-A)|*|2|*|(A>40);if A>45K=K|divided_by|100+RM|*|100</LINE>
+				<LINE number= 290>return </LINE>
+				<LINE number= 300>if JX(C)=0if JY(C)=0goto 230</LINE>
+				<LINE number= 310>B=B+JX(C)|*|10+JY(C);if B<0B=0</LINE>
+				<LINE number= 320>if B>99B=99</LINE>
+				<LINE number= 330>@(P+3)=B;CX=S|*|51+8;CY=32</LINE>
+				<LINE number= 340>print #1,B|divided_by|10,".",RM;goto 230</LINE>
+				<LINE number= 350>box 0,36,159,16,2;box @(P+1),@(P+2)+1,3,1,1</LINE>
+				<LINE number= 360>gosub 280;X=K|divided_by|100;Y=RM;R=9</LINE>
+				<LINE number= 370>X=-(X|*|B|divided_by|100)|*|S+W|divided_by|2;Y=Y|*|B|divided_by|100</LINE>
+				<LINE number= 380>I=(@(P+1)-3|*|S)|*|10;J=@(P+2)|*|10;NT=-1;for N=15to 1step -1;&(21)=32;&(23)=N|*|16;next N</LINE>
+				<LINE number= 390>U=I|divided_by|10;V=J|divided_by|10;box U,V,1,1,3</LINE>
+				<LINE number= 400>K=U;L=V;Y=Y-G;I=I+X;J=J+Y;U=I|divided_by|10;V=J|divided_by|10;box K,L,1,1,3;box U,V,1,1,3;if ABS(U)>79box U,V,1,1,2;U=99;goto 430</LINE>
+				<LINE number= 410>if V<-40V=-40;goto 430</LINE>
+				<LINE number= 420>if (PX(U,V))+(V>20)goto 400</LINE>
+				<LINE number= 430>line U,V,4;for N=240to 0step -16;&(23)=N;BC=rnd (3)|*|13+86</LINE>
+				<LINE number= 440>line U+rnd (R)-R|divided_by|2-1,V+rnd (R)-R|divided_by|2,2;next N</LINE>
+				<LINE number= 450>BC=7;T=0;E=(S#1)|*|5;U=@(E+1);V=@(E+2);for X=U-2to U+2;for Y=V-2to V+2;if PX(X,Y)T=T+1</LINE>
+				<LINE number= 460>if T>13S=-S;goto 170</LINE>
+				<LINE number= 470>next Y;next X;if R=9R=19;goto 430</LINE>
+				<LINE number= 480>@(P)=@(P)+1;print #5,@(0),"    DESTROYED",@(5)</LINE>
+				<LINE number= 490>for N=0to 3000;next N;goto 20</LINE>
+				<LINE number= 500>K=9900;return </LINE>
+				<LINE number= 510>K=9908;return </LINE>
+				<LINE number= 520>K=9817;return </LINE>
+				<LINE number= 530>K=9625;return </LINE>
+				<LINE number= 540>K=9334;return </LINE>
+				<LINE number= 550>K=9042;return </LINE>
+				<LINE number= 560>K=8650;return </LINE>
+				<LINE number= 570>K=8157;return </LINE>
+				<LINE number= 580>K=7664;return </LINE>
+				<LINE number= 590>K=7070;return </LINE>
+			</BASIC>
+			<HEX address=06f7>01 00 d0 ff f2 ff 63 00 50 00 00 00 30 00 d8 ff <CHAR>......c.P...0...</CHAR></HEX>
+			<HEX address=0707>00 00 00 00 00 00 00 00 00 a6 f5 82 02 00 0a 00 <CHAR>................</CHAR></HEX>
+			<HEX address=0717>0a f5 dd 0a fd fd 00 23 00 00 00 22 ff 0a 20 f5 <CHAR>.......#...".. .</CHAR></HEX>
+			<HEX address=0727>22 22 02 00 0a 00 ff 77 f5 00 8a 00 00 00 00 00 <CHAR>"".....w........</CHAR></HEX>
+			<HEX address=0737>00 00 00 00 00 02 00 00 00 5f 01 0b 2c 00 02 00 <CHAR>........._..,...</CHAR></HEX>
+			<HEX address=0747>60 42 01 f5 5e 2e 40 5e ae 08 5a c5 e8 00 00 00 <CHAR>`B..^.@^..Z.....</CHAR></HEX>
+			<HEX address=0757>00 00 00 00 00 00 04 48 c0 0c 40 08 c4 08 0c c4 <CHAR>.......H..@.....</CHAR></HEX>
+			<HEX address=0767>40 00 00 00 00 00 00 00 00 00 04 48 c0 0c 40 08 <CHAR>@..........H..@.</CHAR></HEX>
+			<HEX address=0777>c1 20 0c c4 40 00 00 00 00 00 00 00 00 00 05 fd <CHAR>. ..@...........</CHAR></HEX>
+			<HEX address=0787>40 0c 40 4a aa 80 0c c5 c0 00 00 00 00 00 00 00 <CHAR>@.@J............</CHAR></HEX>
+			<HEX address=0797>00 00 04 4c 40 0c 40 08 88 80 0c c4 40 00 00 00 <CHAR>...L@.@.....@...</CHAR></HEX>
+			<HEX address=07a7>00 00 00 00 00 00 04 49 40 0c 40 08 82 80 0c c4 <CHAR>.......I@.@.....</CHAR></HEX>
+			<HEX address=07b7>40 00 00 00 00 00 00 00 00 00 04 48 c0 2f fd de <CHAR>@..........H./..</CHAR></HEX>
+			<HEX address=07c7>c0 80 5a 2f fd 80 00 00 00 00 00 00 00 00 00 00 <CHAR>..Z/............</CHAR></HEX>
+			<HEX address=07e9>05 e0 80 45 e8 8c 05 f5 da c1 e0 d2 00 00 00 00 <CHAR>...E............</CHAR></HEX>
+			<HEX address=07f9>00 00 00 00 04 48 80 44 48 8e 04 48 0c 82 d0 8c <CHAR>.....H.DH..H....</CHAR></HEX>
+			<HEX address=0809>00 00 00 00 00 00 00 00 04 19 00 44 48 cc 04 48 <CHAR>...........DH..H</CHAR></HEX>
+			<HEX address=0819>0c 88 c4 88 00 00 00 00 00 00 00 00 05 a4 00 44 <CHAR>...............D</CHAR></HEX>
+			<HEX address=0829>5d 9c 05 f4 5a a0 c1 d2 00 00 00 00 00 00 00 00 <CHAR>]...Z...........</CHAR></HEX>
+			<HEX address=0839>04 0c 00 44 48 8c 04 40 48 88 c0 84 00 00 00 00 <CHAR>...DH..@H.......</CHAR></HEX>
+			<HEX address=0849>00 00 00 00 04 0c 00 c4 48 8c 04 40 18 82 c0 8c <CHAR>........H..@....</CHAR></HEX>
+			<HEX address=0859>00 00 00 00 00 00 00 00 05 a4 00 2f e8 8c 04 55 <CHAR>.........../...U</CHAR></HEX>
+			<HEX address=0869>8c c1 e0 d2 00 00 00 00 00 00 00 00 00 00 00 00 <CHAR>................</CHAR></HEX>
+			<HEX address=0e59>f9 f5 22 00 00 00 00 00 dd f7 22 d5 fd 00 ad 00 <CHAR>..".......".....</CHAR></HEX>
+			<HEX address=0e69>00 00 02 ff 08 20 dd 02 22 02 00 02 00 ff f7 dd <CHAR>..... ..".......</CHAR></HEX>
+			<HEX address=0e79>00 02 00 00 00 00 00 00 00 00 00 00 00 02 00 00 <CHAR>................</CHAR></HEX>
+			<HEX address=0e89>de 00 58 2a 00 00 00 70 55                      <CHAR>..X*...pU</CHAR></HEX>
+		</DATA>
+	</LOAD>
+</BALLY>

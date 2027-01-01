@@ -1,0 +1,101 @@
+The Tower Of Machor is the third game in the Gibeleous series. It has the largest map in the series, with eight floors in four loads. Unlike the other games in the series, all enemies except for the boss have randomized spawns and strength. It may be useful to grind for experience, but you may also need to run from enemies that hit particularly hard. While the final boss has its data set to 99 strength, in actuality its strength is also randomized because line 30 has been changed.
+
+Other games:
+T=T+Q;Z=RM|divided_by|100;A=RM;B=@(R+2)|divided_by|1000;C=RM|divided_by|10;F=RM|*|10
+Tower Of Machor:
+T=T+Q;A=RM|divided_by|100;A=RM;B=@(R+2)|divided_by|1000;C=RM|divided_by|10;F=RM|*|10
+
+Z is used to load the enemy strength. While this looks odd (setting A then immediately setting it again), it was presumably intended as a quick way to randomize the boss strength, which actually died in a single hit when I finished the game.
+
+As with the other games, the actions are 1 to fight, 2 to leave the room, and 3 to rest. If you select to leave the room, enter a letter for the direction to go (NESWUD).
+
+Load the program with :INPUT; RUN. At any point, you can HALT the program and use :PRINT to save your progress.
+
+Here is the path through the maze.
+
+Level 1-2: 
+Start in room 3.
+S->15
+S->27
+S->39
+W->38
+W->37
+N->25
+W->24
+U->18
+This is the exit. Load level 3-4 data.
+
+Level 3-4:
+Start in room 12.
+S->24
+S->36
+E->37
+E->38
+E->39
+E->40
+N->28
+U->22
+N->10
+W->9
+W->8
+W->7
+W->6
+S->18
+This is the exit. Load level 5-6 data.
+
+Level 5-6:
+Start in room 12.
+E->13
+E->14
+S->26
+S->38
+E->39
+E->40
+N->28
+E->29
+N->17
+U->11
+W->10
+W->9
+S->21
+S->33
+W->32
+W->31
+S->43
+W->42
+N->30
+N->18
+E->19
+E->20
+N->8
+This is the exit. Load level 7-8 data.
+
+Level 7-8:
+Start in room 2.
+S->14
+E->15
+N->3
+E->4
+E->5
+S->17
+W->16
+S->28
+U->22
+N->10
+W->9
+W->8
+W->7
+W->6
+S->18
+E->19
+S->31
+W->30
+S->42
+E->43
+E->44
+N->32
+E->33
+S->45
+E->46
+E->47
+The boss is in room 47. Defeat it to get a prompt to destroy the computer. Enter Y and you win.

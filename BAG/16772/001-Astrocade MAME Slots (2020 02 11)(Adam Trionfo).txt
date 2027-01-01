@@ -1,0 +1,42 @@
+Astrocade MAME Slots
+--------------------
+February 11, 2020
+Compiled by Adam Trionfo
+
+This list of slots available for the Bally Arcade/Astrocade was created using
+the 64-bit version of MAME 0.209 with the the command line:
+
+mame64 astrocde -listslots
+
+Thanks to "Just Desserts" on the MAME forums at:
+
+https://forums.bannister.org/
+
+He helped me figure-out why only one slot comes up by default.
+
+
+SYSTEM           SLOT NAME        SLOT OPTIONS     SLOT DEVICE NAME
+---------------- ---------------- ---------------- ----------------------------
+astrocde         ctrl1            cassette         Bally Astrocade Cassette
+                                  joy              Bally Astrocade Joystick
+
+                 ctrl2            cassette         Bally Astrocade Cassette
+                                  joy              Bally Astrocade Joystick
+
+                 ctrl3            cassette         Bally Astrocade Cassette
+                                  joy              Bally Astrocade Joystick
+
+                 ctrl4            cassette         Bally Astrocade Cassette
+                                  joy              Bally Astrocade Joystick
+
+                 exp              blue_ram_16k     Bally Astrocade Blue RAM 16K
+                                  blue_ram_32k     Bally Astrocade Blue RAM 32K
+                                  blue_ram_4k      Bally Astrocade Blue RAM 4K
+                                  lil_white_ram    Bally Astrocade Lil' White RAM 32K
+                                  rl64_ram         Bally Astrocade R&L RAM 64K
+                                  viper_sys1       Bally Astrocade Viper System 1
+
+                 cartslot         [none]           No options available
+
+                 accessory        lightpen         Bally Astrocade Light Pen
+

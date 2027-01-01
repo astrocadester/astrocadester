@@ -1,0 +1,200 @@
+<BALLY format=2 loadCount=3 fileLength=20570>                    
+	<LOAD format=1 loadNumber=3 headerLength=4.000000 footerLength=0.000000 checkSum=0x79>
+		<DATA length=3376>
+			<HEX address=0000>05 00 4e 54 3d 31 3b 4d 55 3d 22 45 22 3b 4e 54 <CHAR>..NT=1;MU="E";NT</CHAR></HEX>
+			<HEX address=0010>3d 30 3b 6f 31 32 30 30 3b 69 3b 59 3d 2d 33 39 <CHAR>=0;o1200;i;Y=-39</CHAR></HEX>
+			<HEX address=0020>3b 58 3d 30 0d 06 00 50 3d 30 3b 4c 3d 35 0d 07 <CHAR>;X=0...P=0;L=5..</CHAR></HEX>
+			<HEX address=0030>00 44 3d 31 3b 51 3d 31 0d 08 00 71 30 2c 30 2c <CHAR>.D=1;Q=1...q0,0,</CHAR></HEX>
+			<HEX address=0040>31 36 30 2c 31 30 30 2c 36 3b 71 30 2c 2d 32 2c <CHAR>160,100,6;q0,-2,</CHAR></HEX>
+			<HEX address=0050>31 35 38 2c 39 33 2c 32 0d 0a 00 6f 35 30 30 3b <CHAR>158,93,2...o500;</CHAR></HEX>
+			<HEX address=0060>53 48 2e 58 2c 59 2c 31 2c 3e 33 30 30 30 30 3b <CHAR>SH.X,Y,1,>30000;</CHAR></HEX>
+			<HEX address=0070>6f 31 31 30 30 3b 53 4e 2e 58 2c 2d 31 36 2c 31 <CHAR>o1100;SN.X,-16,1</CHAR></HEX>
+			<HEX address=0080>34 2c 36 30 2c 40 28 39 29 0d 1e 00 54 3d 2d 33 <CHAR>4,60,@(9)...T=-3</CHAR></HEX>
+			<HEX address=0090>31 3b 72 49 3d 31 77 35 0d 28 00 6d 4c 3d 30 6e <CHAR>1;rI=1w5.(.mL=0n</CHAR></HEX>
+			<HEX address=00a0>32 30 30 30 0d 2d 00 4e 3d 76 28 36 29 3b 6d 4e <CHAR>2000.-.N=v(6);mN</CHAR></HEX>
+			<HEX address=00b0>3c 34 43 3d 33 3b 47 3d 32 3b 6e 35 35 0d 34 00 <CHAR><4C=3;G=2;n55.4.</CHAR></HEX>
+			<HEX address=00c0>6d 4e 3c 36 43 3d 32 3b 47 3d 33 3b 6e 35 35 0d <CHAR>mN<6C=2;G=3;n55.</CHAR></HEX>
+			<HEX address=00d0>35 00 43 3d 31 3b 47 3d 34 0d 37 00 43 3d 43 2b <CHAR>5.C=1;G=4.7.C=C+</CHAR></HEX>
+			<HEX address=00e0>31 39 39 39 39 3b 48 3d 76 28 33 29 2d 32 3b 4a <CHAR>19999;H=v(3)-2;J</CHAR></HEX>
+			<HEX address=00f0>3d 28 76 28 33 30 29 2d 31 35 29 62 32 3b 72 4b <CHAR>=(v(30)-15)b2;rK</CHAR></HEX>
+			<HEX address=0100>3d 54 77 34 30 75 47 2b 51 3b 6b 4b 0d 64 00 56 <CHAR>=Tw40uG+Q;kK.d.V</CHAR></HEX>
+			<HEX address=0110>3d 4a 58 28 31 29 62 32 3b 57 3d 54 52 28 31 29 <CHAR>=JX(1)b2;W=TR(1)</CHAR></HEX>
+			<HEX address=0120>3b 6d 56 3d 30 6d 4a 59 28 31 29 6f 34 30 30 0d <CHAR>;mV=0mJY(1)o400.</CHAR></HEX>
+			<HEX address=0130>69 00 6d 57 20 56 3d 56 62 33 0d 6e 00 6d 41 42 <CHAR>i.mW V=Vb3.n.mAB</CHAR></HEX>
+			<HEX address=0140>53 28 58 2b 56 29 3e 36 34 56 3d 30 0d 73 00 53 <CHAR>S(X+V)>64V=0.s.S</CHAR></HEX>
+			<HEX address=0150>48 2e 4a 2c 4b 2c 32 2c 3e 43 3b 4b 3d 4b 2d 28 <CHAR>H.J,K,2,>C;K=K-(</CHAR></HEX>
+			<HEX address=0160>47 2b 51 29 3b 4a 3d 4a 2b 48 62 32 0d 76 00 6d <CHAR>G+Q);J=J+Hb2.v.m</CHAR></HEX>
+			<HEX address=0170>41 42 53 28 4a 29 3e 36 34 48 3d 30 0d 77 00 6d <CHAR>ABS(J)>64H=0.w.m</CHAR></HEX>
+			<HEX address=0180>56 3d 30 6e 31 33 30 0d 78 00 53 48 2e 58 2c 2d <CHAR>V=0n130.x.SH.X,-</CHAR></HEX>
+			<HEX address=0190>31 36 2c 32 2c 40 28 39 29 3b 58 3d 58 2b 56 3b <CHAR>16,2,@(9);X=X+V;</CHAR></HEX>
+			<HEX address=01a0>53 48 2e 58 2c 2d 31 36 2c 31 2c 40 28 39 29 0d <CHAR>SH.X,-16,1,@(9).</CHAR></HEX>
+			<HEX address=01b0>82 00 53 48 2e 4a 2c 4b 2c 32 2c 3e 43 3b 26 28 <CHAR>..SH.J,K,2,>C;&(</CHAR></HEX>
+			<HEX address=01c0>32 31 29 3d 31 35 3b 26 28 31 39 29 3d 31 30 30 <CHAR>21)=15;&(19)=100</CHAR></HEX>
+			<HEX address=01d0>2d 4b 62 32 0d a0 00 6d 4b 3d 54 6d 28 4a 3c 58 <CHAR>-Kb2...mK=Tm(J<X</CHAR></HEX>
+			<HEX address=01e0>2b 33 2b 28 51 3e 33 29 62 32 29 62 28 4a 3e 58 <CHAR>+3+(Q>3)b2)b(J>X</CHAR></HEX>
+			<HEX address=01f0>2d 33 2d 28 51 3e 33 29 62 32 29 6f 31 30 30 30 <CHAR>-3-(Q>3)b2)o1000</CHAR></HEX>
+			<HEX address=0200>3b 6b 49 3b 6f 33 30 30 3b 6e 39 30 30 0d aa 00 <CHAR>;kI;o300;n900...</CHAR></HEX>
+			<HEX address=0210>6d 4b 3c 3d 2d 33 37 6f 36 30 30 3b 6e 34 30 0d <CHAR>mK<=-37o600;n40.</CHAR></HEX>
+			<HEX address=0220>be 00 6e 31 30 30 0d 2c 01 72 41 3d 2d 33 31 77 <CHAR>..n100.,.rA=-31w</CHAR></HEX>
+			<HEX address=0230>39 75 31 30 3b 42 3d 37 2d 28 50 58 28 58 2c 41 <CHAR>9u10;B=7-(PX(X,A</CHAR></HEX>
+			<HEX address=0240>29 62 32 29 3b 43 43 3d 50 58 28 58 2c 41 29 0d <CHAR>)b2);CC=PX(X,A).</CHAR></HEX>
+			<HEX address=0250>36 01 43 59 3d 41 3b 43 58 3d 58 2b 31 35 3b 74 <CHAR>6.CY=A;CX=X+15;t</CHAR></HEX>
+			<HEX address=0260>23 32 2c 42 62 51 2c 22 30 22 3b 4e 54 3d 33 3b <CHAR>#2,BbQ,"0";NT=3;</CHAR></HEX>
+			<HEX address=0270>4d 55 3d 22 38 22 3b 4e 54 3d 30 3b 50 3d 42 62 <CHAR>MU="8";NT=0;P=Bb</CHAR></HEX>
+			<HEX address=0280>51 3b 6f 35 30 30 3b 6b 41 3b 6e 37 30 30 0d 90 <CHAR>Q;o500;kA;n700..</CHAR></HEX>
+			<HEX address=0290>01 53 48 2e 58 2c 2d 31 36 2c 32 2c 40 28 39 29 <CHAR>.SH.X,-16,2,@(9)</CHAR></HEX>
+			<HEX address=02a0>3b 58 3d 30 3b 53 48 2e 58 2c 2d 31 36 2c 32 2c <CHAR>;X=0;SH.X,-16,2,</CHAR></HEX>
+			<HEX address=02b0>40 28 39 29 3b 70 0d f4 01 43 43 3d 36 3b 40 28 <CHAR>@(9);p...CC=6;@(</CHAR></HEX>
+			<HEX address=02c0>37 29 3d 40 28 37 29 2b 50 0d f9 01 72 4f 3d 37 <CHAR>7)=@(7)+P...rO=7</CHAR></HEX>
+			<HEX address=02d0>77 31 75 2d 31 0d fe 01 6d 40 28 4f 29 3e 39 40 <CHAR>w1u-1...m@(O)>9@</CHAR></HEX>
+			<HEX address=02e0>28 4f 29 3d 40 28 4f 29 2d 31 30 3b 40 28 4f 2d <CHAR>(O)=@(O)-10;@(O-</CHAR></HEX>
+			<HEX address=02f0>31 29 3d 40 28 4f 2d 31 29 2b 31 3b 6e 35 31 30 <CHAR>1)=@(O-1)+1;n510</CHAR></HEX>
+			<HEX address=0300>0d 08 02 6b 4f 3b 45 3d 31 0d 12 02 43 59 3d 35 <CHAR>...kO;E=1...CY=5</CHAR></HEX>
+			<HEX address=0310>30 3b 43 58 3d 2d 35 36 3b 74 22 53 43 4f 52 45 <CHAR>0;CX=-56;t"SCORE</CHAR></HEX>
+			<HEX address=0320>3a 20 22 2c 0d 1c 02 72 4f 3d 30 77 37 3b 43 43 <CHAR>: ",...rO=0w7;CC</CHAR></HEX>
+			<HEX address=0330>3d 76 28 33 29 2b 34 3b 6d 45 3d 31 6d 40 28 4f <CHAR>=v(3)+4;mE=1m@(O</CHAR></HEX>
+			<HEX address=0340>29 3d 30 74 22 20 22 2c 3b 6e 35 34 37 0d 21 02 <CHAR>)=0t" ",;n547.!.</CHAR></HEX>
+			<HEX address=0350>74 23 30 2c 40 28 4f 29 2c 3b 45 3d 30 0d 23 02 <CHAR>t#0,@(O),;E=0.#.</CHAR></HEX>
+			<HEX address=0360>6b 4f 3b 50 3d 30 3b 43 43 3d 36 0d 26 02 74 22 <CHAR>kO;P=0;CC=6.&.t"</CHAR></HEX>
+			<HEX address=0370>30 20 20 53 43 4f 4f 50 53 3a 22 2c 23 33 2c 4c <CHAR>0  SCOOPS:",#3,L</CHAR></HEX>
+			<HEX address=0380>3b 70 0d 58 02 26 28 32 31 29 3d 30 3b 46 3d 32 <CHAR>;p.X.&(21)=0;F=2</CHAR></HEX>
+			<HEX address=0390>31 30 30 30 3b 72 52 3d 33 35 77 2d 34 31 75 2d <CHAR>1000;rR=35w-41u-</CHAR></HEX>
+			<HEX address=03a0>32 0d 62 02 4e 54 3d 31 3b 4d 55 3d 22 31 22 3b <CHAR>2.b.NT=1;MU="1";</CHAR></HEX>
+			<HEX address=03b0>4e 54 3d 30 3b 53 48 2e 4a 2c 52 2c 30 2c 3e 46 <CHAR>NT=0;SH.J,R,0,>F</CHAR></HEX>
+			<HEX address=03c0>0d 6c 02 6d 46 3d 32 31 30 30 30 46 3d 32 31 30 <CHAR>.l.mF=21000F=210</CHAR></HEX>
+			<HEX address=03d0>30 31 3b 6e 36 34 30 0d 76 02 46 3d 32 31 30 30 <CHAR>01;n640.v.F=2100</CHAR></HEX>
+			<HEX address=03e0>30 0d 80 02 53 48 2e 58 2c 2d 31 36 2c 31 2c 40 <CHAR>0...SH.X,-16,1,@</CHAR></HEX>
+			<HEX address=03f0>28 39 29 3b 6b 52 0d 85 02 53 48 2e 4a 2c 2d 34 <CHAR>(9);kR...SH.J,-4</CHAR></HEX>
+			<HEX address=0400>31 2c 33 2c 3e 46 3b 53 48 2e 58 2c 2d 31 36 2c <CHAR>1,3,>F;SH.X,-16,</CHAR></HEX>
+			<HEX address=0410>30 2c 40 28 39 29 0d 8a 02 4c 3d 4c 2d 31 3b 6e <CHAR>0,@(9)...L=L-1;n</CHAR></HEX>
+			<HEX address=0420>35 30 30 0d bc 02 46 3d 32 31 30 30 30 3b 72 52 <CHAR>500...F=21000;rR</CHAR></HEX>
+			<HEX address=0430>3d 33 35 77 2d 32 35 75 2d 32 0d c6 02 4e 54 3d <CHAR>=35w-25u-2...NT=</CHAR></HEX>
+			<HEX address=0440>31 3b 4d 55 3d 22 31 22 3b 4e 54 3d 30 3b 53 48 <CHAR>1;MU="1";NT=0;SH</CHAR></HEX>
+			<HEX address=0450>2e 58 2c 52 2c 30 2c 3e 46 0d d5 02 6d 46 3d 32 <CHAR>.X,R,0,>F...mF=2</CHAR></HEX>
+			<HEX address=0460>31 30 30 30 46 3d 32 31 30 30 31 3b 6e 37 34 30 <CHAR>1000F=21001;n740</CHAR></HEX>
+			<HEX address=0470>0d df 02 46 3d 32 31 30 30 30 0d e4 02 6b 52 3b <CHAR>...F=21000...kR;</CHAR></HEX>
+			<HEX address=0480>70 0d 84 03 72 41 3d 31 77 35 30 30 3b 6b 41 3b <CHAR>p...rA=1w500;kA;</CHAR></HEX>
+			<HEX address=0490>71 58 2b 31 35 2c 2d 31 38 2c 31 38 2c 36 30 2c <CHAR>qX+15,-18,18,60,</CHAR></HEX>
+			<HEX address=04a0>34 3b 71 58 2c 2d 31 36 2c 31 34 2c 36 30 2c 34 <CHAR>4;qX,-16,14,60,4</CHAR></HEX>
+			<HEX address=04b0>0d 89 03 43 59 3d 30 3b 43 58 3d 2d 32 30 3b 74 <CHAR>...CY=0;CX=-20;t</CHAR></HEX>
+			<HEX address=04c0>22 53 43 4f 4f 50 20 42 4f 4e 55 53 22 3b 50 3d <CHAR>"SCOOP BONUS";P=</CHAR></HEX>
+			<HEX address=04d0>4c 62 51 0d 8b 03 43 59 3d 2d 39 3b 43 58 3d 2d <CHAR>LbQ...CY=-9;CX=-</CHAR></HEX>
+			<HEX address=04e0>32 34 3b 74 23 31 2c 51 2c 22 30 20 62 22 2c 23 <CHAR>24;t#1,Q,"0 b",#</CHAR></HEX>
+			<HEX address=04f0>33 2c 4c 2c 22 20 3d 22 2c 23 33 2c 50 2c 22 30 <CHAR>3,L," =",#3,P,"0</CHAR></HEX>
+			<HEX address=0500>0d 8c 03 6f 35 30 30 3b 72 41 3d 31 77 39 39 39 <CHAR>...o500;rA=1w999</CHAR></HEX>
+			<HEX address=0510>3b 6b 41 3b 71 30 2c 2d 32 2c 31 35 38 2c 39 33 <CHAR>;kA;q0,-2,158,93</CHAR></HEX>
+			<HEX address=0520>2c 34 0d 8e 03 44 3d 44 2b 31 3b 6d 44 3e 32 42 <CHAR>,4...D=D+1;mD>2B</CHAR></HEX>
+			<HEX address=0530>3d 30 3b 6f 32 35 30 30 3b 44 3d 30 0d 93 03 51 <CHAR>=0;o2500;D=0...Q</CHAR></HEX>
+			<HEX address=0540>3d 51 2b 31 3b 6d 51 3e 35 51 3d 35 0d 94 03 58 <CHAR>=Q+1;mQ>5Q=5...X</CHAR></HEX>
+			<HEX address=0550>3d 30 3b 59 3d 2d 33 39 0d 98 03 6e 31 30 0d e8 <CHAR>=0;Y=-39...n10..</CHAR></HEX>
+			<HEX address=0560>03 26 28 32 33 29 3d 32 35 35 3b 26 28 32 31 29 <CHAR>.&(23)=255;&(21)</CHAR></HEX>
+			<HEX address=0570>3d 32 35 35 3b 53 48 2e 4a 2c 4b 2c 33 2c 3e 43 <CHAR>=255;SH.J,K,3,>C</CHAR></HEX>
+			<HEX address=0580>3b 53 48 2e 58 2c 54 2c 31 2c 3e 43 0d ee 03 53 <CHAR>;SH.X,T,1,>C...S</CHAR></HEX>
+			<HEX address=0590>48 2e 58 2c 59 2c 30 2c 3e 33 30 30 30 30 3b 6f <CHAR>H.X,Y,0,>30000;o</CHAR></HEX>
+			<HEX address=05a0>31 31 30 30 0d ef 03 53 4e 2e 58 2c 2d 31 36 2c <CHAR>1100...SN.X,-16,</CHAR></HEX>
+			<HEX address=05b0>31 34 2c 36 30 2c 40 28 39 29 0d fc 03 26 28 32 <CHAR>14,60,@(9)...&(2</CHAR></HEX>
+			<HEX address=05c0>31 29 3d 30 3b 54 3d 54 2b 31 30 3b 50 3d 51 3b <CHAR>1)=0;T=T+10;P=Q;</CHAR></HEX>
+			<HEX address=05d0>6f 35 30 30 3b 70 0d 4c 04 43 59 3d 59 2b 33 3b <CHAR>o500;p.L.CY=Y+3;</CHAR></HEX>
+			<HEX address=05e0>43 58 3d 58 3b 43 43 3d 33 3b 74 23 30 2c 51 3b <CHAR>CX=X;CC=3;t#0,Q;</CHAR></HEX>
+			<HEX address=05f0>70 0d b0 04 72 41 3d 30 77 37 3b 40 28 41 29 3d <CHAR>p...rA=0w7;@(A)=</CHAR></HEX>
+			<HEX address=0600>30 3b 6b 41 3b 70 0d dc 05 72 56 3d 31 77 33 30 <CHAR>0;kA;p...rV=1w30</CHAR></HEX>
+			<HEX address=0610>3b 71 57 2c 2d 33 35 2c 31 31 2c 32 31 2c 32 3b <CHAR>;qW,-35,11,21,2;</CHAR></HEX>
+			<HEX address=0620>6b 56 0d e6 05 71 57 2c 2d 33 35 2c 31 31 2c 32 <CHAR>kV...qW,-35,11,2</CHAR></HEX>
+			<HEX address=0630>31 2c 36 0d f0 05 70 0d d0 07 43 46 3d 4c 41 2e <CHAR>1,6...p...CF=LA.</CHAR></HEX>
+			<HEX address=0640>3b 43 59 3d 30 3b 43 58 3d 2d 32 34 3b 74 22 47 <CHAR>;CY=0;CX=-24;t"G</CHAR></HEX>
+			<HEX address=0650>41 4d 45 20 4f 56 45 52 0d da 07 43 46 3d 53 4d <CHAR>AME OVER...CF=SM</CHAR></HEX>
+			<HEX address=0660>2e 0d e4 07 6d 26 28 32 33 29 6a 0d ee 07 6e 32 <CHAR>....m&(23)j...n2</CHAR></HEX>
+			<HEX address=0670>30 32 30 0d c4 09 71 30 2c 2d 32 2c 31 35 38 2c <CHAR>020...q0,-2,158,</CHAR></HEX>
+			<HEX address=0680>39 33 2c 34 3b 6f 35 30 30 3b 5a 3d 35 3b 72 41 <CHAR>93,4;o500;Z=5;rA</CHAR></HEX>
+			<HEX address=0690>3d 31 77 32 30 3b 43 43 3d 5a 0d c9 09 43 46 3d <CHAR>=1w20;CC=Z...CF=</CHAR></HEX>
+			<HEX address=06a0>4c 41 2e 3b 43 59 3d 30 3b 43 58 3d 2d 33 30 3b <CHAR>LA.;CY=0;CX=-30;</CHAR></HEX>
+			<HEX address=06b0>74 22 42 4f 4e 55 53 20 52 4f 55 4e 44 22 3b 43 <CHAR>t"BONUS ROUND";C</CHAR></HEX>
+			<HEX address=06c0>46 3d 53 4d 2e 0d ce 09 5a 3d 5a 2b 31 3b 6d 5a <CHAR>F=SM....Z=Z+1;mZ</CHAR></HEX>
+			<HEX address=06d0>3e 37 5a 3d 35 0d d8 09 6b 41 0d e2 09 71 30 2c <CHAR>>7Z=5...kA...q0,</CHAR></HEX>
+			<HEX address=06e0>30 2c 39 30 2c 38 2c 34 0d 28 0a 57 3d 76 28 36 <CHAR>0,90,8,4.(.W=v(6</CHAR></HEX>
+			<HEX address=06f0>30 29 2d 33 30 3b 71 57 2c 2d 33 34 2c 31 35 2c <CHAR>0)-30;qW,-34,15,</CHAR></HEX>
+			<HEX address=0700>33 30 2c 33 3b 71 57 2c 2d 33 30 2c 31 31 2c 33 <CHAR>30,3;qW,-30,11,3</CHAR></HEX>
+			<HEX address=0710>30 2c 34 0d 8c 0a 5a 3d 34 30 30 30 3b 72 41 3d <CHAR>0,4...Z=4000;rA=</CHAR></HEX>
+			<HEX address=0720>2d 34 30 77 2d 31 30 75 31 30 0d 96 0a 58 3d 76 <CHAR>-40w-10u10...X=v</CHAR></HEX>
+			<HEX address=0730>28 36 30 29 2d 33 30 3b 53 48 2e 58 2c 33 30 2c <CHAR>(60)-30;SH.X,30,</CHAR></HEX>
+			<HEX address=0740>30 2c 3e 5a 0d be 0a 56 3d 4a 58 28 31 29 3b 6d <CHAR>0,>Z...V=JX(1);m</CHAR></HEX>
+			<HEX address=0750>56 3d 30 6e 32 37 37 30 0d c8 0a 6d 41 42 53 28 <CHAR>V=0n2770...mABS(</CHAR></HEX>
+			<HEX address=0760>56 2b 58 29 3e 37 30 6e 32 37 37 30 0d cb 0a 4e <CHAR>V+X)>70n2770...N</CHAR></HEX>
+			<HEX address=0770>54 3d 33 3b 4d 55 3d 22 54 22 3b 4e 54 3d 30 0d <CHAR>T=3;MU="T";NT=0.</CHAR></HEX>
+			<HEX address=0780>cd 0a 53 48 2e 58 2c 33 30 2c 32 2c 3e 5a 3b 58 <CHAR>..SH.X,30,2,>Z;X</CHAR></HEX>
+			<HEX address=0790>3d 58 2b 56 3b 53 48 2e 58 2c 33 30 2c 31 2c 3e <CHAR>=X+V;SH.X,30,1,></CHAR></HEX>
+			<HEX address=07a0>5a 0d d2 0a 6d 54 52 28 31 29 6e 32 38 30 30 0d <CHAR>Z...mTR(1)n2800.</CHAR></HEX>
+			<HEX address=07b0>dc 0a 6e 32 37 35 30 0d f0 0a 53 48 2e 58 2c 33 <CHAR>..n2750...SH.X,3</CHAR></HEX>
+			<HEX address=07c0>30 2c 33 2c 3e 5a 0d f5 0a 6d 52 3c 35 6d 58 2b <CHAR>0,3,>Z...mR<5mX+</CHAR></HEX>
+			<HEX address=07d0>32 3e 57 6d 58 2d 32 3c 57 20 58 3d 57 0d fa 0a <CHAR>2>WmX-2<W X=W...</CHAR></HEX>
+			<HEX address=07e0>72 59 3d 33 30 77 41 2b 32 75 2d 32 0d 04 0b 53 <CHAR>rY=30wA+2u-2...S</CHAR></HEX>
+			<HEX address=07f0>48 2e 58 2c 59 2c 32 2c 3e 5a 3b 53 48 2e 58 2c <CHAR>H.X,Y,2,>Z;SH.X,</CHAR></HEX>
+			<HEX address=0800>59 2c 32 2c 3e 5a 0d 0e 0b 6b 59 3b 53 48 2e 58 <CHAR>Y,2,>Z...kY;SH.X</CHAR></HEX>
+			<HEX address=0810>2c 59 2c 31 2c 3e 5a 0d 18 0b 6d 58 23 57 6e 33 <CHAR>,Y,1,>Z...mX#Wn3</CHAR></HEX>
+			<HEX address=0820>30 30 30 0d 1d 0b 6d 41 3d 2d 33 30 6f 31 35 30 <CHAR>000...mA=-30o150</CHAR></HEX>
+			<HEX address=0830>30 0d 22 0b 5a 3d 5a 2b 31 3b 6b 41 0d 54 0b 71 <CHAR>0.".Z=Z+1;kA.T.q</CHAR></HEX>
+			<HEX address=0840>57 2c 2d 32 30 2c 33 2c 31 30 2c 36 0d 5e 0b 4c <CHAR>W,-20,3,10,6.^.L</CHAR></HEX>
+			<HEX address=0850>3d 4c 2b 33 3b 6f 35 30 30 3b 43 59 3d 30 3b 43 <CHAR>=L+3;o500;CY=0;C</CHAR></HEX>
+			<HEX address=0860>58 3d 57 2d 31 34 3b 74 22 42 4f 4e 55 53 3d 33 <CHAR>X=W-14;t"BONUS=3</CHAR></HEX>
+			<HEX address=0870>0d b8 0b 72 41 3d 31 77 39 39 39 3b 6b 41 0d c2 <CHAR>...rA=1w999;kA..</CHAR></HEX>
+			<HEX address=0880>0b 71 30 2c 2d 32 2c 31 35 38 2c 39 33 2c 34 3b <CHAR>.q0,-2,158,93,4;</CHAR></HEX>
+			<HEX address=0890>70 0d a0 0f 0b 00 0b 00 00 00 00 02 aa 00 0a aa <CHAR>p...............</CHAR></HEX>
+			<HEX address=08a0>80 2a aa a0 aa aa a8 aa aa a8 aa aa a8 2a aa a0 <CHAR>.*...........*..</CHAR></HEX>
+			<HEX address=08b0>0a aa 80 02 aa 00 00 00 00 0d a1 0f 0b 00 0b 00 <CHAR>................</CHAR></HEX>
+			<HEX address=08c0>00 00 00 02 aa 00 0a aa 80 2a aa a0 aa aa a8 aa <CHAR>.........*......</CHAR></HEX>
+			<HEX address=08d0>aa a8 aa aa a8 2a aa a0 0a aa 80 02 aa 00 00 00 <CHAR>.....*..........</CHAR></HEX>
+			<HEX address=08e0>00 0d a2 0f 0f 00 03 00 ff f0 3f fc ff f0 3f fc <CHAR>..........?...?.</CHAR></HEX>
+			<HEX address=08f0>ff f0 3f fc 33 31 33 31 33 31 33 31 33 31 33 31 <CHAR>..?.313131313131</CHAR></HEX>
+			<HEX address=0900>33 31 33 31 33 31 33 33 31 33 31 0d a3 0f 03 00 <CHAR>31313133131.....</CHAR></HEX>
+			<HEX address=0910>14 00 a8 a8 a8 a8 a8 a8 a8 a8 a8 a8 a8 a8 a8 a8 <CHAR>................</CHAR></HEX>
+			<HEX address=0920>a8 a8 a8 a8 a8 a8 0d 20 4e 0b 00 0a 00 00 00 00 <CHAR>....... N.......</CHAR></HEX>
+			<HEX address=0930>01 55 00 05 55 40 15 55 50 55 55 54 55 55 54 55 <CHAR>.U..U@.UPUUTUUTU</CHAR></HEX>
+			<HEX address=0940>55 54 15 55 50 05 55 40 01 55 00 0d 21 4e 0b 00 <CHAR>UT.UP.U@.U..!N..</CHAR></HEX>
+			<HEX address=0950>0a 00 00 00 00 02 aa 00 0a aa 80 2a aa a0 aa aa <CHAR>...........*....</CHAR></HEX>
+			<HEX address=0960>a8 aa aa a8 aa aa a8 2a aa a0 0a aa 80 02 aa 00 <CHAR>.......*........</CHAR></HEX>
+			<HEX address=0970>31 0d 22 4e 0b 00 0a 00 00 00 00 03 ff 00 0f ff <CHAR>1."N............</CHAR></HEX>
+			<HEX address=0980>c0 3f ff f0 ff ff fc ff ff fc ff ff fc 3f ff f0 <CHAR>.?...........?..</CHAR></HEX>
+			<HEX address=0990>0f ff c0 03 ff 00 31 31 0d 08 52 0b 00 0d 00 00 <CHAR>......11..R.....</CHAR></HEX>
+			<HEX address=09a0>00 00 00 00 00 00 00 00 03 ff 00 0f ff c0 3f ff <CHAR>..............?.</CHAR></HEX>
+			<HEX address=09b0>f0 ff cf fc ff 03 fc fc 00 fc 30 00 30 00 00 00 <CHAR>..........0.0...</CHAR></HEX>
+			<HEX address=09c0>00 00 00 00 00 00 33 31 33 33 31 33 31 33 33 31 <CHAR>......3133131331</CHAR></HEX>
+			<HEX address=09d0>33 31 33 33 31 33 31 33 31 33 31 33 31 31 33 31 <CHAR>3133131313131131</CHAR></HEX>
+			<HEX address=09e0>33 31 33 31 0d 09 52 0b 00 0d 00 00 00 00 00 00 <CHAR>3131..R.........</CHAR></HEX>
+			<HEX address=09f0>00 03 ff 00 0f ff c0 3f ff f0 ff ff fc ff ff fc <CHAR>.......?........</CHAR></HEX>
+			<HEX address=0a00>ff ff fc 3f ff f0 0f ff c0 03 ff 00 00 00 00 00 <CHAR>...?............</CHAR></HEX>
+			<HEX address=0a10>00 00 31 33 31 33 31 33 31 33 31 33 31 33 31 33 <CHAR>..13131313131313</CHAR></HEX>
+			<HEX address=0a20>31 33 31 33 31 33 31 33 31 33 31 33 31 33 31 33 <CHAR>1313131313131313</CHAR></HEX>
+			<HEX address=0a30>0d 30 75 0f 00 0f 00 15 55 55 50 15 55 55 50 05 <CHAR>.0u.....UUP.UUP.</CHAR></HEX>
+			<HEX address=0a40>55 55 40 05 55 55 40 01 55 55 00 01 55 55 00 00 <CHAR>UU@.UU@.UU..UU..</CHAR></HEX>
+			<HEX address=0a50>55 54 00 00 55 54 00 00 15 50 00 00 15 50 00 00 <CHAR>UT..UT...P...P..</CHAR></HEX>
+			<HEX address=0a60>05 40 00 00 05 40 00 00 01 00 00 00 01 00 00 00 <CHAR>.@...@..........</CHAR></HEX>
+			<HEX address=0a70>00 00 00 0d ff ff 00 00 00 00 00 00 00 00 00 00 <CHAR>................</CHAR></HEX>
+			<HEX address=0a80>00 00 00 00 00 00 00 08 0e 00 3c 00 00 00 00 00 <CHAR>..........<.....</CHAR></HEX>
+			<HEX address=0b44>55 55 55 40 55 55 55 40 15 59 55 00 15 69 55 00 <CHAR>UUU@UUU@.YU..iU.</CHAR></HEX>
+			<HEX address=0b54>05 59 54 00 05 59 54 00 01 6a 50 00 01 55 50 00 <CHAR>.YT..YT..jP..UP.</CHAR></HEX>
+			<HEX address=0b64>00 55 40 00 00 55 40 00 00 15 00 00 00 15 00 00 <CHAR>.U@..U@.........</CHAR></HEX>
+			<HEX address=0b74>00 04 00 00 00 04 00 00 00 00 00 00 00 00 00 00 <CHAR>................</CHAR></HEX>
+			<HEX address=0b9e>55 55 55 40 55 55 55 40 15 55 55 00 15 55 55 00 <CHAR>UUU@UUU@.UU..UU.</CHAR></HEX>
+			<HEX address=0bae>05 55 54 00 05 55 54 00 01 55 50 00 01 55 50 00 <CHAR>.UT..UT..UP..UP.</CHAR></HEX>
+			<HEX address=0bbe>00 55 40 00 00 55 40 00 00 15 00 00 00 15 00 00 <CHAR>.U@..U@.........</CHAR></HEX>
+			<HEX address=0bce>00 04 00 00 00 04 00 00 00 00 00 00 00 00 00 00 <CHAR>................</CHAR></HEX>
+			<HEX address=0bf1>55 40 00 00 55 40 00 00 15 00 00 00 15 00 00 00 <CHAR>U@..U@..........</CHAR></HEX>
+			<HEX address=0c01>04 00 00 00 04 00 00 00 00 00 00 00 00 00 00 00 <CHAR>................</CHAR></HEX>
+			<HEX address=0c11>00 00 00 00 00 00 01 55 50 00 00 55 40 00 00 00 <CHAR>.......UP..U@...</CHAR></HEX>
+			<HEX address=0c52>15 72 b7 58 0e 0e 50 4c 2e 0d 3a 74 0d 6a 0d 74 <CHAR>.r.X..PL..:t.j.t</CHAR></HEX>
+			<HEX address=0c62>1f 3a 74 0d 00 00 00 00 00 00 00 00 00 00 00 00 <CHAR>.:t.............</CHAR></HEX>
+			<HEX address=0c72>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 <CHAR>................</CHAR></HEX>
+			<HEX address=0c82>76 6a 00 00 00 00 47 0b 00 e6 6c 00 00 00 00 00 <CHAR>vj....G...l.....</CHAR></HEX>
+			<HEX address=0c92>04 3e da 67 03 00 ff ff fc ff 00 00 00 30 f5 0a <CHAR>.>.g.........0..</CHAR></HEX>
+			<HEX address=0ca2>20 05 07 06 08 e4 08 01 08 00 00 00 22 4e 01 00 <CHAR> ..........."N..</CHAR></HEX>
+			<HEX address=0cb2>01 00 09 52 02 00 01 00 01 00 1c 00 db ff 00 00 <CHAR>...R............</CHAR></HEX>
+			<HEX address=0cc2>00 00 01 00 08 00 00 00 01 00 d5 ff 00 00 e1 ff <CHAR>................</CHAR></HEX>
+			<HEX address=0cd2>00 00 00 00 00 00 00 00 d9 ff a2 0f f0 00 82 00 <CHAR>................</CHAR></HEX>
+			<HEX address=0ce2>07 00 44 00 50 00 b1 ff 2d 00 c6 ff 00 00 b2 ff <CHAR>..D.P...-.......</CHAR></HEX>
+			<HEX address=0cf2>25 00 06 00 0d 00 1c 33 50 00 b1 ff 33 00 d0 ff <CHAR>%......3P...3...</CHAR></HEX>
+			<HEX address=0d02>0a 00 00 00 00 00 f2 00 00 00 00 00 00 00 00 00 <CHAR>................</CHAR></HEX>
+			<HEX address=0d12>00 00 00 00 00 00 00 00 00 cd 21 00 00 00 00 00 <CHAR>..........!.....</CHAR></HEX>
+			<HEX address=0d22>00 00 00 00 00 00 00 00 00 00 74 22 3b 6a       <CHAR>..........t";j</CHAR></HEX>
+		</DATA>
+	</LOAD>
+</BALLY>

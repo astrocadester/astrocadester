@@ -1,0 +1,31 @@
+   1:			; Simple Loop
+   2:			; Brett via groups.io <bilbrey=mac.com@groups.io> 
+   3:			; Thursday, April 16, 2020 3:54 PM
+   4:			; 
+   5:			; Subject: Re: Write a Bally BASIC Game Competition/Challange
+   6:			;
+   7:			; I did ponder a bit of Z-80 machine coding, and yes, it came back like
+   8:			; it was yesterday. Here is a simple loop... It will loop till DE
+   9:			; is zero.
+  10:			
+  11:	0000  110A00  	   ld de,10
+  12:	0003          	Loop:
+  13:			    ; Insert Code here
+  14:	0003  1B      	    dec de
+  15:	0004  7A      	    ld a,d
+  16:	0005  B3      	    or e
+  17:	0006  C20300  	    jp nz,Loop
+**** Loop.z80 ****
+
+
+
+Statistics:
+
+     1	symbol
+     9	bytes
+
+
+
+Symbol Table:
+
+loop               3     

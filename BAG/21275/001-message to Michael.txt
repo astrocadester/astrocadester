@@ -1,0 +1,19 @@
+Hi Michael,
+
+	I've had something on my mind a lot recently. It has to do with the Hi-Res board and the chips that you use.
+
+Think of this:
+	You are using a block of addresses A0 thru A12, and you ground all addresses above that block.
+Then you switch to another ram for the next block, etc. Using 4 separate blocks and 4 separate rams.
+What if you look at the addresses A13 and A14 as “Chip Selects” for each block. You then wouldn't need 4 separate chips and their selection hardware. One ram with the dresses up to A14 would give you 4 separate blocks available. Considering the fact that the original rams were 450ns DRAMS, any SRAM less than 225ns would be able to do anything that 2 block would need for timing. Seeing as how most modern SRAM chips are below 75ns, you should be able to switch blocks without any delay. 
+	The Bally's Z80 can only handle 8 bits of Data every clock cycle, so switching blocks should be a piece of cake for the unit within it's timing even if it doing the serial piping out. 
+You would be saving current, and the number of parts needed to get the job done. You may need to decode the “Chip Selects” into 00 01 10 and 11 to get the right block.
+
+	If any of this makes sense to you but you can't quite figure it out, please let me know.
+
+Sincerely,
+Ken Lill
+kenzre@yahoo.com
+(937) 718-1947.. 
+The last 4 was a good year....  I was born then.
+

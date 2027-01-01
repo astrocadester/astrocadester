@@ -1,0 +1,37 @@
+Rescue Of Catherine is the first sequel to The Crown Of Zeus. Its gimmick is that almost all combat is deadly. If you find an enemy, it will kill you whether you fight or flee, and a magic amulet transports you back to the beginning of the maze. (Note that this breaks once you load the extra level data, so you'll have to reset and reload at that point.) So, you have to find a path where you can sneak past the enemies. The actions are 1 to fight, 2 to leave the room, and 3 to rest. If you select to leave the room, enter a letter for the direction to go (NESWUD).
+
+Load the program with :INPUT; RUN. At any point, you can HALT the program and use :PRINT to save your progress.
+
+Here is the path through the initially loaded levels.
+
+SESW
+D
+NWNWWS
+U
+NESSS
+D
+EEEE
+U
+NN
+D
+NW
+
+At this point, you reach a room with no enemies and no exits. This means it's time to load the next set of levels. Press the HALT key, then enter:
+
+R=R-24;:INPUT @(0),192 GO
+
+Load the extra level data and you're ready to play again.
+
+These levels are tricky because the maze includes a loop and a one-way exit (and it took me far too long to realize I was looping since I wasn't writing down the room numbers at first). But here is the correct path to the end.
+
+ES
+D
+NWSSWSWW
+U
+WN
+U
+[Having gone up from room 24, you're now in room 18 and can't go back down. Exits are N and E. N leads to a large loop back to room 24--NUEDEESWSWWU. The correct way forward is E.]
+E
+U
+
+You're now in room 13, the final boss room. This is the only enemy that won't one-shot you. It's enemy 10, the giant viper. The only exit is back down to room 19. You're at strengh 5, and every time you attack or leave the room, you take 1-2 damage. I couldn't take it out in one go, but you can attack a little (with 1), then flee back down (with 2), rest up to full strengh (with 3), then go back up and attack some more. Eventually, you'll take it out, and then you've rescued Catherine!
